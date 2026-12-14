@@ -1,0 +1,1297 @@
+method,split,query_id,group,query,gold,rank,top5
+fixed_bm25,feedback,F-r0-0-0-0,standard,feed match adjustment low prototype rule,r0-0-0,1,r0-0-0 r0-0-1 r0-0-2 r0-1-0 r0-2-0
+fixed_bm25,feedback,F-r0-0-0-1,standard,reflection after feed trim lf proto rule,r0-0-0,1,r0-0-0 r0-0-1 r0-0-2 r0-1-0 r0-1-1
+fixed_bm25,feedback,F-r0-1-2-0,standard,feed match adjustment mid production rule,r0-1-2,1,r0-1-2 r0-0-2 r0-1-0 r0-1-1 r0-2-2
+fixed_bm25,feedback,F-r0-1-2-1,standard,reflection after feed trim mf prod rule,r0-1-2,0,r0-0-0 r0-0-1 r0-0-2 r0-1-0 r0-1-1
+fixed_bm25,feedback,F-r0-2-1-0,standard,feed match adjustment high qualification rule,r0-2-1,1,r0-2-1 r0-0-1 r0-1-1 r0-2-0 r0-2-2
+fixed_bm25,feedback,F-r0-2-1-1,standard,reflection after feed trim hf qual rule,r0-2-1,0,r0-0-0 r0-0-1 r0-0-2 r0-1-0 r0-1-1
+fixed_bm25,feedback,F-r1-0-2-0,standard,ground edge clearance low production rule,r1-0-2,1,r1-0-2 r1-0-0 r1-0-1 r1-1-2 r1-2-2
+fixed_bm25,feedback,F-r1-0-2-1,standard,copper keepout spacing lf prod rule,r1-0-2,3,r1-0-0 r1-0-1 r1-0-2 r1-1-0 r1-1-1
+fixed_bm25,feedback,F-r1-1-1-0,standard,ground edge clearance mid qualification rule,r1-1-1,1,r1-1-1 r1-0-1 r1-1-0 r1-1-2 r1-2-1
+fixed_bm25,feedback,F-r1-1-1-1,standard,copper keepout spacing mf qual rule,r1-1-1,5,r1-0-0 r1-0-1 r1-0-2 r1-1-0 r1-1-1
+fixed_bm25,feedback,F-r1-2-0-0,standard,ground edge clearance high prototype rule,r1-2-0,1,r1-2-0 r1-0-0 r1-1-0 r1-2-1 r1-2-2
+fixed_bm25,feedback,F-r1-2-0-1,standard,copper keepout spacing hf proto rule,r1-2-0,0,r1-0-0 r1-0-1 r1-0-2 r1-1-0 r1-1-1
+fixed_bm25,feedback,F-r2-0-1-0,standard,laminate thickness choice low qualification rule,r2-0-1,1,r2-0-1 r2-0-0 r2-0-2 r2-1-1 r2-2-1
+fixed_bm25,feedback,F-r2-0-1-1,standard,stackup material dielectric lf qual rule,r2-0-1,2,r2-0-0 r2-0-1 r2-0-2 r2-1-0 r2-1-1
+fixed_bm25,feedback,F-r2-1-0-0,standard,laminate thickness choice mid prototype rule,r2-1-0,1,r2-1-0 r2-0-0 r2-1-1 r2-1-2 r2-2-0
+fixed_bm25,feedback,F-r2-1-0-1,standard,stackup material dielectric mf proto rule,r2-1-0,4,r2-0-0 r2-0-1 r2-0-2 r2-1-0 r2-1-1
+fixed_bm25,feedback,F-r2-2-2-0,standard,laminate thickness choice high production rule,r2-2-2,1,r2-2-2 r2-0-2 r2-1-2 r2-2-0 r2-2-1
+fixed_bm25,feedback,F-r2-2-2-1,standard,stackup material dielectric hf prod rule,r2-2-2,0,r2-0-0 r2-0-1 r2-0-2 r2-1-0 r2-1-1
+fixed_bm25,feedback,F-r3-0-0-0,standard,deembed connector launch low prototype rule,r3-0-0,1,r3-0-0 r3-0-1 r3-0-2 r3-1-0 r3-2-0
+fixed_bm25,feedback,F-r3-0-0-1,standard,fixture calibration plane lf proto rule,r3-0-0,1,r3-0-0 r3-0-1 r3-0-2 r3-1-0 r3-1-1
+fixed_bm25,feedback,F-r3-1-2-0,standard,deembed connector launch mid production rule,r3-1-2,1,r3-1-2 r3-0-2 r3-1-0 r3-1-1 r3-2-2
+fixed_bm25,feedback,F-r3-1-2-1,standard,fixture calibration plane mf prod rule,r3-1-2,0,r3-0-0 r3-0-1 r3-0-2 r3-1-0 r3-1-1
+fixed_bm25,feedback,F-r3-2-1-0,standard,deembed connector launch high qualification rule,r3-2-1,1,r3-2-1 r3-0-1 r3-1-1 r3-2-0 r3-2-2
+fixed_bm25,feedback,F-r3-2-1-1,standard,fixture calibration plane hf qual rule,r3-2-1,0,r3-0-0 r3-0-1 r3-0-2 r3-1-0 r3-1-1
+fixed_bm25,feedback,F-r4-0-2-0,standard,measure chamber gain low production rule,r4-0-2,1,r4-0-2 r4-0-0 r4-0-1 r4-1-2 r4-2-2
+fixed_bm25,feedback,F-r4-0-2-1,standard,check radiation pattern lf prod rule,r4-0-2,3,r4-0-0 r4-0-1 r4-0-2 r4-1-0 r4-1-1
+fixed_bm25,feedback,F-r4-1-1-0,standard,measure chamber gain mid qualification rule,r4-1-1,1,r4-1-1 r4-0-1 r4-1-0 r4-1-2 r4-2-1
+fixed_bm25,feedback,F-r4-1-1-1,standard,check radiation pattern mf qual rule,r4-1-1,5,r4-0-0 r4-0-1 r4-0-2 r4-1-0 r4-1-1
+fixed_bm25,feedback,F-r4-2-0-0,standard,measure chamber gain high prototype rule,r4-2-0,1,r4-2-0 r4-0-0 r4-1-0 r4-2-1 r4-2-2
+fixed_bm25,feedback,F-r4-2-0-1,standard,check radiation pattern hf proto rule,r4-2-0,0,r4-0-0 r4-0-1 r4-0-2 r4-1-0 r4-1-1
+fixed_bm25,feedback,F-r5-0-1-0,standard,isolation between ports low qualification rule,r5-0-1,1,r5-0-1 r5-0-0 r5-0-2 r5-1-1 r5-2-1
+fixed_bm25,feedback,F-r5-0-1-1,standard,coupling adjacent pair lf qual rule,r5-0-1,2,r5-0-0 r5-0-1 r5-0-2 r5-1-0 r5-1-1
+fixed_bm25,feedback,F-r5-1-0-0,standard,isolation between ports mid prototype rule,r5-1-0,1,r5-1-0 r5-0-0 r5-1-1 r5-1-2 r5-2-0
+fixed_bm25,feedback,F-r5-1-0-1,standard,coupling adjacent pair mf proto rule,r5-1-0,4,r5-0-0 r5-0-1 r5-0-2 r5-1-0 r5-1-1
+fixed_bm25,feedback,F-r5-2-2-0,standard,isolation between ports high production rule,r5-2-2,1,r5-2-2 r5-0-2 r5-1-2 r5-2-0 r5-2-1
+fixed_bm25,feedback,F-r5-2-2-1,standard,coupling adjacent pair hf prod rule,r5-2-2,0,r5-0-0 r5-0-1 r5-0-2 r5-1-0 r5-1-1
+fixed_bm25,feedback,F-r6-0-0-0,standard,sweep frequency bandwidth low prototype rule,r6-0-0,1,r6-0-0 r6-0-1 r6-0-2 r6-1-0 r6-2-0
+fixed_bm25,feedback,F-r6-0-0-1,standard,resonance marker spacing lf proto rule,r6-0-0,1,r6-0-0 r6-0-1 r6-0-2 r6-1-0 r6-1-1
+fixed_bm25,feedback,F-r6-1-2-0,standard,sweep frequency bandwidth mid production rule,r6-1-2,1,r6-1-2 r6-0-2 r6-1-0 r6-1-1 r6-2-2
+fixed_bm25,feedback,F-r6-1-2-1,standard,resonance marker spacing mf prod rule,r6-1-2,0,r6-0-0 r6-0-1 r6-0-2 r6-1-0 r6-1-1
+fixed_bm25,feedback,F-r6-2-1-0,standard,sweep frequency bandwidth high qualification rule,r6-2-1,1,r6-2-1 r6-0-1 r6-1-1 r6-2-0 r6-2-2
+fixed_bm25,feedback,F-r6-2-1-1,standard,resonance marker spacing hf qual rule,r6-2-1,0,r6-0-0 r6-0-1 r6-0-2 r6-1-0 r6-1-1
+fixed_bm25,feedback,F-r7-0-2-0,standard,housing detune after assembly low production rule,r7-0-2,1,r7-0-2 r7-0-0 r7-0-1 r7-1-2 r7-2-2
+fixed_bm25,feedback,F-r7-0-2-1,standard,impact of plastic cover lf prod rule,r7-0-2,3,r7-0-0 r7-0-1 r7-0-2 r7-1-0 r7-1-1
+fixed_bm25,feedback,F-r7-1-1-0,standard,housing detune after assembly mid qualification rule,r7-1-1,1,r7-1-1 r7-0-1 r7-1-0 r7-1-2 r7-2-1
+fixed_bm25,feedback,F-r7-1-1-1,standard,impact of plastic cover mf qual rule,r7-1-1,5,r7-0-0 r7-0-1 r7-0-2 r7-1-0 r7-1-1
+fixed_bm25,feedback,F-r7-2-0-0,standard,housing detune after assembly high prototype rule,r7-2-0,1,r7-2-0 r7-0-0 r7-1-0 r7-2-1 r7-2-2
+fixed_bm25,feedback,F-r7-2-0-1,standard,impact of plastic cover hf proto rule,r7-2-0,0,r7-0-0 r7-0-1 r7-0-2 r7-1-0 r7-1-1
+fixed_bm25,test,T-r0-0-1-0,standard,which guidance covers adjust the impedance network lf validation,r0-0-1,2,r0-0-0 r0-0-1 r0-0-2 r0-1-0 r0-1-1
+fixed_bm25,test,T-r0-0-1-1,standard,which guidance covers tuning input match subghz qual,r0-0-1,2,r0-0-0 r0-0-1 r0-0-2 r0-1-0 r0-1-1
+fixed_bm25,test,T-r0-1-0-0,standard,which guidance covers adjust the impedance network mf early,r0-1-0,4,r0-0-0 r0-0-1 r0-0-2 r0-1-0 r0-1-1
+fixed_bm25,test,T-r0-1-0-1,standard,which guidance covers tuning input match microwave proto,r0-1-0,4,r0-0-0 r0-0-1 r0-0-2 r0-1-0 r0-1-1
+fixed_bm25,test,T-r0-2-2-0,standard,which guidance covers adjust the impedance network hf release,r0-2-2,0,r0-0-0 r0-0-1 r0-0-2 r0-1-0 r0-1-1
+fixed_bm25,test,T-r0-2-2-1,standard,which guidance covers tuning input match mmwave prod,r0-2-2,0,r0-0-0 r0-0-1 r0-0-2 r0-1-0 r0-1-1
+fixed_bm25,test,T-r1-0-0-0,standard,which guidance covers setback of conductive fill lf early,r1-0-0,0,r0-0-0 r0-0-1 r0-0-2 r0-1-0 r0-1-1
+fixed_bm25,test,T-r1-0-0-1,standard,which guidance covers reserve area around the radiator subghz proto,r1-0-0,0,r0-0-0 r0-0-1 r0-0-2 r0-1-0 r0-1-1
+fixed_bm25,test,T-r1-1-2-0,standard,which guidance covers setback of conductive fill mf release,r1-1-2,0,r0-0-0 r0-0-1 r0-0-2 r0-1-0 r0-1-1
+fixed_bm25,test,T-r1-1-2-1,standard,which guidance covers reserve area around the radiator microwave prod,r1-1-2,0,r0-0-0 r0-0-1 r0-0-2 r0-1-0 r0-1-1
+fixed_bm25,test,T-r1-2-1-0,standard,which guidance covers setback of conductive fill hf validation,r1-2-1,0,r0-0-0 r0-0-1 r0-0-2 r0-1-0 r0-1-1
+fixed_bm25,test,T-r1-2-1-1,standard,which guidance covers reserve area around the radiator mmwave qual,r1-2-1,0,r0-0-0 r0-0-1 r0-0-2 r0-1-0 r0-1-1
+fixed_bm25,test,T-r2-0-2-0,standard,which guidance covers select board substrate lf release,r2-0-2,3,r2-0-0 r2-0-1 r2-0-2 r2-1-0 r2-1-1
+fixed_bm25,test,T-r2-0-2-1,standard,which guidance covers board layer permittivity subghz prod,r2-0-2,0,r0-0-0 r0-0-1 r0-0-2 r0-1-0 r0-1-1
+fixed_bm25,test,T-r2-1-1-0,standard,which guidance covers select board substrate mf validation,r2-1-1,5,r2-0-0 r2-0-1 r2-0-2 r2-1-0 r2-1-1
+fixed_bm25,test,T-r2-1-1-1,standard,which guidance covers board layer permittivity microwave qual,r2-1-1,0,r0-0-0 r0-0-1 r0-0-2 r0-1-0 r0-1-1
+fixed_bm25,test,T-r2-2-0-0,standard,which guidance covers select board substrate hf early,r2-2-0,0,r2-0-0 r2-0-1 r2-0-2 r2-1-0 r2-1-1
+fixed_bm25,test,T-r2-2-0-1,standard,which guidance covers board layer permittivity mmwave proto,r2-2-0,0,r0-0-0 r0-0-1 r0-0-2 r0-1-0 r0-1-1
+fixed_bm25,test,T-r3-0-1-0,standard,which guidance covers remove the test adaptor response lf validation,r3-0-1,0,r0-0-0 r0-0-1 r0-0-2 r0-1-0 r0-1-1
+fixed_bm25,test,T-r3-0-1-1,standard,which guidance covers shift measurement reference subghz qual,r3-0-1,2,r3-0-0 r3-0-1 r3-0-2 r3-1-0 r3-1-1
+fixed_bm25,test,T-r3-1-0-0,standard,which guidance covers remove the test adaptor response mf early,r3-1-0,0,r0-0-0 r0-0-1 r0-0-2 r0-1-0 r0-1-1
+fixed_bm25,test,T-r3-1-0-1,standard,which guidance covers shift measurement reference microwave proto,r3-1-0,4,r3-0-0 r3-0-1 r3-0-2 r3-1-0 r3-1-1
+fixed_bm25,test,T-r3-2-2-0,standard,which guidance covers remove the test adaptor response hf release,r3-2-2,0,r0-0-0 r0-0-1 r0-0-2 r0-1-0 r0-1-1
+fixed_bm25,test,T-r3-2-2-1,standard,which guidance covers shift measurement reference mmwave prod,r3-2-2,0,r3-0-0 r3-0-1 r3-0-2 r3-1-0 r3-1-1
+fixed_bm25,test,T-r4-0-0-0,standard,which guidance covers measure azimuth direction lf early,r4-0-0,1,r4-0-0 r4-0-1 r4-0-2 r4-1-0 r4-1-1
+fixed_bm25,test,T-r4-0-0-1,standard,which guidance covers compare far field orientation subghz proto,r4-0-0,1,r4-0-0 r4-0-1 r4-0-2 r4-1-0 r4-1-1
+fixed_bm25,test,T-r4-1-2-0,standard,which guidance covers measure azimuth direction mf release,r4-1-2,0,r4-0-0 r4-0-1 r4-0-2 r4-1-0 r4-1-1
+fixed_bm25,test,T-r4-1-2-1,standard,which guidance covers compare far field orientation microwave prod,r4-1-2,0,r4-0-0 r4-0-1 r4-0-2 r4-1-0 r4-1-1
+fixed_bm25,test,T-r4-2-1-0,standard,which guidance covers measure azimuth direction hf validation,r4-2-1,0,r4-0-0 r4-0-1 r4-0-2 r4-1-0 r4-1-1
+fixed_bm25,test,T-r4-2-1-1,standard,which guidance covers compare far field orientation mmwave qual,r4-2-1,0,r4-0-0 r4-0-1 r4-0-2 r4-1-0 r4-1-1
+fixed_bm25,test,T-r5-0-2-0,standard,which guidance covers separate the two antennas lf release,r5-0-2,0,r0-0-0 r0-0-1 r0-0-2 r0-1-0 r0-1-1
+fixed_bm25,test,T-r5-0-2-1,standard,which guidance covers crosstalk across ports subghz prod,r5-0-2,3,r5-0-0 r5-0-1 r5-0-2 r5-1-0 r5-1-1
+fixed_bm25,test,T-r5-1-1-0,standard,which guidance covers separate the two antennas mf validation,r5-1-1,0,r0-0-0 r0-0-1 r0-0-2 r0-1-0 r0-1-1
+fixed_bm25,test,T-r5-1-1-1,standard,which guidance covers crosstalk across ports microwave qual,r5-1-1,5,r5-0-0 r5-0-1 r5-0-2 r5-1-0 r5-1-1
+fixed_bm25,test,T-r5-2-0-0,standard,which guidance covers separate the two antennas hf early,r5-2-0,0,r0-0-0 r0-0-1 r0-0-2 r0-1-0 r0-1-1
+fixed_bm25,test,T-r5-2-0-1,standard,which guidance covers crosstalk across ports mmwave proto,r5-2-0,0,r5-0-0 r5-0-1 r5-0-2 r5-1-0 r5-1-1
+fixed_bm25,test,T-r6-0-1-0,standard,which guidance covers estimate operating bandwidth lf validation,r6-0-1,2,r6-0-0 r6-0-1 r6-0-2 r6-1-0 r6-1-1
+fixed_bm25,test,T-r6-0-1-1,standard,which guidance covers capture the passband span subghz qual,r6-0-1,2,r6-0-0 r6-0-1 r6-0-2 r6-1-0 r6-1-1
+fixed_bm25,test,T-r6-1-0-0,standard,which guidance covers estimate operating bandwidth mf early,r6-1-0,4,r6-0-0 r6-0-1 r6-0-2 r6-1-0 r6-1-1
+fixed_bm25,test,T-r6-1-0-1,standard,which guidance covers capture the passband span microwave proto,r6-1-0,4,r6-0-0 r6-0-1 r6-0-2 r6-1-0 r6-1-1
+fixed_bm25,test,T-r6-2-2-0,standard,which guidance covers estimate operating bandwidth hf release,r6-2-2,0,r6-0-0 r6-0-1 r6-0-2 r6-1-0 r6-1-1
+fixed_bm25,test,T-r6-2-2-1,standard,which guidance covers capture the passband span mmwave prod,r6-2-2,0,r6-0-0 r6-0-1 r6-0-2 r6-1-0 r6-1-1
+fixed_bm25,test,T-r7-0-0-0,standard,which guidance covers mount inside the enclosure lf early,r7-0-0,1,r7-0-0 r7-0-1 r7-0-2 r7-1-0 r7-1-1
+fixed_bm25,test,T-r7-0-0-1,standard,which guidance covers retune after fitting case subghz proto,r7-0-0,0,r0-0-0 r0-0-1 r0-0-2 r0-1-0 r0-1-1
+fixed_bm25,test,T-r7-1-2-0,standard,which guidance covers mount inside the enclosure mf release,r7-1-2,0,r7-0-0 r7-0-1 r7-0-2 r7-1-0 r7-1-1
+fixed_bm25,test,T-r7-1-2-1,standard,which guidance covers retune after fitting case microwave prod,r7-1-2,0,r0-0-0 r0-0-1 r0-0-2 r0-1-0 r0-1-1
+fixed_bm25,test,T-r7-2-1-0,standard,which guidance covers mount inside the enclosure hf validation,r7-2-1,0,r7-0-0 r7-0-1 r7-0-2 r7-1-0 r7-1-1
+fixed_bm25,test,T-r7-2-1-1,standard,which guidance covers retune after fitting case mmwave qual,r7-2-1,0,r0-0-0 r0-0-1 r0-0-2 r0-1-0 r0-1-1
+fixed_bm25,stress,S-r0-0-2-known,distractor,return loss at input subghz release background connector,r0-0-2,1,r0-0-2 r0-1-1 r0-2-0 r2-0-0 r1-0-1
+fixed_bm25,stress,S-r0-0-2-blind,unknown_alias,bring the port to target impedance bandl phasec background connector,r0-0-2,1,r0-0-2 r0-1-1 r0-2-0 r0-0-0 r0-0-1
+fixed_bm25,stress,S-r0-1-1-known,distractor,return loss at input microwave validation background connector,r0-1-1,2,r0-0-2 r0-1-1 r0-2-0 r2-0-0 r1-0-1
+fixed_bm25,stress,S-r0-1-1-blind,unknown_alias,bring the port to target impedance bandm phaseb background connector,r0-1-1,2,r0-0-2 r0-1-1 r0-2-0 r0-0-0 r0-0-1
+fixed_bm25,stress,S-r0-2-0-known,distractor,return loss at input mmwave early background connector,r0-2-0,3,r0-0-2 r0-1-1 r0-2-0 r2-0-0 r1-0-1
+fixed_bm25,stress,S-r0-2-0-blind,unknown_alias,bring the port to target impedance bandh phasea background connector,r0-2-0,3,r0-0-2 r0-1-1 r0-2-0 r0-0-0 r0-0-1
+fixed_bm25,stress,S-r1-0-1-known,distractor,metal clearance next to radiator subghz validation background connector,r1-0-1,1,r1-0-1 r1-1-0 r1-0-0 r1-0-2 r1-1-1
+fixed_bm25,stress,S-r1-0-1-blind,unknown_alias,distance from board edge copper bandl phaseb background connector,r1-0-1,1,r1-0-1 r1-1-0 r1-0-0 r1-0-2 r1-1-1
+fixed_bm25,stress,S-r1-1-0-known,distractor,metal clearance next to radiator microwave early background connector,r1-1-0,2,r1-0-1 r1-1-0 r1-0-0 r1-0-2 r1-1-1
+fixed_bm25,stress,S-r1-1-0-blind,unknown_alias,distance from board edge copper bandm phasea background connector,r1-1-0,2,r1-0-1 r1-1-0 r1-0-0 r1-0-2 r1-1-1
+fixed_bm25,stress,S-r1-2-2-known,distractor,metal clearance next to radiator mmwave release background frequency,r1-2-2,1,r1-2-2 r1-0-0 r1-0-1 r1-0-2 r1-1-0
+fixed_bm25,stress,S-r1-2-2-blind,unknown_alias,distance from board edge copper bandh phasec background frequency,r1-2-2,1,r1-2-2 r1-0-0 r1-0-1 r1-0-2 r1-1-0
+fixed_bm25,stress,S-r2-0-0-known,distractor,material selection for insulating layer subghz early background connector,r2-0-0,1,r2-0-0 r2-0-1 r2-0-2 r2-1-0 r2-1-1
+fixed_bm25,stress,S-r2-0-0-blind,unknown_alias,substrate thickness selection bandl phasea background connector,r2-0-0,1,r2-0-0 r2-0-1 r2-0-2 r2-1-0 r2-1-1
+fixed_bm25,stress,S-r2-1-2-known,distractor,material selection for insulating layer microwave release background frequency,r2-1-2,1,r2-1-2 r2-2-1 r2-0-0 r2-0-1 r2-0-2
+fixed_bm25,stress,S-r2-1-2-blind,unknown_alias,substrate thickness selection bandm phasec background frequency,r2-1-2,1,r2-1-2 r2-2-1 r2-0-0 r2-0-1 r2-0-2
+fixed_bm25,stress,S-r2-2-1-known,distractor,material selection for insulating layer mmwave validation background frequency,r2-2-1,2,r2-1-2 r2-2-1 r2-0-0 r2-0-1 r2-0-2
+fixed_bm25,stress,S-r2-2-1-blind,unknown_alias,substrate thickness selection bandh phaseb background frequency,r2-2-1,2,r2-1-2 r2-2-1 r2-0-0 r2-0-1 r2-0-2
+fixed_bm25,stress,S-r3-0-2-known,distractor,subtract connector fixture subghz release background frequency,r3-0-2,1,r3-0-2 r3-1-1 r3-2-0 r3-0-0 r3-0-1
+fixed_bm25,stress,S-r3-0-2-blind,unknown_alias,calibrate port before testing bandl phasec background frequency,r3-0-2,0,r2-1-2 r2-2-1 r4-0-1 r4-1-0 r1-2-2
+fixed_bm25,stress,S-r3-1-1-known,distractor,subtract connector fixture microwave validation background frequency,r3-1-1,2,r3-0-2 r3-1-1 r3-2-0 r3-0-0 r3-0-1
+fixed_bm25,stress,S-r3-1-1-blind,unknown_alias,calibrate port before testing bandm phaseb background frequency,r3-1-1,0,r2-1-2 r2-2-1 r4-0-1 r4-1-0 r1-2-2
+fixed_bm25,stress,S-r3-2-0-known,distractor,subtract connector fixture mmwave early background frequency,r3-2-0,3,r3-0-2 r3-1-1 r3-2-0 r3-0-0 r3-0-1
+fixed_bm25,stress,S-r3-2-0-blind,unknown_alias,calibrate port before testing bandh phasea background frequency,r3-2-0,0,r2-1-2 r2-2-1 r4-0-1 r4-1-0 r1-2-2
+fixed_bm25,stress,S-r4-0-1-known,distractor,polarization pattern test subghz validation background frequency,r4-0-1,1,r4-0-1 r4-1-0 r4-0-0 r4-0-2 r4-1-1
+fixed_bm25,stress,S-r4-0-1-blind,unknown_alias,gain versus direction bandl phaseb background frequency,r4-0-1,1,r4-0-1 r4-1-0 r4-0-0 r4-0-2 r4-1-1
+fixed_bm25,stress,S-r4-1-0-known,distractor,polarization pattern test microwave early background frequency,r4-1-0,2,r4-0-1 r4-1-0 r4-0-0 r4-0-2 r4-1-1
+fixed_bm25,stress,S-r4-1-0-blind,unknown_alias,gain versus direction bandm phasea background frequency,r4-1-0,2,r4-0-1 r4-1-0 r4-0-0 r4-0-2 r4-1-1
+fixed_bm25,stress,S-r4-2-2-known,distractor,polarization pattern test mmwave release background edge,r4-2-2,1,r4-2-2 r4-0-0 r4-0-1 r4-0-2 r4-1-0
+fixed_bm25,stress,S-r4-2-2-blind,unknown_alias,gain versus direction bandh phasec background edge,r4-2-2,1,r4-2-2 r4-0-0 r4-0-1 r4-0-2 r4-1-0
+fixed_bm25,stress,S-r5-0-0-known,distractor,adjacent port interaction subghz early background frequency,r5-0-0,1,r5-0-0 r5-0-1 r5-0-2 r5-1-0 r5-1-1
+fixed_bm25,stress,S-r5-0-0-blind,unknown_alias,decouple antenna elements bandl phasea background frequency,r5-0-0,0,r1-2-2 r1-0-0 r1-0-1 r1-0-2 r1-1-0
+fixed_bm25,stress,S-r5-1-2-known,distractor,adjacent port interaction microwave release background edge,r5-1-2,1,r5-1-2 r5-2-1 r5-0-0 r5-0-1 r5-0-2
+fixed_bm25,stress,S-r5-1-2-blind,unknown_alias,decouple antenna elements bandm phasec background edge,r5-1-2,0,r1-0-0 r1-0-1 r1-0-2 r1-1-0 r1-1-1
+fixed_bm25,stress,S-r5-2-1-known,distractor,adjacent port interaction mmwave validation background edge,r5-2-1,2,r5-1-2 r5-2-1 r5-0-0 r5-0-1 r5-0-2
+fixed_bm25,stress,S-r5-2-1-blind,unknown_alias,decouple antenna elements bandh phaseb background edge,r5-2-1,0,r1-0-0 r1-0-1 r1-0-2 r1-1-0 r1-1-1
+fixed_bm25,stress,S-r6-0-2-known,distractor,find frequency endpoints subghz release background edge,r6-0-2,2,r1-2-2 r6-0-2 r6-1-1 r6-2-0 r0-0-0
+fixed_bm25,stress,S-r6-0-2-blind,unknown_alias,choose sweep interval bandl phasec background edge,r6-0-2,1,r6-0-2 r6-1-1 r6-2-0 r6-0-0 r6-0-1
+fixed_bm25,stress,S-r6-1-1-known,distractor,find frequency endpoints microwave validation background edge,r6-1-1,3,r1-2-2 r6-0-2 r6-1-1 r6-2-0 r0-0-0
+fixed_bm25,stress,S-r6-1-1-blind,unknown_alias,choose sweep interval bandm phaseb background edge,r6-1-1,2,r6-0-2 r6-1-1 r6-2-0 r6-0-0 r6-0-1
+fixed_bm25,stress,S-r6-2-0-known,distractor,find frequency endpoints mmwave early background edge,r6-2-0,4,r1-2-2 r6-0-2 r6-1-1 r6-2-0 r0-0-0
+fixed_bm25,stress,S-r6-2-0-blind,unknown_alias,choose sweep interval bandh phasea background edge,r6-2-0,3,r6-0-2 r6-1-1 r6-2-0 r6-0-0 r6-0-1
+fixed_bm25,stress,S-r7-0-1-known,distractor,assembled cover perturbation subghz validation background edge,r7-0-1,1,r7-0-1 r7-1-0 r7-0-0 r7-0-2 r7-1-1
+fixed_bm25,stress,S-r7-0-1-blind,unknown_alias,plastic shell shifts resonance bandl phaseb background edge,r7-0-1,4,r6-0-2 r6-1-1 r6-2-0 r7-0-1 r7-1-0
+fixed_bm25,stress,S-r7-1-0-known,distractor,assembled cover perturbation microwave early background edge,r7-1-0,2,r7-0-1 r7-1-0 r7-0-0 r7-0-2 r7-1-1
+fixed_bm25,stress,S-r7-1-0-blind,unknown_alias,plastic shell shifts resonance bandm phasea background edge,r7-1-0,5,r6-0-2 r6-1-1 r6-2-0 r7-0-1 r7-1-0
+fixed_bm25,stress,S-r7-2-2-known,distractor,assembled cover perturbation mmwave release background chamber,r7-2-2,1,r7-2-2 r7-0-0 r7-0-1 r7-0-2 r7-1-0
+fixed_bm25,stress,S-r7-2-2-blind,unknown_alias,plastic shell shifts resonance bandh phasec background chamber,r7-2-2,1,r7-2-2 r6-0-0 r6-0-1 r6-0-2 r6-1-0
+semantic_only,feedback,F-r0-0-0-0,standard,feed match adjustment low prototype rule,r0-0-0,1,r0-0-0 r0-0-1 r0-0-2 r0-1-0 r0-2-0
+semantic_only,feedback,F-r0-0-0-1,standard,reflection after feed trim lf proto rule,r0-0-0,1,r0-0-0 r0-0-1 r0-0-2 r0-1-0 r0-1-1
+semantic_only,feedback,F-r0-1-2-0,standard,feed match adjustment mid production rule,r0-1-2,1,r0-1-2 r0-0-2 r0-1-0 r0-1-1 r0-2-2
+semantic_only,feedback,F-r0-1-2-1,standard,reflection after feed trim mf prod rule,r0-1-2,0,r0-0-0 r0-0-1 r0-0-2 r0-1-0 r0-1-1
+semantic_only,feedback,F-r0-2-1-0,standard,feed match adjustment high qualification rule,r0-2-1,1,r0-2-1 r0-0-1 r0-1-1 r0-2-0 r0-2-2
+semantic_only,feedback,F-r0-2-1-1,standard,reflection after feed trim hf qual rule,r0-2-1,0,r0-0-0 r0-0-1 r0-0-2 r0-1-0 r0-1-1
+semantic_only,feedback,F-r1-0-2-0,standard,ground edge clearance low production rule,r1-0-2,1,r1-0-2 r1-0-0 r1-0-1 r1-1-2 r1-2-2
+semantic_only,feedback,F-r1-0-2-1,standard,copper keepout spacing lf prod rule,r1-0-2,3,r1-0-0 r1-0-1 r1-0-2 r1-1-0 r1-1-1
+semantic_only,feedback,F-r1-1-1-0,standard,ground edge clearance mid qualification rule,r1-1-1,1,r1-1-1 r1-0-1 r1-1-0 r1-1-2 r1-2-1
+semantic_only,feedback,F-r1-1-1-1,standard,copper keepout spacing mf qual rule,r1-1-1,5,r1-0-0 r1-0-1 r1-0-2 r1-1-0 r1-1-1
+semantic_only,feedback,F-r1-2-0-0,standard,ground edge clearance high prototype rule,r1-2-0,1,r1-2-0 r1-0-0 r1-1-0 r1-2-1 r1-2-2
+semantic_only,feedback,F-r1-2-0-1,standard,copper keepout spacing hf proto rule,r1-2-0,0,r1-0-0 r1-0-1 r1-0-2 r1-1-0 r1-1-1
+semantic_only,feedback,F-r2-0-1-0,standard,laminate thickness choice low qualification rule,r2-0-1,1,r2-0-1 r2-0-0 r2-0-2 r2-1-1 r2-2-1
+semantic_only,feedback,F-r2-0-1-1,standard,stackup material dielectric lf qual rule,r2-0-1,2,r2-0-0 r2-0-1 r2-0-2 r2-1-0 r2-1-1
+semantic_only,feedback,F-r2-1-0-0,standard,laminate thickness choice mid prototype rule,r2-1-0,1,r2-1-0 r2-0-0 r2-1-1 r2-1-2 r2-2-0
+semantic_only,feedback,F-r2-1-0-1,standard,stackup material dielectric mf proto rule,r2-1-0,4,r2-0-0 r2-0-1 r2-0-2 r2-1-0 r2-1-1
+semantic_only,feedback,F-r2-2-2-0,standard,laminate thickness choice high production rule,r2-2-2,1,r2-2-2 r2-0-2 r2-1-2 r2-2-0 r2-2-1
+semantic_only,feedback,F-r2-2-2-1,standard,stackup material dielectric hf prod rule,r2-2-2,0,r2-0-0 r2-0-1 r2-0-2 r2-1-0 r2-1-1
+semantic_only,feedback,F-r3-0-0-0,standard,deembed connector launch low prototype rule,r3-0-0,1,r3-0-0 r3-0-1 r3-0-2 r3-1-0 r3-2-0
+semantic_only,feedback,F-r3-0-0-1,standard,fixture calibration plane lf proto rule,r3-0-0,1,r3-0-0 r3-0-1 r3-0-2 r3-1-0 r3-1-1
+semantic_only,feedback,F-r3-1-2-0,standard,deembed connector launch mid production rule,r3-1-2,1,r3-1-2 r3-0-2 r3-1-0 r3-1-1 r3-2-2
+semantic_only,feedback,F-r3-1-2-1,standard,fixture calibration plane mf prod rule,r3-1-2,0,r3-0-0 r3-0-1 r3-0-2 r3-1-0 r3-1-1
+semantic_only,feedback,F-r3-2-1-0,standard,deembed connector launch high qualification rule,r3-2-1,1,r3-2-1 r3-0-1 r3-1-1 r3-2-0 r3-2-2
+semantic_only,feedback,F-r3-2-1-1,standard,fixture calibration plane hf qual rule,r3-2-1,0,r3-0-0 r3-0-1 r3-0-2 r3-1-0 r3-1-1
+semantic_only,feedback,F-r4-0-2-0,standard,measure chamber gain low production rule,r4-0-2,1,r4-0-2 r4-0-0 r4-0-1 r4-1-2 r4-2-2
+semantic_only,feedback,F-r4-0-2-1,standard,check radiation pattern lf prod rule,r4-0-2,3,r4-0-0 r4-0-1 r4-0-2 r4-1-0 r4-1-1
+semantic_only,feedback,F-r4-1-1-0,standard,measure chamber gain mid qualification rule,r4-1-1,1,r4-1-1 r4-0-1 r4-1-0 r4-1-2 r4-2-1
+semantic_only,feedback,F-r4-1-1-1,standard,check radiation pattern mf qual rule,r4-1-1,5,r4-0-0 r4-0-1 r4-0-2 r4-1-0 r4-1-1
+semantic_only,feedback,F-r4-2-0-0,standard,measure chamber gain high prototype rule,r4-2-0,1,r4-2-0 r4-0-0 r4-1-0 r4-2-1 r4-2-2
+semantic_only,feedback,F-r4-2-0-1,standard,check radiation pattern hf proto rule,r4-2-0,0,r4-0-0 r4-0-1 r4-0-2 r4-1-0 r4-1-1
+semantic_only,feedback,F-r5-0-1-0,standard,isolation between ports low qualification rule,r5-0-1,1,r5-0-1 r5-0-0 r5-0-2 r5-1-1 r5-2-1
+semantic_only,feedback,F-r5-0-1-1,standard,coupling adjacent pair lf qual rule,r5-0-1,2,r5-0-0 r5-0-1 r5-0-2 r5-1-0 r5-1-1
+semantic_only,feedback,F-r5-1-0-0,standard,isolation between ports mid prototype rule,r5-1-0,1,r5-1-0 r5-0-0 r5-1-1 r5-1-2 r5-2-0
+semantic_only,feedback,F-r5-1-0-1,standard,coupling adjacent pair mf proto rule,r5-1-0,4,r5-0-0 r5-0-1 r5-0-2 r5-1-0 r5-1-1
+semantic_only,feedback,F-r5-2-2-0,standard,isolation between ports high production rule,r5-2-2,1,r5-2-2 r5-0-2 r5-1-2 r5-2-0 r5-2-1
+semantic_only,feedback,F-r5-2-2-1,standard,coupling adjacent pair hf prod rule,r5-2-2,0,r5-0-0 r5-0-1 r5-0-2 r5-1-0 r5-1-1
+semantic_only,feedback,F-r6-0-0-0,standard,sweep frequency bandwidth low prototype rule,r6-0-0,1,r6-0-0 r6-0-1 r6-0-2 r6-1-0 r6-2-0
+semantic_only,feedback,F-r6-0-0-1,standard,resonance marker spacing lf proto rule,r6-0-0,1,r6-0-0 r6-0-1 r6-0-2 r6-1-0 r6-1-1
+semantic_only,feedback,F-r6-1-2-0,standard,sweep frequency bandwidth mid production rule,r6-1-2,1,r6-1-2 r6-0-2 r6-1-0 r6-1-1 r6-2-2
+semantic_only,feedback,F-r6-1-2-1,standard,resonance marker spacing mf prod rule,r6-1-2,0,r6-0-0 r6-0-1 r6-0-2 r6-1-0 r6-1-1
+semantic_only,feedback,F-r6-2-1-0,standard,sweep frequency bandwidth high qualification rule,r6-2-1,1,r6-2-1 r6-0-1 r6-1-1 r6-2-0 r6-2-2
+semantic_only,feedback,F-r6-2-1-1,standard,resonance marker spacing hf qual rule,r6-2-1,0,r6-0-0 r6-0-1 r6-0-2 r6-1-0 r6-1-1
+semantic_only,feedback,F-r7-0-2-0,standard,housing detune after assembly low production rule,r7-0-2,1,r7-0-2 r7-0-0 r7-0-1 r7-1-2 r7-2-2
+semantic_only,feedback,F-r7-0-2-1,standard,impact of plastic cover lf prod rule,r7-0-2,3,r7-0-0 r7-0-1 r7-0-2 r7-1-0 r7-1-1
+semantic_only,feedback,F-r7-1-1-0,standard,housing detune after assembly mid qualification rule,r7-1-1,1,r7-1-1 r7-0-1 r7-1-0 r7-1-2 r7-2-1
+semantic_only,feedback,F-r7-1-1-1,standard,impact of plastic cover mf qual rule,r7-1-1,5,r7-0-0 r7-0-1 r7-0-2 r7-1-0 r7-1-1
+semantic_only,feedback,F-r7-2-0-0,standard,housing detune after assembly high prototype rule,r7-2-0,1,r7-2-0 r7-0-0 r7-1-0 r7-2-1 r7-2-2
+semantic_only,feedback,F-r7-2-0-1,standard,impact of plastic cover hf proto rule,r7-2-0,0,r7-0-0 r7-0-1 r7-0-2 r7-1-0 r7-1-1
+semantic_only,test,T-r0-0-1-0,standard,which guidance covers adjust the impedance network lf validation,r0-0-1,2,r0-0-0 r0-0-1 r0-0-2 r0-1-0 r0-1-1
+semantic_only,test,T-r0-0-1-1,standard,which guidance covers tuning input match subghz qual,r0-0-1,2,r0-0-0 r0-0-1 r0-0-2 r0-1-0 r0-1-1
+semantic_only,test,T-r0-1-0-0,standard,which guidance covers adjust the impedance network mf early,r0-1-0,4,r0-0-0 r0-0-1 r0-0-2 r0-1-0 r0-1-1
+semantic_only,test,T-r0-1-0-1,standard,which guidance covers tuning input match microwave proto,r0-1-0,4,r0-0-0 r0-0-1 r0-0-2 r0-1-0 r0-1-1
+semantic_only,test,T-r0-2-2-0,standard,which guidance covers adjust the impedance network hf release,r0-2-2,0,r0-0-0 r0-0-1 r0-0-2 r0-1-0 r0-1-1
+semantic_only,test,T-r0-2-2-1,standard,which guidance covers tuning input match mmwave prod,r0-2-2,0,r0-0-0 r0-0-1 r0-0-2 r0-1-0 r0-1-1
+semantic_only,test,T-r1-0-0-0,standard,which guidance covers setback of conductive fill lf early,r1-0-0,0,r0-0-0 r0-0-1 r0-0-2 r0-1-0 r0-1-1
+semantic_only,test,T-r1-0-0-1,standard,which guidance covers reserve area around the radiator subghz proto,r1-0-0,0,r0-0-0 r0-0-1 r0-0-2 r0-1-0 r0-1-1
+semantic_only,test,T-r1-1-2-0,standard,which guidance covers setback of conductive fill mf release,r1-1-2,0,r0-0-0 r0-0-1 r0-0-2 r0-1-0 r0-1-1
+semantic_only,test,T-r1-1-2-1,standard,which guidance covers reserve area around the radiator microwave prod,r1-1-2,0,r0-0-0 r0-0-1 r0-0-2 r0-1-0 r0-1-1
+semantic_only,test,T-r1-2-1-0,standard,which guidance covers setback of conductive fill hf validation,r1-2-1,0,r0-0-0 r0-0-1 r0-0-2 r0-1-0 r0-1-1
+semantic_only,test,T-r1-2-1-1,standard,which guidance covers reserve area around the radiator mmwave qual,r1-2-1,0,r0-0-0 r0-0-1 r0-0-2 r0-1-0 r0-1-1
+semantic_only,test,T-r2-0-2-0,standard,which guidance covers select board substrate lf release,r2-0-2,3,r2-0-0 r2-0-1 r2-0-2 r2-1-0 r2-1-1
+semantic_only,test,T-r2-0-2-1,standard,which guidance covers board layer permittivity subghz prod,r2-0-2,0,r0-0-0 r0-0-1 r0-0-2 r0-1-0 r0-1-1
+semantic_only,test,T-r2-1-1-0,standard,which guidance covers select board substrate mf validation,r2-1-1,5,r2-0-0 r2-0-1 r2-0-2 r2-1-0 r2-1-1
+semantic_only,test,T-r2-1-1-1,standard,which guidance covers board layer permittivity microwave qual,r2-1-1,0,r0-0-0 r0-0-1 r0-0-2 r0-1-0 r0-1-1
+semantic_only,test,T-r2-2-0-0,standard,which guidance covers select board substrate hf early,r2-2-0,0,r2-0-0 r2-0-1 r2-0-2 r2-1-0 r2-1-1
+semantic_only,test,T-r2-2-0-1,standard,which guidance covers board layer permittivity mmwave proto,r2-2-0,0,r0-0-0 r0-0-1 r0-0-2 r0-1-0 r0-1-1
+semantic_only,test,T-r3-0-1-0,standard,which guidance covers remove the test adaptor response lf validation,r3-0-1,0,r0-0-0 r0-0-1 r0-0-2 r0-1-0 r0-1-1
+semantic_only,test,T-r3-0-1-1,standard,which guidance covers shift measurement reference subghz qual,r3-0-1,2,r3-0-0 r3-0-1 r3-0-2 r3-1-0 r3-1-1
+semantic_only,test,T-r3-1-0-0,standard,which guidance covers remove the test adaptor response mf early,r3-1-0,0,r0-0-0 r0-0-1 r0-0-2 r0-1-0 r0-1-1
+semantic_only,test,T-r3-1-0-1,standard,which guidance covers shift measurement reference microwave proto,r3-1-0,4,r3-0-0 r3-0-1 r3-0-2 r3-1-0 r3-1-1
+semantic_only,test,T-r3-2-2-0,standard,which guidance covers remove the test adaptor response hf release,r3-2-2,0,r0-0-0 r0-0-1 r0-0-2 r0-1-0 r0-1-1
+semantic_only,test,T-r3-2-2-1,standard,which guidance covers shift measurement reference mmwave prod,r3-2-2,0,r3-0-0 r3-0-1 r3-0-2 r3-1-0 r3-1-1
+semantic_only,test,T-r4-0-0-0,standard,which guidance covers measure azimuth direction lf early,r4-0-0,1,r4-0-0 r4-0-1 r4-0-2 r4-1-0 r4-1-1
+semantic_only,test,T-r4-0-0-1,standard,which guidance covers compare far field orientation subghz proto,r4-0-0,1,r4-0-0 r4-0-1 r4-0-2 r4-1-0 r4-1-1
+semantic_only,test,T-r4-1-2-0,standard,which guidance covers measure azimuth direction mf release,r4-1-2,0,r4-0-0 r4-0-1 r4-0-2 r4-1-0 r4-1-1
+semantic_only,test,T-r4-1-2-1,standard,which guidance covers compare far field orientation microwave prod,r4-1-2,0,r4-0-0 r4-0-1 r4-0-2 r4-1-0 r4-1-1
+semantic_only,test,T-r4-2-1-0,standard,which guidance covers measure azimuth direction hf validation,r4-2-1,0,r4-0-0 r4-0-1 r4-0-2 r4-1-0 r4-1-1
+semantic_only,test,T-r4-2-1-1,standard,which guidance covers compare far field orientation mmwave qual,r4-2-1,0,r4-0-0 r4-0-1 r4-0-2 r4-1-0 r4-1-1
+semantic_only,test,T-r5-0-2-0,standard,which guidance covers separate the two antennas lf release,r5-0-2,0,r0-0-0 r0-0-1 r0-0-2 r0-1-0 r0-1-1
+semantic_only,test,T-r5-0-2-1,standard,which guidance covers crosstalk across ports subghz prod,r5-0-2,3,r5-0-0 r5-0-1 r5-0-2 r5-1-0 r5-1-1
+semantic_only,test,T-r5-1-1-0,standard,which guidance covers separate the two antennas mf validation,r5-1-1,0,r0-0-0 r0-0-1 r0-0-2 r0-1-0 r0-1-1
+semantic_only,test,T-r5-1-1-1,standard,which guidance covers crosstalk across ports microwave qual,r5-1-1,5,r5-0-0 r5-0-1 r5-0-2 r5-1-0 r5-1-1
+semantic_only,test,T-r5-2-0-0,standard,which guidance covers separate the two antennas hf early,r5-2-0,0,r0-0-0 r0-0-1 r0-0-2 r0-1-0 r0-1-1
+semantic_only,test,T-r5-2-0-1,standard,which guidance covers crosstalk across ports mmwave proto,r5-2-0,0,r5-0-0 r5-0-1 r5-0-2 r5-1-0 r5-1-1
+semantic_only,test,T-r6-0-1-0,standard,which guidance covers estimate operating bandwidth lf validation,r6-0-1,2,r6-0-0 r6-0-1 r6-0-2 r6-1-0 r6-1-1
+semantic_only,test,T-r6-0-1-1,standard,which guidance covers capture the passband span subghz qual,r6-0-1,2,r6-0-0 r6-0-1 r6-0-2 r6-1-0 r6-1-1
+semantic_only,test,T-r6-1-0-0,standard,which guidance covers estimate operating bandwidth mf early,r6-1-0,4,r6-0-0 r6-0-1 r6-0-2 r6-1-0 r6-1-1
+semantic_only,test,T-r6-1-0-1,standard,which guidance covers capture the passband span microwave proto,r6-1-0,4,r6-0-0 r6-0-1 r6-0-2 r6-1-0 r6-1-1
+semantic_only,test,T-r6-2-2-0,standard,which guidance covers estimate operating bandwidth hf release,r6-2-2,0,r6-0-0 r6-0-1 r6-0-2 r6-1-0 r6-1-1
+semantic_only,test,T-r6-2-2-1,standard,which guidance covers capture the passband span mmwave prod,r6-2-2,0,r6-0-0 r6-0-1 r6-0-2 r6-1-0 r6-1-1
+semantic_only,test,T-r7-0-0-0,standard,which guidance covers mount inside the enclosure lf early,r7-0-0,1,r7-0-0 r7-0-1 r7-0-2 r7-1-0 r7-1-1
+semantic_only,test,T-r7-0-0-1,standard,which guidance covers retune after fitting case subghz proto,r7-0-0,0,r0-0-0 r0-0-1 r0-0-2 r0-1-0 r0-1-1
+semantic_only,test,T-r7-1-2-0,standard,which guidance covers mount inside the enclosure mf release,r7-1-2,0,r7-0-0 r7-0-1 r7-0-2 r7-1-0 r7-1-1
+semantic_only,test,T-r7-1-2-1,standard,which guidance covers retune after fitting case microwave prod,r7-1-2,0,r0-0-0 r0-0-1 r0-0-2 r0-1-0 r0-1-1
+semantic_only,test,T-r7-2-1-0,standard,which guidance covers mount inside the enclosure hf validation,r7-2-1,0,r7-0-0 r7-0-1 r7-0-2 r7-1-0 r7-1-1
+semantic_only,test,T-r7-2-1-1,standard,which guidance covers retune after fitting case mmwave qual,r7-2-1,0,r0-0-0 r0-0-1 r0-0-2 r0-1-0 r0-1-1
+semantic_only,stress,S-r0-0-2-known,distractor,return loss at input subghz release background connector,r0-0-2,1,r0-0-2 r0-1-1 r0-2-0 r2-0-0 r1-0-1
+semantic_only,stress,S-r0-0-2-blind,unknown_alias,bring the port to target impedance bandl phasec background connector,r0-0-2,1,r0-0-2 r0-1-1 r0-2-0 r0-0-0 r0-0-1
+semantic_only,stress,S-r0-1-1-known,distractor,return loss at input microwave validation background connector,r0-1-1,2,r0-0-2 r0-1-1 r0-2-0 r2-0-0 r1-0-1
+semantic_only,stress,S-r0-1-1-blind,unknown_alias,bring the port to target impedance bandm phaseb background connector,r0-1-1,2,r0-0-2 r0-1-1 r0-2-0 r0-0-0 r0-0-1
+semantic_only,stress,S-r0-2-0-known,distractor,return loss at input mmwave early background connector,r0-2-0,3,r0-0-2 r0-1-1 r0-2-0 r2-0-0 r1-0-1
+semantic_only,stress,S-r0-2-0-blind,unknown_alias,bring the port to target impedance bandh phasea background connector,r0-2-0,3,r0-0-2 r0-1-1 r0-2-0 r0-0-0 r0-0-1
+semantic_only,stress,S-r1-0-1-known,distractor,metal clearance next to radiator subghz validation background connector,r1-0-1,1,r1-0-1 r1-1-0 r1-0-0 r1-0-2 r1-1-1
+semantic_only,stress,S-r1-0-1-blind,unknown_alias,distance from board edge copper bandl phaseb background connector,r1-0-1,1,r1-0-1 r1-1-0 r1-0-0 r1-0-2 r1-1-1
+semantic_only,stress,S-r1-1-0-known,distractor,metal clearance next to radiator microwave early background connector,r1-1-0,2,r1-0-1 r1-1-0 r1-0-0 r1-0-2 r1-1-1
+semantic_only,stress,S-r1-1-0-blind,unknown_alias,distance from board edge copper bandm phasea background connector,r1-1-0,2,r1-0-1 r1-1-0 r1-0-0 r1-0-2 r1-1-1
+semantic_only,stress,S-r1-2-2-known,distractor,metal clearance next to radiator mmwave release background frequency,r1-2-2,1,r1-2-2 r1-0-0 r1-0-1 r1-0-2 r1-1-0
+semantic_only,stress,S-r1-2-2-blind,unknown_alias,distance from board edge copper bandh phasec background frequency,r1-2-2,1,r1-2-2 r1-0-0 r1-0-1 r1-0-2 r1-1-0
+semantic_only,stress,S-r2-0-0-known,distractor,material selection for insulating layer subghz early background connector,r2-0-0,1,r2-0-0 r2-0-1 r2-0-2 r2-1-0 r2-1-1
+semantic_only,stress,S-r2-0-0-blind,unknown_alias,substrate thickness selection bandl phasea background connector,r2-0-0,1,r2-0-0 r2-0-1 r2-0-2 r2-1-0 r2-1-1
+semantic_only,stress,S-r2-1-2-known,distractor,material selection for insulating layer microwave release background frequency,r2-1-2,1,r2-1-2 r2-2-1 r2-0-0 r2-0-1 r2-0-2
+semantic_only,stress,S-r2-1-2-blind,unknown_alias,substrate thickness selection bandm phasec background frequency,r2-1-2,1,r2-1-2 r2-2-1 r2-0-0 r2-0-1 r2-0-2
+semantic_only,stress,S-r2-2-1-known,distractor,material selection for insulating layer mmwave validation background frequency,r2-2-1,2,r2-1-2 r2-2-1 r2-0-0 r2-0-1 r2-0-2
+semantic_only,stress,S-r2-2-1-blind,unknown_alias,substrate thickness selection bandh phaseb background frequency,r2-2-1,2,r2-1-2 r2-2-1 r2-0-0 r2-0-1 r2-0-2
+semantic_only,stress,S-r3-0-2-known,distractor,subtract connector fixture subghz release background frequency,r3-0-2,1,r3-0-2 r3-1-1 r3-2-0 r3-0-0 r3-0-1
+semantic_only,stress,S-r3-0-2-blind,unknown_alias,calibrate port before testing bandl phasec background frequency,r3-0-2,0,r2-1-2 r2-2-1 r4-0-1 r4-1-0 r1-2-2
+semantic_only,stress,S-r3-1-1-known,distractor,subtract connector fixture microwave validation background frequency,r3-1-1,2,r3-0-2 r3-1-1 r3-2-0 r3-0-0 r3-0-1
+semantic_only,stress,S-r3-1-1-blind,unknown_alias,calibrate port before testing bandm phaseb background frequency,r3-1-1,0,r2-1-2 r2-2-1 r4-0-1 r4-1-0 r1-2-2
+semantic_only,stress,S-r3-2-0-known,distractor,subtract connector fixture mmwave early background frequency,r3-2-0,3,r3-0-2 r3-1-1 r3-2-0 r3-0-0 r3-0-1
+semantic_only,stress,S-r3-2-0-blind,unknown_alias,calibrate port before testing bandh phasea background frequency,r3-2-0,0,r2-1-2 r2-2-1 r4-0-1 r4-1-0 r1-2-2
+semantic_only,stress,S-r4-0-1-known,distractor,polarization pattern test subghz validation background frequency,r4-0-1,1,r4-0-1 r4-1-0 r4-0-0 r4-0-2 r4-1-1
+semantic_only,stress,S-r4-0-1-blind,unknown_alias,gain versus direction bandl phaseb background frequency,r4-0-1,1,r4-0-1 r4-1-0 r4-0-0 r4-0-2 r4-1-1
+semantic_only,stress,S-r4-1-0-known,distractor,polarization pattern test microwave early background frequency,r4-1-0,2,r4-0-1 r4-1-0 r4-0-0 r4-0-2 r4-1-1
+semantic_only,stress,S-r4-1-0-blind,unknown_alias,gain versus direction bandm phasea background frequency,r4-1-0,2,r4-0-1 r4-1-0 r4-0-0 r4-0-2 r4-1-1
+semantic_only,stress,S-r4-2-2-known,distractor,polarization pattern test mmwave release background edge,r4-2-2,1,r4-2-2 r4-0-0 r4-0-1 r4-0-2 r4-1-0
+semantic_only,stress,S-r4-2-2-blind,unknown_alias,gain versus direction bandh phasec background edge,r4-2-2,1,r4-2-2 r4-0-0 r4-0-1 r4-0-2 r4-1-0
+semantic_only,stress,S-r5-0-0-known,distractor,adjacent port interaction subghz early background frequency,r5-0-0,1,r5-0-0 r5-0-1 r5-0-2 r5-1-0 r5-1-1
+semantic_only,stress,S-r5-0-0-blind,unknown_alias,decouple antenna elements bandl phasea background frequency,r5-0-0,0,r1-2-2 r1-0-0 r1-0-1 r1-0-2 r1-1-0
+semantic_only,stress,S-r5-1-2-known,distractor,adjacent port interaction microwave release background edge,r5-1-2,1,r5-1-2 r5-2-1 r5-0-0 r5-0-1 r5-0-2
+semantic_only,stress,S-r5-1-2-blind,unknown_alias,decouple antenna elements bandm phasec background edge,r5-1-2,0,r1-0-0 r1-0-1 r1-0-2 r1-1-0 r1-1-1
+semantic_only,stress,S-r5-2-1-known,distractor,adjacent port interaction mmwave validation background edge,r5-2-1,2,r5-1-2 r5-2-1 r5-0-0 r5-0-1 r5-0-2
+semantic_only,stress,S-r5-2-1-blind,unknown_alias,decouple antenna elements bandh phaseb background edge,r5-2-1,0,r1-0-0 r1-0-1 r1-0-2 r1-1-0 r1-1-1
+semantic_only,stress,S-r6-0-2-known,distractor,find frequency endpoints subghz release background edge,r6-0-2,2,r1-2-2 r6-0-2 r6-1-1 r6-2-0 r0-0-0
+semantic_only,stress,S-r6-0-2-blind,unknown_alias,choose sweep interval bandl phasec background edge,r6-0-2,1,r6-0-2 r6-1-1 r6-2-0 r6-0-0 r6-0-1
+semantic_only,stress,S-r6-1-1-known,distractor,find frequency endpoints microwave validation background edge,r6-1-1,3,r1-2-2 r6-0-2 r6-1-1 r6-2-0 r0-0-0
+semantic_only,stress,S-r6-1-1-blind,unknown_alias,choose sweep interval bandm phaseb background edge,r6-1-1,2,r6-0-2 r6-1-1 r6-2-0 r6-0-0 r6-0-1
+semantic_only,stress,S-r6-2-0-known,distractor,find frequency endpoints mmwave early background edge,r6-2-0,4,r1-2-2 r6-0-2 r6-1-1 r6-2-0 r0-0-0
+semantic_only,stress,S-r6-2-0-blind,unknown_alias,choose sweep interval bandh phasea background edge,r6-2-0,3,r6-0-2 r6-1-1 r6-2-0 r6-0-0 r6-0-1
+semantic_only,stress,S-r7-0-1-known,distractor,assembled cover perturbation subghz validation background edge,r7-0-1,1,r7-0-1 r7-1-0 r7-0-0 r7-0-2 r7-1-1
+semantic_only,stress,S-r7-0-1-blind,unknown_alias,plastic shell shifts resonance bandl phaseb background edge,r7-0-1,4,r6-0-2 r6-1-1 r6-2-0 r7-0-1 r7-1-0
+semantic_only,stress,S-r7-1-0-known,distractor,assembled cover perturbation microwave early background edge,r7-1-0,2,r7-0-1 r7-1-0 r7-0-0 r7-0-2 r7-1-1
+semantic_only,stress,S-r7-1-0-blind,unknown_alias,plastic shell shifts resonance bandm phasea background edge,r7-1-0,5,r6-0-2 r6-1-1 r6-2-0 r7-0-1 r7-1-0
+semantic_only,stress,S-r7-2-2-known,distractor,assembled cover perturbation mmwave release background chamber,r7-2-2,1,r7-2-2 r7-0-0 r7-0-1 r7-0-2 r7-1-0
+semantic_only,stress,S-r7-2-2-blind,unknown_alias,plastic shell shifts resonance bandh phasec background chamber,r7-2-2,1,r7-2-2 r6-0-0 r6-0-1 r6-0-2 r6-1-0
+conditions_only,feedback,F-r0-0-0-0,standard,feed match adjustment low prototype rule,r0-0-0,1,r0-0-0 r0-0-1 r0-0-2 r0-1-0 r0-2-0
+conditions_only,feedback,F-r0-0-0-1,standard,reflection after feed trim lf proto rule,r0-0-0,1,r0-0-0 r0-0-1 r0-0-2 r0-1-0 r0-2-0
+conditions_only,feedback,F-r0-1-2-0,standard,feed match adjustment mid production rule,r0-1-2,1,r0-1-2 r0-0-2 r0-1-0 r0-1-1 r0-2-2
+conditions_only,feedback,F-r0-1-2-1,standard,reflection after feed trim mf prod rule,r0-1-2,1,r0-1-2 r0-0-2 r0-1-0 r0-1-1 r0-2-2
+conditions_only,feedback,F-r0-2-1-0,standard,feed match adjustment high qualification rule,r0-2-1,1,r0-2-1 r0-0-1 r0-1-1 r0-2-0 r0-2-2
+conditions_only,feedback,F-r0-2-1-1,standard,reflection after feed trim hf qual rule,r0-2-1,1,r0-2-1 r0-0-1 r0-1-1 r0-2-0 r0-2-2
+conditions_only,feedback,F-r1-0-2-0,standard,ground edge clearance low production rule,r1-0-2,1,r1-0-2 r1-0-0 r1-0-1 r1-1-2 r1-2-2
+conditions_only,feedback,F-r1-0-2-1,standard,copper keepout spacing lf prod rule,r1-0-2,1,r1-0-2 r1-0-0 r1-0-1 r1-1-2 r1-2-2
+conditions_only,feedback,F-r1-1-1-0,standard,ground edge clearance mid qualification rule,r1-1-1,1,r1-1-1 r1-0-1 r1-1-0 r1-1-2 r1-2-1
+conditions_only,feedback,F-r1-1-1-1,standard,copper keepout spacing mf qual rule,r1-1-1,1,r1-1-1 r1-0-1 r1-1-0 r1-1-2 r1-2-1
+conditions_only,feedback,F-r1-2-0-0,standard,ground edge clearance high prototype rule,r1-2-0,1,r1-2-0 r1-0-0 r1-1-0 r1-2-1 r1-2-2
+conditions_only,feedback,F-r1-2-0-1,standard,copper keepout spacing hf proto rule,r1-2-0,1,r1-2-0 r1-0-0 r1-1-0 r1-2-1 r1-2-2
+conditions_only,feedback,F-r2-0-1-0,standard,laminate thickness choice low qualification rule,r2-0-1,1,r2-0-1 r2-0-0 r2-0-2 r2-1-1 r2-2-1
+conditions_only,feedback,F-r2-0-1-1,standard,stackup material dielectric lf qual rule,r2-0-1,1,r2-0-1 r2-0-0 r2-0-2 r2-1-1 r2-2-1
+conditions_only,feedback,F-r2-1-0-0,standard,laminate thickness choice mid prototype rule,r2-1-0,1,r2-1-0 r2-0-0 r2-1-1 r2-1-2 r2-2-0
+conditions_only,feedback,F-r2-1-0-1,standard,stackup material dielectric mf proto rule,r2-1-0,1,r2-1-0 r2-0-0 r2-1-1 r2-1-2 r2-2-0
+conditions_only,feedback,F-r2-2-2-0,standard,laminate thickness choice high production rule,r2-2-2,1,r2-2-2 r2-0-2 r2-1-2 r2-2-0 r2-2-1
+conditions_only,feedback,F-r2-2-2-1,standard,stackup material dielectric hf prod rule,r2-2-2,1,r2-2-2 r2-0-2 r2-1-2 r2-2-0 r2-2-1
+conditions_only,feedback,F-r3-0-0-0,standard,deembed connector launch low prototype rule,r3-0-0,1,r3-0-0 r3-0-1 r3-0-2 r3-1-0 r3-2-0
+conditions_only,feedback,F-r3-0-0-1,standard,fixture calibration plane lf proto rule,r3-0-0,1,r3-0-0 r3-0-1 r3-0-2 r3-1-0 r3-2-0
+conditions_only,feedback,F-r3-1-2-0,standard,deembed connector launch mid production rule,r3-1-2,1,r3-1-2 r3-0-2 r3-1-0 r3-1-1 r3-2-2
+conditions_only,feedback,F-r3-1-2-1,standard,fixture calibration plane mf prod rule,r3-1-2,1,r3-1-2 r3-0-2 r3-1-0 r3-1-1 r3-2-2
+conditions_only,feedback,F-r3-2-1-0,standard,deembed connector launch high qualification rule,r3-2-1,1,r3-2-1 r3-0-1 r3-1-1 r3-2-0 r3-2-2
+conditions_only,feedback,F-r3-2-1-1,standard,fixture calibration plane hf qual rule,r3-2-1,1,r3-2-1 r3-0-1 r3-1-1 r3-2-0 r3-2-2
+conditions_only,feedback,F-r4-0-2-0,standard,measure chamber gain low production rule,r4-0-2,1,r4-0-2 r4-0-0 r4-0-1 r4-1-2 r4-2-2
+conditions_only,feedback,F-r4-0-2-1,standard,check radiation pattern lf prod rule,r4-0-2,1,r4-0-2 r4-0-0 r4-0-1 r4-1-2 r4-2-2
+conditions_only,feedback,F-r4-1-1-0,standard,measure chamber gain mid qualification rule,r4-1-1,1,r4-1-1 r4-0-1 r4-1-0 r4-1-2 r4-2-1
+conditions_only,feedback,F-r4-1-1-1,standard,check radiation pattern mf qual rule,r4-1-1,1,r4-1-1 r4-0-1 r4-1-0 r4-1-2 r4-2-1
+conditions_only,feedback,F-r4-2-0-0,standard,measure chamber gain high prototype rule,r4-2-0,1,r4-2-0 r4-0-0 r4-1-0 r4-2-1 r4-2-2
+conditions_only,feedback,F-r4-2-0-1,standard,check radiation pattern hf proto rule,r4-2-0,1,r4-2-0 r4-0-0 r4-1-0 r4-2-1 r4-2-2
+conditions_only,feedback,F-r5-0-1-0,standard,isolation between ports low qualification rule,r5-0-1,1,r5-0-1 r5-0-0 r5-0-2 r5-1-1 r5-2-1
+conditions_only,feedback,F-r5-0-1-1,standard,coupling adjacent pair lf qual rule,r5-0-1,1,r5-0-1 r5-0-0 r5-0-2 r5-1-1 r5-2-1
+conditions_only,feedback,F-r5-1-0-0,standard,isolation between ports mid prototype rule,r5-1-0,1,r5-1-0 r5-0-0 r5-1-1 r5-1-2 r5-2-0
+conditions_only,feedback,F-r5-1-0-1,standard,coupling adjacent pair mf proto rule,r5-1-0,1,r5-1-0 r5-0-0 r5-1-1 r5-1-2 r5-2-0
+conditions_only,feedback,F-r5-2-2-0,standard,isolation between ports high production rule,r5-2-2,1,r5-2-2 r0-2-2 r5-0-2 r5-1-2 r5-2-0
+conditions_only,feedback,F-r5-2-2-1,standard,coupling adjacent pair hf prod rule,r5-2-2,1,r5-2-2 r5-0-2 r5-1-2 r5-2-0 r5-2-1
+conditions_only,feedback,F-r6-0-0-0,standard,sweep frequency bandwidth low prototype rule,r6-0-0,1,r6-0-0 r6-0-1 r6-0-2 r6-1-0 r6-2-0
+conditions_only,feedback,F-r6-0-0-1,standard,resonance marker spacing lf proto rule,r6-0-0,1,r6-0-0 r6-0-1 r6-0-2 r6-1-0 r6-2-0
+conditions_only,feedback,F-r6-1-2-0,standard,sweep frequency bandwidth mid production rule,r6-1-2,1,r6-1-2 r6-0-2 r6-1-0 r6-1-1 r6-2-2
+conditions_only,feedback,F-r6-1-2-1,standard,resonance marker spacing mf prod rule,r6-1-2,1,r6-1-2 r6-0-2 r6-1-0 r6-1-1 r6-2-2
+conditions_only,feedback,F-r6-2-1-0,standard,sweep frequency bandwidth high qualification rule,r6-2-1,1,r6-2-1 r6-0-1 r6-1-1 r6-2-0 r6-2-2
+conditions_only,feedback,F-r6-2-1-1,standard,resonance marker spacing hf qual rule,r6-2-1,1,r6-2-1 r6-0-1 r6-1-1 r6-2-0 r6-2-2
+conditions_only,feedback,F-r7-0-2-0,standard,housing detune after assembly low production rule,r7-0-2,1,r7-0-2 r7-0-0 r7-0-1 r7-1-2 r7-2-2
+conditions_only,feedback,F-r7-0-2-1,standard,impact of plastic cover lf prod rule,r7-0-2,1,r7-0-2 r7-0-0 r7-0-1 r7-1-2 r7-2-2
+conditions_only,feedback,F-r7-1-1-0,standard,housing detune after assembly mid qualification rule,r7-1-1,1,r7-1-1 r7-0-1 r7-1-0 r7-1-2 r7-2-1
+conditions_only,feedback,F-r7-1-1-1,standard,impact of plastic cover mf qual rule,r7-1-1,1,r7-1-1 r7-0-1 r7-1-0 r7-1-2 r7-2-1
+conditions_only,feedback,F-r7-2-0-0,standard,housing detune after assembly high prototype rule,r7-2-0,1,r7-2-0 r7-0-0 r7-1-0 r7-2-1 r7-2-2
+conditions_only,feedback,F-r7-2-0-1,standard,impact of plastic cover hf proto rule,r7-2-0,1,r7-2-0 r7-0-0 r7-1-0 r7-2-1 r7-2-2
+conditions_only,test,T-r0-0-1-0,standard,which guidance covers adjust the impedance network lf validation,r0-0-1,1,r0-0-1 r0-0-0 r0-0-2 r0-1-1 r0-2-1
+conditions_only,test,T-r0-0-1-1,standard,which guidance covers tuning input match subghz qual,r0-0-1,1,r0-0-1 r0-0-0 r0-0-2 r0-1-1 r0-2-1
+conditions_only,test,T-r0-1-0-0,standard,which guidance covers adjust the impedance network mf early,r0-1-0,1,r0-1-0 r0-0-0 r0-1-1 r0-1-2 r0-2-0
+conditions_only,test,T-r0-1-0-1,standard,which guidance covers tuning input match microwave proto,r0-1-0,1,r0-1-0 r0-0-0 r0-1-1 r0-1-2 r0-2-0
+conditions_only,test,T-r0-2-2-0,standard,which guidance covers adjust the impedance network hf release,r0-2-2,1,r0-2-2 r0-0-2 r0-1-2 r0-2-0 r0-2-1
+conditions_only,test,T-r0-2-2-1,standard,which guidance covers tuning input match mmwave prod,r0-2-2,1,r0-2-2 r0-0-2 r0-1-2 r0-2-0 r0-2-1
+conditions_only,test,T-r1-0-0-0,standard,which guidance covers setback of conductive fill lf early,r1-0-0,2,r0-0-0 r1-0-0 r2-0-0 r3-0-0 r4-0-0
+conditions_only,test,T-r1-0-0-1,standard,which guidance covers reserve area around the radiator subghz proto,r1-0-0,2,r0-0-0 r1-0-0 r2-0-0 r3-0-0 r4-0-0
+conditions_only,test,T-r1-1-2-0,standard,which guidance covers setback of conductive fill mf release,r1-1-2,2,r0-1-2 r1-1-2 r2-1-2 r3-1-2 r4-1-2
+conditions_only,test,T-r1-1-2-1,standard,which guidance covers reserve area around the radiator microwave prod,r1-1-2,2,r0-1-2 r1-1-2 r2-1-2 r3-1-2 r4-1-2
+conditions_only,test,T-r1-2-1-0,standard,which guidance covers setback of conductive fill hf validation,r1-2-1,2,r0-2-1 r1-2-1 r2-2-1 r3-2-1 r4-2-1
+conditions_only,test,T-r1-2-1-1,standard,which guidance covers reserve area around the radiator mmwave qual,r1-2-1,2,r0-2-1 r1-2-1 r2-2-1 r3-2-1 r4-2-1
+conditions_only,test,T-r2-0-2-0,standard,which guidance covers select board substrate lf release,r2-0-2,1,r2-0-2 r2-0-0 r2-0-1 r2-1-2 r2-2-2
+conditions_only,test,T-r2-0-2-1,standard,which guidance covers board layer permittivity subghz prod,r2-0-2,3,r0-0-2 r1-0-2 r2-0-2 r3-0-2 r4-0-2
+conditions_only,test,T-r2-1-1-0,standard,which guidance covers select board substrate mf validation,r2-1-1,1,r2-1-1 r2-0-1 r2-1-0 r2-1-2 r2-2-1
+conditions_only,test,T-r2-1-1-1,standard,which guidance covers board layer permittivity microwave qual,r2-1-1,3,r0-1-1 r1-1-1 r2-1-1 r3-1-1 r4-1-1
+conditions_only,test,T-r2-2-0-0,standard,which guidance covers select board substrate hf early,r2-2-0,1,r2-2-0 r2-0-0 r2-1-0 r2-2-1 r2-2-2
+conditions_only,test,T-r2-2-0-1,standard,which guidance covers board layer permittivity mmwave proto,r2-2-0,3,r0-2-0 r1-2-0 r2-2-0 r3-2-0 r4-2-0
+conditions_only,test,T-r3-0-1-0,standard,which guidance covers remove the test adaptor response lf validation,r3-0-1,4,r0-0-1 r1-0-1 r2-0-1 r3-0-1 r4-0-1
+conditions_only,test,T-r3-0-1-1,standard,which guidance covers shift measurement reference subghz qual,r3-0-1,1,r3-0-1 r3-0-0 r3-0-2 r3-1-1 r3-2-1
+conditions_only,test,T-r3-1-0-0,standard,which guidance covers remove the test adaptor response mf early,r3-1-0,4,r0-1-0 r1-1-0 r2-1-0 r3-1-0 r4-1-0
+conditions_only,test,T-r3-1-0-1,standard,which guidance covers shift measurement reference microwave proto,r3-1-0,1,r3-1-0 r3-0-0 r3-1-1 r3-1-2 r3-2-0
+conditions_only,test,T-r3-2-2-0,standard,which guidance covers remove the test adaptor response hf release,r3-2-2,4,r0-2-2 r1-2-2 r2-2-2 r3-2-2 r4-2-2
+conditions_only,test,T-r3-2-2-1,standard,which guidance covers shift measurement reference mmwave prod,r3-2-2,1,r3-2-2 r3-0-2 r3-1-2 r3-2-0 r3-2-1
+conditions_only,test,T-r4-0-0-0,standard,which guidance covers measure azimuth direction lf early,r4-0-0,1,r4-0-0 r4-0-1 r4-0-2 r4-1-0 r4-2-0
+conditions_only,test,T-r4-0-0-1,standard,which guidance covers compare far field orientation subghz proto,r4-0-0,1,r4-0-0 r4-0-1 r4-0-2 r4-1-0 r4-2-0
+conditions_only,test,T-r4-1-2-0,standard,which guidance covers measure azimuth direction mf release,r4-1-2,1,r4-1-2 r4-0-2 r4-1-0 r4-1-1 r4-2-2
+conditions_only,test,T-r4-1-2-1,standard,which guidance covers compare far field orientation microwave prod,r4-1-2,1,r4-1-2 r4-0-2 r4-1-0 r4-1-1 r4-2-2
+conditions_only,test,T-r4-2-1-0,standard,which guidance covers measure azimuth direction hf validation,r4-2-1,1,r4-2-1 r4-0-1 r4-1-1 r4-2-0 r4-2-2
+conditions_only,test,T-r4-2-1-1,standard,which guidance covers compare far field orientation mmwave qual,r4-2-1,1,r4-2-1 r4-0-1 r4-1-1 r4-2-0 r4-2-2
+conditions_only,test,T-r5-0-2-0,standard,which guidance covers separate the two antennas lf release,r5-0-2,0,r0-0-2 r1-0-2 r2-0-2 r3-0-2 r4-0-2
+conditions_only,test,T-r5-0-2-1,standard,which guidance covers crosstalk across ports subghz prod,r5-0-2,1,r5-0-2 r5-0-0 r5-0-1 r5-1-2 r5-2-2
+conditions_only,test,T-r5-1-1-0,standard,which guidance covers separate the two antennas mf validation,r5-1-1,0,r0-1-1 r1-1-1 r2-1-1 r3-1-1 r4-1-1
+conditions_only,test,T-r5-1-1-1,standard,which guidance covers crosstalk across ports microwave qual,r5-1-1,1,r5-1-1 r5-0-1 r5-1-0 r5-1-2 r5-2-1
+conditions_only,test,T-r5-2-0-0,standard,which guidance covers separate the two antennas hf early,r5-2-0,0,r0-2-0 r1-2-0 r2-2-0 r3-2-0 r4-2-0
+conditions_only,test,T-r5-2-0-1,standard,which guidance covers crosstalk across ports mmwave proto,r5-2-0,1,r5-2-0 r5-0-0 r5-1-0 r5-2-1 r5-2-2
+conditions_only,test,T-r6-0-1-0,standard,which guidance covers estimate operating bandwidth lf validation,r6-0-1,1,r6-0-1 r6-0-0 r6-0-2 r6-1-1 r6-2-1
+conditions_only,test,T-r6-0-1-1,standard,which guidance covers capture the passband span subghz qual,r6-0-1,1,r6-0-1 r6-0-0 r6-0-2 r6-1-1 r6-2-1
+conditions_only,test,T-r6-1-0-0,standard,which guidance covers estimate operating bandwidth mf early,r6-1-0,1,r6-1-0 r6-0-0 r6-1-1 r6-1-2 r6-2-0
+conditions_only,test,T-r6-1-0-1,standard,which guidance covers capture the passband span microwave proto,r6-1-0,1,r6-1-0 r6-0-0 r6-1-1 r6-1-2 r6-2-0
+conditions_only,test,T-r6-2-2-0,standard,which guidance covers estimate operating bandwidth hf release,r6-2-2,1,r6-2-2 r6-0-2 r6-1-2 r6-2-0 r6-2-1
+conditions_only,test,T-r6-2-2-1,standard,which guidance covers capture the passband span mmwave prod,r6-2-2,1,r6-2-2 r6-0-2 r6-1-2 r6-2-0 r6-2-1
+conditions_only,test,T-r7-0-0-0,standard,which guidance covers mount inside the enclosure lf early,r7-0-0,1,r7-0-0 r7-0-1 r7-0-2 r7-1-0 r7-2-0
+conditions_only,test,T-r7-0-0-1,standard,which guidance covers retune after fitting case subghz proto,r7-0-0,0,r0-0-0 r1-0-0 r2-0-0 r3-0-0 r4-0-0
+conditions_only,test,T-r7-1-2-0,standard,which guidance covers mount inside the enclosure mf release,r7-1-2,1,r7-1-2 r7-0-2 r7-1-0 r7-1-1 r7-2-2
+conditions_only,test,T-r7-1-2-1,standard,which guidance covers retune after fitting case microwave prod,r7-1-2,0,r0-1-2 r1-1-2 r2-1-2 r3-1-2 r4-1-2
+conditions_only,test,T-r7-2-1-0,standard,which guidance covers mount inside the enclosure hf validation,r7-2-1,1,r7-2-1 r7-0-1 r7-1-1 r7-2-0 r7-2-2
+conditions_only,test,T-r7-2-1-1,standard,which guidance covers retune after fitting case mmwave qual,r7-2-1,0,r0-2-1 r1-2-1 r2-2-1 r3-2-1 r4-2-1
+conditions_only,stress,S-r0-0-2-known,distractor,return loss at input subghz release background connector,r0-0-2,1,r0-0-2 r3-0-2 r2-0-0 r1-0-1 r3-0-0
+conditions_only,stress,S-r0-0-2-blind,unknown_alias,bring the port to target impedance bandl phasec background connector,r0-0-2,1,r0-0-2 r0-1-1 r0-2-0 r0-0-0 r0-0-1
+conditions_only,stress,S-r0-1-1-known,distractor,return loss at input microwave validation background connector,r0-1-1,1,r0-1-1 r3-1-1 r1-0-1 r1-1-0 r3-0-1
+conditions_only,stress,S-r0-1-1-blind,unknown_alias,bring the port to target impedance bandm phaseb background connector,r0-1-1,2,r0-0-2 r0-1-1 r0-2-0 r0-0-0 r0-0-1
+conditions_only,stress,S-r0-2-0-known,distractor,return loss at input mmwave early background connector,r0-2-0,1,r0-2-0 r3-2-0 r2-0-0 r1-1-0 r3-0-0
+conditions_only,stress,S-r0-2-0-blind,unknown_alias,bring the port to target impedance bandh phasea background connector,r0-2-0,3,r0-0-2 r0-1-1 r0-2-0 r0-0-0 r0-0-1
+conditions_only,stress,S-r1-0-1-known,distractor,metal clearance next to radiator subghz validation background connector,r1-0-1,1,r1-0-1 r1-1-0 r1-0-0 r1-0-2 r1-1-1
+conditions_only,stress,S-r1-0-1-blind,unknown_alias,distance from board edge copper bandl phaseb background connector,r1-0-1,1,r1-0-1 r1-1-0 r1-0-0 r1-0-2 r1-1-1
+conditions_only,stress,S-r1-1-0-known,distractor,metal clearance next to radiator microwave early background connector,r1-1-0,1,r1-1-0 r1-0-1 r1-0-0 r1-1-1 r1-1-2
+conditions_only,stress,S-r1-1-0-blind,unknown_alias,distance from board edge copper bandm phasea background connector,r1-1-0,2,r1-0-1 r1-1-0 r1-0-0 r1-0-2 r1-1-1
+conditions_only,stress,S-r1-2-2-known,distractor,metal clearance next to radiator mmwave release background frequency,r1-2-2,1,r1-2-2 r1-0-2 r1-1-2 r1-2-0 r1-2-1
+conditions_only,stress,S-r1-2-2-blind,unknown_alias,distance from board edge copper bandh phasec background frequency,r1-2-2,1,r1-2-2 r1-0-0 r1-0-1 r1-0-2 r1-1-0
+conditions_only,stress,S-r2-0-0-known,distractor,material selection for insulating layer subghz early background connector,r2-0-0,1,r2-0-0 r2-0-1 r2-0-2 r2-1-0 r2-2-0
+conditions_only,stress,S-r2-0-0-blind,unknown_alias,substrate thickness selection bandl phasea background connector,r2-0-0,1,r2-0-0 r2-0-1 r2-0-2 r2-1-0 r2-1-1
+conditions_only,stress,S-r2-1-2-known,distractor,material selection for insulating layer microwave release background frequency,r2-1-2,1,r2-1-2 r2-2-1 r2-0-2 r2-1-0 r2-1-1
+conditions_only,stress,S-r2-1-2-blind,unknown_alias,substrate thickness selection bandm phasec background frequency,r2-1-2,1,r2-1-2 r2-2-1 r2-0-0 r2-0-1 r2-0-2
+conditions_only,stress,S-r2-2-1-known,distractor,material selection for insulating layer mmwave validation background frequency,r2-2-1,1,r2-2-1 r2-1-2 r2-0-1 r2-1-1 r2-2-0
+conditions_only,stress,S-r2-2-1-blind,unknown_alias,substrate thickness selection bandh phaseb background frequency,r2-2-1,2,r2-1-2 r2-2-1 r2-0-0 r2-0-1 r2-0-2
+conditions_only,stress,S-r3-0-2-known,distractor,subtract connector fixture subghz release background frequency,r3-0-2,1,r3-0-2 r3-1-1 r3-2-0 r3-0-0 r3-0-1
+conditions_only,stress,S-r3-0-2-blind,unknown_alias,calibrate port before testing bandl phasec background frequency,r3-0-2,0,r2-1-2 r2-2-1 r4-0-1 r4-1-0 r1-2-2
+conditions_only,stress,S-r3-1-1-known,distractor,subtract connector fixture microwave validation background frequency,r3-1-1,1,r3-1-1 r3-0-2 r3-2-0 r3-0-1 r3-1-0
+conditions_only,stress,S-r3-1-1-blind,unknown_alias,calibrate port before testing bandm phaseb background frequency,r3-1-1,0,r2-1-2 r2-2-1 r4-0-1 r4-1-0 r1-2-2
+conditions_only,stress,S-r3-2-0-known,distractor,subtract connector fixture mmwave early background frequency,r3-2-0,1,r3-2-0 r3-0-2 r3-1-1 r3-0-0 r3-1-0
+conditions_only,stress,S-r3-2-0-blind,unknown_alias,calibrate port before testing bandh phasea background frequency,r3-2-0,0,r2-1-2 r2-2-1 r4-0-1 r4-1-0 r1-2-2
+conditions_only,stress,S-r4-0-1-known,distractor,polarization pattern test subghz validation background frequency,r4-0-1,1,r4-0-1 r4-1-0 r4-0-0 r4-0-2 r4-1-1
+conditions_only,stress,S-r4-0-1-blind,unknown_alias,gain versus direction bandl phaseb background frequency,r4-0-1,1,r4-0-1 r4-1-0 r4-0-0 r4-0-2 r4-1-1
+conditions_only,stress,S-r4-1-0-known,distractor,polarization pattern test microwave early background frequency,r4-1-0,1,r4-1-0 r4-0-1 r4-0-0 r4-1-1 r4-1-2
+conditions_only,stress,S-r4-1-0-blind,unknown_alias,gain versus direction bandm phasea background frequency,r4-1-0,2,r4-0-1 r4-1-0 r4-0-0 r4-0-2 r4-1-1
+conditions_only,stress,S-r4-2-2-known,distractor,polarization pattern test mmwave release background edge,r4-2-2,1,r4-2-2 r4-0-2 r4-1-2 r4-2-0 r4-2-1
+conditions_only,stress,S-r4-2-2-blind,unknown_alias,gain versus direction bandh phasec background edge,r4-2-2,1,r4-2-2 r4-0-0 r4-0-1 r4-0-2 r4-1-0
+conditions_only,stress,S-r5-0-0-known,distractor,adjacent port interaction subghz early background frequency,r5-0-0,1,r5-0-0 r5-0-1 r5-0-2 r5-1-0 r5-2-0
+conditions_only,stress,S-r5-0-0-blind,unknown_alias,decouple antenna elements bandl phasea background frequency,r5-0-0,0,r1-2-2 r1-0-0 r1-0-1 r1-0-2 r1-1-0
+conditions_only,stress,S-r5-1-2-known,distractor,adjacent port interaction microwave release background edge,r5-1-2,1,r5-1-2 r5-2-1 r5-0-2 r5-1-0 r5-1-1
+conditions_only,stress,S-r5-1-2-blind,unknown_alias,decouple antenna elements bandm phasec background edge,r5-1-2,0,r1-0-0 r1-0-1 r1-0-2 r1-1-0 r1-1-1
+conditions_only,stress,S-r5-2-1-known,distractor,adjacent port interaction mmwave validation background edge,r5-2-1,1,r5-2-1 r5-1-2 r5-0-1 r5-1-1 r5-2-0
+conditions_only,stress,S-r5-2-1-blind,unknown_alias,decouple antenna elements bandh phaseb background edge,r5-2-1,0,r1-0-0 r1-0-1 r1-0-2 r1-1-0 r1-1-1
+conditions_only,stress,S-r6-0-2-known,distractor,find frequency endpoints subghz release background edge,r6-0-2,1,r6-0-2 r1-2-2 r6-1-1 r6-2-0 r1-0-2
+conditions_only,stress,S-r6-0-2-blind,unknown_alias,choose sweep interval bandl phasec background edge,r6-0-2,1,r6-0-2 r6-1-1 r6-2-0 r6-0-0 r6-0-1
+conditions_only,stress,S-r6-1-1-known,distractor,find frequency endpoints microwave validation background edge,r6-1-1,1,r6-1-1 r1-2-2 r6-0-2 r6-2-0 r1-1-1
+conditions_only,stress,S-r6-1-1-blind,unknown_alias,choose sweep interval bandm phaseb background edge,r6-1-1,2,r6-0-2 r6-1-1 r6-2-0 r6-0-0 r6-0-1
+conditions_only,stress,S-r6-2-0-known,distractor,find frequency endpoints mmwave early background edge,r6-2-0,1,r6-2-0 r1-2-2 r6-0-2 r6-1-1 r1-2-0
+conditions_only,stress,S-r6-2-0-blind,unknown_alias,choose sweep interval bandh phasea background edge,r6-2-0,3,r6-0-2 r6-1-1 r6-2-0 r6-0-0 r6-0-1
+conditions_only,stress,S-r7-0-1-known,distractor,assembled cover perturbation subghz validation background edge,r7-0-1,1,r7-0-1 r7-1-0 r7-0-0 r7-0-2 r7-1-1
+conditions_only,stress,S-r7-0-1-blind,unknown_alias,plastic shell shifts resonance bandl phaseb background edge,r7-0-1,4,r6-0-2 r6-1-1 r6-2-0 r7-0-1 r7-1-0
+conditions_only,stress,S-r7-1-0-known,distractor,assembled cover perturbation microwave early background edge,r7-1-0,1,r7-1-0 r7-0-1 r7-0-0 r7-1-1 r7-1-2
+conditions_only,stress,S-r7-1-0-blind,unknown_alias,plastic shell shifts resonance bandm phasea background edge,r7-1-0,5,r6-0-2 r6-1-1 r6-2-0 r7-0-1 r7-1-0
+conditions_only,stress,S-r7-2-2-known,distractor,assembled cover perturbation mmwave release background chamber,r7-2-2,1,r7-2-2 r7-0-2 r7-1-2 r7-2-0 r7-2-1
+conditions_only,stress,S-r7-2-2-blind,unknown_alias,plastic shell shifts resonance bandh phasec background chamber,r7-2-2,1,r7-2-2 r6-0-0 r6-0-1 r6-0-2 r6-1-0
+feedback_loop,feedback,F-r0-0-0-0,standard,feed match adjustment low prototype rule,r0-0-0,1,r0-0-0 r0-0-1 r0-0-2 r0-1-0 r0-2-0
+feedback_loop,feedback,F-r0-0-0-1,standard,reflection after feed trim lf proto rule,r0-0-0,1,r0-0-0 r0-0-1 r0-0-2 r0-1-0 r0-2-0
+feedback_loop,feedback,F-r0-1-2-0,standard,feed match adjustment mid production rule,r0-1-2,1,r0-1-2 r0-0-2 r0-1-0 r0-1-1 r0-2-2
+feedback_loop,feedback,F-r0-1-2-1,standard,reflection after feed trim mf prod rule,r0-1-2,1,r0-1-2 r0-0-2 r0-1-0 r0-1-1 r0-2-2
+feedback_loop,feedback,F-r0-2-1-0,standard,feed match adjustment high qualification rule,r0-2-1,1,r0-2-1 r0-0-1 r0-1-1 r0-2-0 r0-2-2
+feedback_loop,feedback,F-r0-2-1-1,standard,reflection after feed trim hf qual rule,r0-2-1,1,r0-2-1 r0-0-1 r0-1-1 r0-2-0 r0-2-2
+feedback_loop,feedback,F-r1-0-2-0,standard,ground edge clearance low production rule,r1-0-2,1,r1-0-2 r1-0-0 r1-0-1 r1-1-2 r1-2-2
+feedback_loop,feedback,F-r1-0-2-1,standard,copper keepout spacing lf prod rule,r1-0-2,1,r1-0-2 r1-0-0 r1-0-1 r1-1-2 r1-2-2
+feedback_loop,feedback,F-r1-1-1-0,standard,ground edge clearance mid qualification rule,r1-1-1,1,r1-1-1 r1-0-1 r1-1-0 r1-1-2 r1-2-1
+feedback_loop,feedback,F-r1-1-1-1,standard,copper keepout spacing mf qual rule,r1-1-1,1,r1-1-1 r1-0-1 r1-1-0 r1-1-2 r1-2-1
+feedback_loop,feedback,F-r1-2-0-0,standard,ground edge clearance high prototype rule,r1-2-0,1,r1-2-0 r1-0-0 r1-1-0 r1-2-1 r1-2-2
+feedback_loop,feedback,F-r1-2-0-1,standard,copper keepout spacing hf proto rule,r1-2-0,1,r1-2-0 r1-0-0 r1-1-0 r1-2-1 r1-2-2
+feedback_loop,feedback,F-r2-0-1-0,standard,laminate thickness choice low qualification rule,r2-0-1,1,r2-0-1 r2-0-0 r2-0-2 r2-1-1 r2-2-1
+feedback_loop,feedback,F-r2-0-1-1,standard,stackup material dielectric lf qual rule,r2-0-1,1,r2-0-1 r2-0-0 r2-0-2 r2-1-1 r2-2-1
+feedback_loop,feedback,F-r2-1-0-0,standard,laminate thickness choice mid prototype rule,r2-1-0,1,r2-1-0 r2-0-0 r2-1-1 r2-1-2 r2-2-0
+feedback_loop,feedback,F-r2-1-0-1,standard,stackup material dielectric mf proto rule,r2-1-0,1,r2-1-0 r2-0-0 r2-1-1 r2-1-2 r2-2-0
+feedback_loop,feedback,F-r2-2-2-0,standard,laminate thickness choice high production rule,r2-2-2,1,r2-2-2 r2-0-2 r2-1-2 r2-2-0 r2-2-1
+feedback_loop,feedback,F-r2-2-2-1,standard,stackup material dielectric hf prod rule,r2-2-2,1,r2-2-2 r2-0-2 r2-1-2 r2-2-0 r2-2-1
+feedback_loop,feedback,F-r3-0-0-0,standard,deembed connector launch low prototype rule,r3-0-0,1,r3-0-0 r3-0-1 r3-0-2 r3-1-0 r3-2-0
+feedback_loop,feedback,F-r3-0-0-1,standard,fixture calibration plane lf proto rule,r3-0-0,1,r3-0-0 r3-0-1 r3-0-2 r3-1-0 r3-2-0
+feedback_loop,feedback,F-r3-1-2-0,standard,deembed connector launch mid production rule,r3-1-2,1,r3-1-2 r3-0-2 r3-1-0 r3-1-1 r3-2-2
+feedback_loop,feedback,F-r3-1-2-1,standard,fixture calibration plane mf prod rule,r3-1-2,1,r3-1-2 r3-0-2 r3-1-0 r3-1-1 r3-2-2
+feedback_loop,feedback,F-r3-2-1-0,standard,deembed connector launch high qualification rule,r3-2-1,1,r3-2-1 r3-0-1 r3-1-1 r3-2-0 r3-2-2
+feedback_loop,feedback,F-r3-2-1-1,standard,fixture calibration plane hf qual rule,r3-2-1,1,r3-2-1 r3-0-1 r3-1-1 r3-2-0 r3-2-2
+feedback_loop,feedback,F-r4-0-2-0,standard,measure chamber gain low production rule,r4-0-2,1,r4-0-2 r4-0-0 r4-0-1 r4-1-2 r4-2-2
+feedback_loop,feedback,F-r4-0-2-1,standard,check radiation pattern lf prod rule,r4-0-2,1,r4-0-2 r4-0-0 r4-0-1 r4-1-2 r4-2-2
+feedback_loop,feedback,F-r4-1-1-0,standard,measure chamber gain mid qualification rule,r4-1-1,1,r4-1-1 r4-0-1 r4-1-0 r4-1-2 r4-2-1
+feedback_loop,feedback,F-r4-1-1-1,standard,check radiation pattern mf qual rule,r4-1-1,1,r4-1-1 r4-0-1 r4-1-0 r4-1-2 r4-2-1
+feedback_loop,feedback,F-r4-2-0-0,standard,measure chamber gain high prototype rule,r4-2-0,1,r4-2-0 r4-0-0 r4-1-0 r4-2-1 r4-2-2
+feedback_loop,feedback,F-r4-2-0-1,standard,check radiation pattern hf proto rule,r4-2-0,1,r4-2-0 r4-0-0 r4-1-0 r4-2-1 r4-2-2
+feedback_loop,feedback,F-r5-0-1-0,standard,isolation between ports low qualification rule,r5-0-1,1,r5-0-1 r5-0-0 r5-0-2 r5-1-1 r5-2-1
+feedback_loop,feedback,F-r5-0-1-1,standard,coupling adjacent pair lf qual rule,r5-0-1,1,r5-0-1 r5-0-0 r5-0-2 r5-1-1 r5-2-1
+feedback_loop,feedback,F-r5-1-0-0,standard,isolation between ports mid prototype rule,r5-1-0,1,r5-1-0 r5-0-0 r5-1-1 r5-1-2 r5-2-0
+feedback_loop,feedback,F-r5-1-0-1,standard,coupling adjacent pair mf proto rule,r5-1-0,1,r5-1-0 r5-0-0 r5-1-1 r5-1-2 r5-2-0
+feedback_loop,feedback,F-r5-2-2-0,standard,isolation between ports high production rule,r5-2-2,1,r5-2-2 r0-2-2 r5-0-2 r5-1-2 r5-2-0
+feedback_loop,feedback,F-r5-2-2-1,standard,coupling adjacent pair hf prod rule,r5-2-2,1,r5-2-2 r5-0-2 r5-1-2 r5-2-0 r5-2-1
+feedback_loop,feedback,F-r6-0-0-0,standard,sweep frequency bandwidth low prototype rule,r6-0-0,1,r6-0-0 r6-0-1 r6-0-2 r6-1-0 r6-2-0
+feedback_loop,feedback,F-r6-0-0-1,standard,resonance marker spacing lf proto rule,r6-0-0,1,r6-0-0 r6-0-1 r6-0-2 r6-1-0 r6-2-0
+feedback_loop,feedback,F-r6-1-2-0,standard,sweep frequency bandwidth mid production rule,r6-1-2,1,r6-1-2 r6-0-2 r6-1-0 r6-1-1 r6-2-2
+feedback_loop,feedback,F-r6-1-2-1,standard,resonance marker spacing mf prod rule,r6-1-2,1,r6-1-2 r6-0-2 r6-1-0 r6-1-1 r6-2-2
+feedback_loop,feedback,F-r6-2-1-0,standard,sweep frequency bandwidth high qualification rule,r6-2-1,1,r6-2-1 r6-0-1 r6-1-1 r6-2-0 r6-2-2
+feedback_loop,feedback,F-r6-2-1-1,standard,resonance marker spacing hf qual rule,r6-2-1,1,r6-2-1 r6-0-1 r6-1-1 r6-2-0 r6-2-2
+feedback_loop,feedback,F-r7-0-2-0,standard,housing detune after assembly low production rule,r7-0-2,1,r7-0-2 r7-0-0 r7-0-1 r7-1-2 r7-2-2
+feedback_loop,feedback,F-r7-0-2-1,standard,impact of plastic cover lf prod rule,r7-0-2,1,r7-0-2 r7-0-0 r7-0-1 r7-1-2 r7-2-2
+feedback_loop,feedback,F-r7-1-1-0,standard,housing detune after assembly mid qualification rule,r7-1-1,1,r7-1-1 r7-0-1 r7-1-0 r7-1-2 r7-2-1
+feedback_loop,feedback,F-r7-1-1-1,standard,impact of plastic cover mf qual rule,r7-1-1,1,r7-1-1 r7-0-1 r7-1-0 r7-1-2 r7-2-1
+feedback_loop,feedback,F-r7-2-0-0,standard,housing detune after assembly high prototype rule,r7-2-0,1,r7-2-0 r7-0-0 r7-1-0 r7-2-1 r7-2-2
+feedback_loop,feedback,F-r7-2-0-1,standard,impact of plastic cover hf proto rule,r7-2-0,1,r7-2-0 r7-0-0 r7-1-0 r7-2-1 r7-2-2
+feedback_loop,test,T-r0-0-1-0,standard,which guidance covers adjust the impedance network lf validation,r0-0-1,1,r0-0-1 r0-0-0 r0-0-2 r0-1-1 r0-2-1
+feedback_loop,test,T-r0-0-1-1,standard,which guidance covers tuning input match subghz qual,r0-0-1,1,r0-0-1 r0-0-0 r0-0-2 r0-1-1 r0-2-1
+feedback_loop,test,T-r0-1-0-0,standard,which guidance covers adjust the impedance network mf early,r0-1-0,1,r0-1-0 r0-0-0 r0-1-1 r0-1-2 r0-2-0
+feedback_loop,test,T-r0-1-0-1,standard,which guidance covers tuning input match microwave proto,r0-1-0,1,r0-1-0 r0-0-0 r0-1-1 r0-1-2 r0-2-0
+feedback_loop,test,T-r0-2-2-0,standard,which guidance covers adjust the impedance network hf release,r0-2-2,1,r0-2-2 r0-0-2 r0-1-2 r0-2-0 r0-2-1
+feedback_loop,test,T-r0-2-2-1,standard,which guidance covers tuning input match mmwave prod,r0-2-2,1,r0-2-2 r0-0-2 r0-1-2 r0-2-0 r0-2-1
+feedback_loop,test,T-r1-0-0-0,standard,which guidance covers setback of conductive fill lf early,r1-0-0,2,r0-0-0 r1-0-0 r2-0-0 r3-0-0 r4-0-0
+feedback_loop,test,T-r1-0-0-1,standard,which guidance covers reserve area around the radiator subghz proto,r1-0-0,2,r0-0-0 r1-0-0 r2-0-0 r3-0-0 r4-0-0
+feedback_loop,test,T-r1-1-2-0,standard,which guidance covers setback of conductive fill mf release,r1-1-2,2,r0-1-2 r1-1-2 r2-1-2 r3-1-2 r4-1-2
+feedback_loop,test,T-r1-1-2-1,standard,which guidance covers reserve area around the radiator microwave prod,r1-1-2,2,r0-1-2 r1-1-2 r2-1-2 r3-1-2 r4-1-2
+feedback_loop,test,T-r1-2-1-0,standard,which guidance covers setback of conductive fill hf validation,r1-2-1,2,r0-2-1 r1-2-1 r2-2-1 r3-2-1 r4-2-1
+feedback_loop,test,T-r1-2-1-1,standard,which guidance covers reserve area around the radiator mmwave qual,r1-2-1,2,r0-2-1 r1-2-1 r2-2-1 r3-2-1 r4-2-1
+feedback_loop,test,T-r2-0-2-0,standard,which guidance covers select board substrate lf release,r2-0-2,1,r2-0-2 r2-0-0 r2-0-1 r2-1-2 r2-2-2
+feedback_loop,test,T-r2-0-2-1,standard,which guidance covers board layer permittivity subghz prod,r2-0-2,3,r0-0-2 r1-0-2 r2-0-2 r3-0-2 r4-0-2
+feedback_loop,test,T-r2-1-1-0,standard,which guidance covers select board substrate mf validation,r2-1-1,1,r2-1-1 r2-0-1 r2-1-0 r2-1-2 r2-2-1
+feedback_loop,test,T-r2-1-1-1,standard,which guidance covers board layer permittivity microwave qual,r2-1-1,3,r0-1-1 r1-1-1 r2-1-1 r3-1-1 r4-1-1
+feedback_loop,test,T-r2-2-0-0,standard,which guidance covers select board substrate hf early,r2-2-0,1,r2-2-0 r2-0-0 r2-1-0 r2-2-1 r2-2-2
+feedback_loop,test,T-r2-2-0-1,standard,which guidance covers board layer permittivity mmwave proto,r2-2-0,3,r0-2-0 r1-2-0 r2-2-0 r3-2-0 r4-2-0
+feedback_loop,test,T-r3-0-1-0,standard,which guidance covers remove the test adaptor response lf validation,r3-0-1,4,r0-0-1 r1-0-1 r2-0-1 r3-0-1 r4-0-1
+feedback_loop,test,T-r3-0-1-1,standard,which guidance covers shift measurement reference subghz qual,r3-0-1,1,r3-0-1 r3-0-0 r3-0-2 r3-1-1 r3-2-1
+feedback_loop,test,T-r3-1-0-0,standard,which guidance covers remove the test adaptor response mf early,r3-1-0,4,r0-1-0 r1-1-0 r2-1-0 r3-1-0 r4-1-0
+feedback_loop,test,T-r3-1-0-1,standard,which guidance covers shift measurement reference microwave proto,r3-1-0,1,r3-1-0 r3-0-0 r3-1-1 r3-1-2 r3-2-0
+feedback_loop,test,T-r3-2-2-0,standard,which guidance covers remove the test adaptor response hf release,r3-2-2,4,r0-2-2 r1-2-2 r2-2-2 r3-2-2 r4-2-2
+feedback_loop,test,T-r3-2-2-1,standard,which guidance covers shift measurement reference mmwave prod,r3-2-2,1,r3-2-2 r3-0-2 r3-1-2 r3-2-0 r3-2-1
+feedback_loop,test,T-r4-0-0-0,standard,which guidance covers measure azimuth direction lf early,r4-0-0,1,r4-0-0 r4-0-1 r4-0-2 r4-1-0 r4-2-0
+feedback_loop,test,T-r4-0-0-1,standard,which guidance covers compare far field orientation subghz proto,r4-0-0,1,r4-0-0 r4-0-1 r4-0-2 r4-1-0 r4-2-0
+feedback_loop,test,T-r4-1-2-0,standard,which guidance covers measure azimuth direction mf release,r4-1-2,1,r4-1-2 r4-0-2 r4-1-0 r4-1-1 r4-2-2
+feedback_loop,test,T-r4-1-2-1,standard,which guidance covers compare far field orientation microwave prod,r4-1-2,1,r4-1-2 r4-0-2 r4-1-0 r4-1-1 r4-2-2
+feedback_loop,test,T-r4-2-1-0,standard,which guidance covers measure azimuth direction hf validation,r4-2-1,1,r4-2-1 r4-0-1 r4-1-1 r4-2-0 r4-2-2
+feedback_loop,test,T-r4-2-1-1,standard,which guidance covers compare far field orientation mmwave qual,r4-2-1,1,r4-2-1 r4-0-1 r4-1-1 r4-2-0 r4-2-2
+feedback_loop,test,T-r5-0-2-0,standard,which guidance covers separate the two antennas lf release,r5-0-2,0,r0-0-2 r1-0-2 r2-0-2 r3-0-2 r4-0-2
+feedback_loop,test,T-r5-0-2-1,standard,which guidance covers crosstalk across ports subghz prod,r5-0-2,1,r5-0-2 r5-0-0 r5-0-1 r5-1-2 r5-2-2
+feedback_loop,test,T-r5-1-1-0,standard,which guidance covers separate the two antennas mf validation,r5-1-1,0,r0-1-1 r1-1-1 r2-1-1 r3-1-1 r4-1-1
+feedback_loop,test,T-r5-1-1-1,standard,which guidance covers crosstalk across ports microwave qual,r5-1-1,1,r5-1-1 r5-0-1 r5-1-0 r5-1-2 r5-2-1
+feedback_loop,test,T-r5-2-0-0,standard,which guidance covers separate the two antennas hf early,r5-2-0,0,r0-2-0 r1-2-0 r2-2-0 r3-2-0 r4-2-0
+feedback_loop,test,T-r5-2-0-1,standard,which guidance covers crosstalk across ports mmwave proto,r5-2-0,1,r5-2-0 r5-0-0 r5-1-0 r5-2-1 r5-2-2
+feedback_loop,test,T-r6-0-1-0,standard,which guidance covers estimate operating bandwidth lf validation,r6-0-1,1,r6-0-1 r6-0-0 r6-0-2 r6-1-1 r6-2-1
+feedback_loop,test,T-r6-0-1-1,standard,which guidance covers capture the passband span subghz qual,r6-0-1,1,r6-0-1 r6-0-0 r6-0-2 r6-1-1 r6-2-1
+feedback_loop,test,T-r6-1-0-0,standard,which guidance covers estimate operating bandwidth mf early,r6-1-0,1,r6-1-0 r6-0-0 r6-1-1 r6-1-2 r6-2-0
+feedback_loop,test,T-r6-1-0-1,standard,which guidance covers capture the passband span microwave proto,r6-1-0,1,r6-1-0 r6-0-0 r6-1-1 r6-1-2 r6-2-0
+feedback_loop,test,T-r6-2-2-0,standard,which guidance covers estimate operating bandwidth hf release,r6-2-2,1,r6-2-2 r6-0-2 r6-1-2 r6-2-0 r6-2-1
+feedback_loop,test,T-r6-2-2-1,standard,which guidance covers capture the passband span mmwave prod,r6-2-2,1,r6-2-2 r6-0-2 r6-1-2 r6-2-0 r6-2-1
+feedback_loop,test,T-r7-0-0-0,standard,which guidance covers mount inside the enclosure lf early,r7-0-0,1,r7-0-0 r7-0-1 r7-0-2 r7-1-0 r7-2-0
+feedback_loop,test,T-r7-0-0-1,standard,which guidance covers retune after fitting case subghz proto,r7-0-0,0,r0-0-0 r1-0-0 r2-0-0 r3-0-0 r4-0-0
+feedback_loop,test,T-r7-1-2-0,standard,which guidance covers mount inside the enclosure mf release,r7-1-2,1,r7-1-2 r7-0-2 r7-1-0 r7-1-1 r7-2-2
+feedback_loop,test,T-r7-1-2-1,standard,which guidance covers retune after fitting case microwave prod,r7-1-2,0,r0-1-2 r1-1-2 r2-1-2 r3-1-2 r4-1-2
+feedback_loop,test,T-r7-2-1-0,standard,which guidance covers mount inside the enclosure hf validation,r7-2-1,1,r7-2-1 r7-0-1 r7-1-1 r7-2-0 r7-2-2
+feedback_loop,test,T-r7-2-1-1,standard,which guidance covers retune after fitting case mmwave qual,r7-2-1,0,r0-2-1 r1-2-1 r2-2-1 r3-2-1 r4-2-1
+feedback_loop,stress,S-r0-0-2-known,distractor,return loss at input subghz release background connector,r0-0-2,1,r0-0-2 r3-0-2 r2-0-0 r1-0-1 r3-0-0
+feedback_loop,stress,S-r0-0-2-blind,unknown_alias,bring the port to target impedance bandl phasec background connector,r0-0-2,1,r0-0-2 r0-1-1 r0-2-0 r0-0-0 r0-0-1
+feedback_loop,stress,S-r0-1-1-known,distractor,return loss at input microwave validation background connector,r0-1-1,1,r0-1-1 r3-1-1 r1-0-1 r1-1-0 r3-0-1
+feedback_loop,stress,S-r0-1-1-blind,unknown_alias,bring the port to target impedance bandm phaseb background connector,r0-1-1,2,r0-0-2 r0-1-1 r0-2-0 r0-0-0 r0-0-1
+feedback_loop,stress,S-r0-2-0-known,distractor,return loss at input mmwave early background connector,r0-2-0,1,r0-2-0 r3-2-0 r2-0-0 r1-1-0 r3-0-0
+feedback_loop,stress,S-r0-2-0-blind,unknown_alias,bring the port to target impedance bandh phasea background connector,r0-2-0,3,r0-0-2 r0-1-1 r0-2-0 r0-0-0 r0-0-1
+feedback_loop,stress,S-r1-0-1-known,distractor,metal clearance next to radiator subghz validation background connector,r1-0-1,1,r1-0-1 r1-1-0 r1-0-0 r1-0-2 r1-1-1
+feedback_loop,stress,S-r1-0-1-blind,unknown_alias,distance from board edge copper bandl phaseb background connector,r1-0-1,1,r1-0-1 r1-1-0 r1-0-0 r1-0-2 r1-1-1
+feedback_loop,stress,S-r1-1-0-known,distractor,metal clearance next to radiator microwave early background connector,r1-1-0,1,r1-1-0 r1-0-1 r1-0-0 r1-1-1 r1-1-2
+feedback_loop,stress,S-r1-1-0-blind,unknown_alias,distance from board edge copper bandm phasea background connector,r1-1-0,2,r1-0-1 r1-1-0 r1-0-0 r1-0-2 r1-1-1
+feedback_loop,stress,S-r1-2-2-known,distractor,metal clearance next to radiator mmwave release background frequency,r1-2-2,1,r1-2-2 r1-0-2 r1-1-2 r1-2-0 r1-2-1
+feedback_loop,stress,S-r1-2-2-blind,unknown_alias,distance from board edge copper bandh phasec background frequency,r1-2-2,1,r1-2-2 r1-0-0 r1-0-1 r1-0-2 r1-1-0
+feedback_loop,stress,S-r2-0-0-known,distractor,material selection for insulating layer subghz early background connector,r2-0-0,1,r2-0-0 r2-0-1 r2-0-2 r2-1-0 r2-2-0
+feedback_loop,stress,S-r2-0-0-blind,unknown_alias,substrate thickness selection bandl phasea background connector,r2-0-0,1,r2-0-0 r2-0-1 r2-0-2 r2-1-0 r2-1-1
+feedback_loop,stress,S-r2-1-2-known,distractor,material selection for insulating layer microwave release background frequency,r2-1-2,1,r2-1-2 r2-2-1 r2-0-2 r2-1-0 r2-1-1
+feedback_loop,stress,S-r2-1-2-blind,unknown_alias,substrate thickness selection bandm phasec background frequency,r2-1-2,1,r2-1-2 r2-2-1 r2-0-0 r2-0-1 r2-0-2
+feedback_loop,stress,S-r2-2-1-known,distractor,material selection for insulating layer mmwave validation background frequency,r2-2-1,1,r2-2-1 r2-1-2 r2-0-1 r2-1-1 r2-2-0
+feedback_loop,stress,S-r2-2-1-blind,unknown_alias,substrate thickness selection bandh phaseb background frequency,r2-2-1,2,r2-1-2 r2-2-1 r2-0-0 r2-0-1 r2-0-2
+feedback_loop,stress,S-r3-0-2-known,distractor,subtract connector fixture subghz release background frequency,r3-0-2,1,r3-0-2 r3-1-1 r3-2-0 r3-0-0 r3-0-1
+feedback_loop,stress,S-r3-0-2-blind,unknown_alias,calibrate port before testing bandl phasec background frequency,r3-0-2,0,r2-1-2 r2-2-1 r4-0-1 r4-1-0 r1-2-2
+feedback_loop,stress,S-r3-1-1-known,distractor,subtract connector fixture microwave validation background frequency,r3-1-1,1,r3-1-1 r3-0-2 r3-2-0 r3-0-1 r3-1-0
+feedback_loop,stress,S-r3-1-1-blind,unknown_alias,calibrate port before testing bandm phaseb background frequency,r3-1-1,0,r2-1-2 r2-2-1 r4-0-1 r4-1-0 r1-2-2
+feedback_loop,stress,S-r3-2-0-known,distractor,subtract connector fixture mmwave early background frequency,r3-2-0,1,r3-2-0 r3-0-2 r3-1-1 r3-0-0 r3-1-0
+feedback_loop,stress,S-r3-2-0-blind,unknown_alias,calibrate port before testing bandh phasea background frequency,r3-2-0,0,r2-1-2 r2-2-1 r4-0-1 r4-1-0 r1-2-2
+feedback_loop,stress,S-r4-0-1-known,distractor,polarization pattern test subghz validation background frequency,r4-0-1,1,r4-0-1 r4-1-0 r4-0-0 r4-0-2 r4-1-1
+feedback_loop,stress,S-r4-0-1-blind,unknown_alias,gain versus direction bandl phaseb background frequency,r4-0-1,1,r4-0-1 r4-1-0 r4-0-0 r4-0-2 r4-1-1
+feedback_loop,stress,S-r4-1-0-known,distractor,polarization pattern test microwave early background frequency,r4-1-0,1,r4-1-0 r4-0-1 r4-0-0 r4-1-1 r4-1-2
+feedback_loop,stress,S-r4-1-0-blind,unknown_alias,gain versus direction bandm phasea background frequency,r4-1-0,2,r4-0-1 r4-1-0 r4-0-0 r4-0-2 r4-1-1
+feedback_loop,stress,S-r4-2-2-known,distractor,polarization pattern test mmwave release background edge,r4-2-2,1,r4-2-2 r4-0-2 r4-1-2 r4-2-0 r4-2-1
+feedback_loop,stress,S-r4-2-2-blind,unknown_alias,gain versus direction bandh phasec background edge,r4-2-2,1,r4-2-2 r4-0-0 r4-0-1 r4-0-2 r4-1-0
+feedback_loop,stress,S-r5-0-0-known,distractor,adjacent port interaction subghz early background frequency,r5-0-0,1,r5-0-0 r5-0-1 r5-0-2 r5-1-0 r5-2-0
+feedback_loop,stress,S-r5-0-0-blind,unknown_alias,decouple antenna elements bandl phasea background frequency,r5-0-0,0,r1-2-2 r1-0-0 r1-0-1 r1-0-2 r1-1-0
+feedback_loop,stress,S-r5-1-2-known,distractor,adjacent port interaction microwave release background edge,r5-1-2,1,r5-1-2 r5-2-1 r5-0-2 r5-1-0 r5-1-1
+feedback_loop,stress,S-r5-1-2-blind,unknown_alias,decouple antenna elements bandm phasec background edge,r5-1-2,0,r1-0-0 r1-0-1 r1-0-2 r1-1-0 r1-1-1
+feedback_loop,stress,S-r5-2-1-known,distractor,adjacent port interaction mmwave validation background edge,r5-2-1,1,r5-2-1 r5-1-2 r5-0-1 r5-1-1 r5-2-0
+feedback_loop,stress,S-r5-2-1-blind,unknown_alias,decouple antenna elements bandh phaseb background edge,r5-2-1,0,r1-0-0 r1-0-1 r1-0-2 r1-1-0 r1-1-1
+feedback_loop,stress,S-r6-0-2-known,distractor,find frequency endpoints subghz release background edge,r6-0-2,1,r6-0-2 r1-2-2 r6-1-1 r6-2-0 r1-0-2
+feedback_loop,stress,S-r6-0-2-blind,unknown_alias,choose sweep interval bandl phasec background edge,r6-0-2,1,r6-0-2 r6-1-1 r6-2-0 r6-0-0 r6-0-1
+feedback_loop,stress,S-r6-1-1-known,distractor,find frequency endpoints microwave validation background edge,r6-1-1,1,r6-1-1 r1-2-2 r6-0-2 r6-2-0 r1-1-1
+feedback_loop,stress,S-r6-1-1-blind,unknown_alias,choose sweep interval bandm phaseb background edge,r6-1-1,2,r6-0-2 r6-1-1 r6-2-0 r6-0-0 r6-0-1
+feedback_loop,stress,S-r6-2-0-known,distractor,find frequency endpoints mmwave early background edge,r6-2-0,1,r6-2-0 r1-2-2 r6-0-2 r6-1-1 r1-2-0
+feedback_loop,stress,S-r6-2-0-blind,unknown_alias,choose sweep interval bandh phasea background edge,r6-2-0,3,r6-0-2 r6-1-1 r6-2-0 r6-0-0 r6-0-1
+feedback_loop,stress,S-r7-0-1-known,distractor,assembled cover perturbation subghz validation background edge,r7-0-1,1,r7-0-1 r7-1-0 r7-0-0 r7-0-2 r7-1-1
+feedback_loop,stress,S-r7-0-1-blind,unknown_alias,plastic shell shifts resonance bandl phaseb background edge,r7-0-1,4,r6-0-2 r6-1-1 r6-2-0 r7-0-1 r7-1-0
+feedback_loop,stress,S-r7-1-0-known,distractor,assembled cover perturbation microwave early background edge,r7-1-0,1,r7-1-0 r7-0-1 r7-0-0 r7-1-1 r7-1-2
+feedback_loop,stress,S-r7-1-0-blind,unknown_alias,plastic shell shifts resonance bandm phasea background edge,r7-1-0,5,r6-0-2 r6-1-1 r6-2-0 r7-0-1 r7-1-0
+feedback_loop,stress,S-r7-2-2-known,distractor,assembled cover perturbation mmwave release background chamber,r7-2-2,1,r7-2-2 r7-0-2 r7-1-2 r7-2-0 r7-2-1
+feedback_loop,stress,S-r7-2-2-blind,unknown_alias,plastic shell shifts resonance bandh phasec background chamber,r7-2-2,1,r7-2-2 r6-0-0 r6-0-1 r6-0-2 r6-1-0
+random_0,feedback,F-r0-0-0-0,standard,feed match adjustment low prototype rule,r0-0-0,1,r0-0-0 r0-1-0 r0-2-0 r2-0-0 r4-0-0
+random_0,feedback,F-r0-0-0-1,standard,reflection after feed trim lf proto rule,r0-0-0,1,r0-0-0 r0-1-0 r0-2-0 r0-0-1 r0-0-2
+random_0,feedback,F-r0-1-2-0,standard,feed match adjustment mid production rule,r0-1-2,1,r0-1-2 r0-0-2 r0-2-2 r2-1-2 r4-1-2
+random_0,feedback,F-r0-1-2-1,standard,reflection after feed trim mf prod rule,r0-1-2,1,r0-1-2 r0-0-2 r0-2-2 r0-1-0 r0-1-1
+random_0,feedback,F-r0-2-1-0,standard,feed match adjustment high qualification rule,r0-2-1,1,r0-2-1 r0-0-1 r0-1-1 r2-2-1 r4-2-1
+random_0,feedback,F-r0-2-1-1,standard,reflection after feed trim hf qual rule,r0-2-1,1,r0-2-1 r0-0-1 r0-1-1 r0-2-0 r0-2-2
+random_0,feedback,F-r1-0-2-0,standard,ground edge clearance low production rule,r1-0-2,1,r1-0-2 r1-1-2 r1-2-2 r6-0-2 r1-0-0
+random_0,feedback,F-r1-0-2-1,standard,copper keepout spacing lf prod rule,r1-0-2,1,r1-0-2 r1-1-2 r1-2-2 r1-0-0 r1-0-1
+random_0,feedback,F-r1-1-1-0,standard,ground edge clearance mid qualification rule,r1-1-1,1,r1-1-1 r1-0-1 r1-2-1 r6-1-1 r1-1-0
+random_0,feedback,F-r1-1-1-1,standard,copper keepout spacing mf qual rule,r1-1-1,1,r1-1-1 r1-0-1 r1-2-1 r1-1-0 r1-1-2
+random_0,feedback,F-r1-2-0-0,standard,ground edge clearance high prototype rule,r1-2-0,1,r1-2-0 r1-0-0 r1-1-0 r6-2-0 r1-2-1
+random_0,feedback,F-r1-2-0-1,standard,copper keepout spacing hf proto rule,r1-2-0,1,r1-2-0 r1-0-0 r1-1-0 r1-2-1 r1-2-2
+random_0,feedback,F-r2-0-1-0,standard,laminate thickness choice low qualification rule,r2-0-1,1,r2-0-1 r2-1-1 r2-2-1 r0-0-1 r4-0-1
+random_0,feedback,F-r2-0-1-1,standard,stackup material dielectric lf qual rule,r2-0-1,1,r2-0-1 r2-1-1 r2-2-1 r2-0-0 r2-0-2
+random_0,feedback,F-r2-1-0-0,standard,laminate thickness choice mid prototype rule,r2-1-0,1,r2-1-0 r2-0-0 r2-2-0 r0-1-0 r4-1-0
+random_0,feedback,F-r2-1-0-1,standard,stackup material dielectric mf proto rule,r2-1-0,1,r2-1-0 r2-0-0 r2-2-0 r2-1-1 r2-1-2
+random_0,feedback,F-r2-2-2-0,standard,laminate thickness choice high production rule,r2-2-2,1,r2-2-2 r2-0-2 r2-1-2 r5-2-2 r0-2-2
+random_0,feedback,F-r2-2-2-1,standard,stackup material dielectric hf prod rule,r2-2-2,1,r2-2-2 r2-0-2 r2-1-2 r2-2-0 r2-2-1
+random_0,feedback,F-r3-0-0-0,standard,deembed connector launch low prototype rule,r3-0-0,1,r3-0-0 r3-1-0 r3-2-0 r2-0-0 r3-0-1
+random_0,feedback,F-r3-0-0-1,standard,fixture calibration plane lf proto rule,r3-0-0,1,r3-0-0 r3-1-0 r3-2-0 r3-0-1 r3-0-2
+random_0,feedback,F-r3-1-2-0,standard,deembed connector launch mid production rule,r3-1-2,1,r3-1-2 r3-0-2 r3-2-2 r7-1-2 r3-1-0
+random_0,feedback,F-r3-1-2-1,standard,fixture calibration plane mf prod rule,r3-1-2,1,r3-1-2 r3-0-2 r3-2-2 r3-1-0 r3-1-1
+random_0,feedback,F-r3-2-1-0,standard,deembed connector launch high qualification rule,r3-2-1,1,r3-2-1 r3-0-1 r3-1-1 r7-2-1 r3-2-0
+random_0,feedback,F-r3-2-1-1,standard,fixture calibration plane hf qual rule,r3-2-1,1,r3-2-1 r3-0-1 r3-1-1 r3-2-0 r3-2-2
+random_0,feedback,F-r4-0-2-0,standard,measure chamber gain low production rule,r4-0-2,1,r4-0-2 r4-1-2 r4-2-2 r1-0-2 r0-0-2
+random_0,feedback,F-r4-0-2-1,standard,check radiation pattern lf prod rule,r4-0-2,1,r4-0-2 r4-1-2 r4-2-2 r4-0-0 r4-0-1
+random_0,feedback,F-r4-1-1-0,standard,measure chamber gain mid qualification rule,r4-1-1,1,r4-1-1 r4-0-1 r4-2-1 r1-1-1 r0-1-1
+random_0,feedback,F-r4-1-1-1,standard,check radiation pattern mf qual rule,r4-1-1,1,r4-1-1 r4-0-1 r4-2-1 r4-1-0 r4-1-2
+random_0,feedback,F-r4-2-0-0,standard,measure chamber gain high prototype rule,r4-2-0,1,r4-2-0 r4-0-0 r4-1-0 r1-2-0 r0-2-0
+random_0,feedback,F-r4-2-0-1,standard,check radiation pattern hf proto rule,r4-2-0,1,r4-2-0 r4-0-0 r4-1-0 r4-2-1 r4-2-2
+random_0,feedback,F-r5-0-1-0,standard,isolation between ports low qualification rule,r5-0-1,1,r5-0-1 r5-1-1 r5-2-1 r3-0-1 r0-0-1
+random_0,feedback,F-r5-0-1-1,standard,coupling adjacent pair lf qual rule,r5-0-1,1,r5-0-1 r5-1-1 r5-2-1 r5-0-0 r5-0-2
+random_0,feedback,F-r5-1-0-0,standard,isolation between ports mid prototype rule,r5-1-0,1,r5-1-0 r5-0-0 r5-2-0 r3-1-0 r0-1-0
+random_0,feedback,F-r5-1-0-1,standard,coupling adjacent pair mf proto rule,r5-1-0,1,r5-1-0 r5-0-0 r5-2-0 r5-1-1 r5-1-2
+random_0,feedback,F-r5-2-2-0,standard,isolation between ports high production rule,r5-2-2,1,r5-2-2 r0-2-2 r5-0-2 r5-1-2 r2-2-2
+random_0,feedback,F-r5-2-2-1,standard,coupling adjacent pair hf prod rule,r5-2-2,1,r5-2-2 r5-0-2 r5-1-2 r5-2-0 r5-2-1
+random_0,feedback,F-r6-0-0-0,standard,sweep frequency bandwidth low prototype rule,r6-0-0,1,r6-0-0 r6-1-0 r6-2-0 r5-0-0 r6-0-1
+random_0,feedback,F-r6-0-0-1,standard,resonance marker spacing lf proto rule,r6-0-0,1,r6-0-0 r6-1-0 r6-2-0 r1-0-0 r5-0-0
+random_0,feedback,F-r6-1-2-0,standard,sweep frequency bandwidth mid production rule,r6-1-2,1,r6-1-2 r6-0-2 r6-2-2 r2-1-2 r6-1-0
+random_0,feedback,F-r6-1-2-1,standard,resonance marker spacing mf prod rule,r6-1-2,1,r6-1-2 r6-0-2 r6-2-2 r1-1-2 r5-1-2
+random_0,feedback,F-r6-2-1-0,standard,sweep frequency bandwidth high qualification rule,r6-2-1,1,r6-2-1 r6-0-1 r6-1-1 r2-2-1 r6-2-0
+random_0,feedback,F-r6-2-1-1,standard,resonance marker spacing hf qual rule,r6-2-1,1,r6-2-1 r6-0-1 r6-1-1 r1-2-1 r5-2-1
+random_0,feedback,F-r7-0-2-0,standard,housing detune after assembly low production rule,r7-0-2,1,r7-0-2 r7-1-2 r7-2-2 r4-0-2 r7-0-0
+random_0,feedback,F-r7-0-2-1,standard,impact of plastic cover lf prod rule,r7-0-2,1,r7-0-2 r7-1-2 r7-2-2 r7-0-0 r7-0-1
+random_0,feedback,F-r7-1-1-0,standard,housing detune after assembly mid qualification rule,r7-1-1,1,r7-1-1 r7-0-1 r7-2-1 r4-1-1 r7-1-0
+random_0,feedback,F-r7-1-1-1,standard,impact of plastic cover mf qual rule,r7-1-1,1,r7-1-1 r7-0-1 r7-2-1 r7-1-0 r7-1-2
+random_0,feedback,F-r7-2-0-0,standard,housing detune after assembly high prototype rule,r7-2-0,1,r7-2-0 r7-0-0 r7-1-0 r4-2-0 r7-2-1
+random_0,feedback,F-r7-2-0-1,standard,impact of plastic cover hf proto rule,r7-2-0,1,r7-2-0 r7-0-0 r7-1-0 r7-2-1 r7-2-2
+random_0,test,T-r0-0-1-0,standard,which guidance covers adjust the impedance network lf validation,r0-0-1,1,r0-0-1 r0-1-1 r0-2-1 r0-0-0 r0-0-2
+random_0,test,T-r0-0-1-1,standard,which guidance covers tuning input match subghz qual,r0-0-1,1,r0-0-1 r0-1-1 r0-2-1 r0-0-0 r0-0-2
+random_0,test,T-r0-1-0-0,standard,which guidance covers adjust the impedance network mf early,r0-1-0,1,r0-1-0 r0-0-0 r0-2-0 r0-1-1 r0-1-2
+random_0,test,T-r0-1-0-1,standard,which guidance covers tuning input match microwave proto,r0-1-0,1,r0-1-0 r0-0-0 r0-2-0 r0-1-1 r0-1-2
+random_0,test,T-r0-2-2-0,standard,which guidance covers adjust the impedance network hf release,r0-2-2,1,r0-2-2 r0-0-2 r0-1-2 r0-2-0 r0-2-1
+random_0,test,T-r0-2-2-1,standard,which guidance covers tuning input match mmwave prod,r0-2-2,1,r0-2-2 r0-0-2 r0-1-2 r0-2-0 r0-2-1
+random_0,test,T-r1-0-0-0,standard,which guidance covers setback of conductive fill lf early,r1-0-0,2,r0-0-0 r1-0-0 r2-0-0 r3-0-0 r4-0-0
+random_0,test,T-r1-0-0-1,standard,which guidance covers reserve area around the radiator subghz proto,r1-0-0,2,r0-0-0 r1-0-0 r2-0-0 r3-0-0 r4-0-0
+random_0,test,T-r1-1-2-0,standard,which guidance covers setback of conductive fill mf release,r1-1-2,2,r0-1-2 r1-1-2 r2-1-2 r3-1-2 r4-1-2
+random_0,test,T-r1-1-2-1,standard,which guidance covers reserve area around the radiator microwave prod,r1-1-2,2,r0-1-2 r1-1-2 r2-1-2 r3-1-2 r4-1-2
+random_0,test,T-r1-2-1-0,standard,which guidance covers setback of conductive fill hf validation,r1-2-1,2,r0-2-1 r1-2-1 r2-2-1 r3-2-1 r4-2-1
+random_0,test,T-r1-2-1-1,standard,which guidance covers reserve area around the radiator mmwave qual,r1-2-1,2,r0-2-1 r1-2-1 r2-2-1 r3-2-1 r4-2-1
+random_0,test,T-r2-0-2-0,standard,which guidance covers select board substrate lf release,r2-0-2,1,r2-0-2 r2-1-2 r2-2-2 r2-0-0 r2-0-1
+random_0,test,T-r2-0-2-1,standard,which guidance covers board layer permittivity subghz prod,r2-0-2,3,r0-0-2 r1-0-2 r2-0-2 r3-0-2 r4-0-2
+random_0,test,T-r2-1-1-0,standard,which guidance covers select board substrate mf validation,r2-1-1,1,r2-1-1 r2-0-1 r2-2-1 r2-1-0 r2-1-2
+random_0,test,T-r2-1-1-1,standard,which guidance covers board layer permittivity microwave qual,r2-1-1,3,r0-1-1 r1-1-1 r2-1-1 r3-1-1 r4-1-1
+random_0,test,T-r2-2-0-0,standard,which guidance covers select board substrate hf early,r2-2-0,1,r2-2-0 r2-0-0 r2-1-0 r2-2-1 r2-2-2
+random_0,test,T-r2-2-0-1,standard,which guidance covers board layer permittivity mmwave proto,r2-2-0,3,r0-2-0 r1-2-0 r2-2-0 r3-2-0 r4-2-0
+random_0,test,T-r3-0-1-0,standard,which guidance covers remove the test adaptor response lf validation,r3-0-1,4,r0-0-1 r1-0-1 r2-0-1 r3-0-1 r4-0-1
+random_0,test,T-r3-0-1-1,standard,which guidance covers shift measurement reference subghz qual,r3-0-1,1,r3-0-1 r3-1-1 r3-2-1 r3-0-0 r3-0-2
+random_0,test,T-r3-1-0-0,standard,which guidance covers remove the test adaptor response mf early,r3-1-0,4,r0-1-0 r1-1-0 r2-1-0 r3-1-0 r4-1-0
+random_0,test,T-r3-1-0-1,standard,which guidance covers shift measurement reference microwave proto,r3-1-0,1,r3-1-0 r3-0-0 r3-2-0 r3-1-1 r3-1-2
+random_0,test,T-r3-2-2-0,standard,which guidance covers remove the test adaptor response hf release,r3-2-2,4,r0-2-2 r1-2-2 r2-2-2 r3-2-2 r4-2-2
+random_0,test,T-r3-2-2-1,standard,which guidance covers shift measurement reference mmwave prod,r3-2-2,1,r3-2-2 r3-0-2 r3-1-2 r3-2-0 r3-2-1
+random_0,test,T-r4-0-0-0,standard,which guidance covers measure azimuth direction lf early,r4-0-0,1,r4-0-0 r4-1-0 r4-2-0 r4-0-1 r4-0-2
+random_0,test,T-r4-0-0-1,standard,which guidance covers compare far field orientation subghz proto,r4-0-0,1,r4-0-0 r4-1-0 r4-2-0 r4-0-1 r4-0-2
+random_0,test,T-r4-1-2-0,standard,which guidance covers measure azimuth direction mf release,r4-1-2,1,r4-1-2 r4-0-2 r4-2-2 r4-1-0 r4-1-1
+random_0,test,T-r4-1-2-1,standard,which guidance covers compare far field orientation microwave prod,r4-1-2,1,r4-1-2 r4-0-2 r4-2-2 r4-1-0 r4-1-1
+random_0,test,T-r4-2-1-0,standard,which guidance covers measure azimuth direction hf validation,r4-2-1,1,r4-2-1 r4-0-1 r4-1-1 r4-2-0 r4-2-2
+random_0,test,T-r4-2-1-1,standard,which guidance covers compare far field orientation mmwave qual,r4-2-1,1,r4-2-1 r4-0-1 r4-1-1 r4-2-0 r4-2-2
+random_0,test,T-r5-0-2-0,standard,which guidance covers separate the two antennas lf release,r5-0-2,0,r0-0-2 r1-0-2 r2-0-2 r3-0-2 r4-0-2
+random_0,test,T-r5-0-2-1,standard,which guidance covers crosstalk across ports subghz prod,r5-0-2,1,r5-0-2 r5-1-2 r5-2-2 r5-0-0 r5-0-1
+random_0,test,T-r5-1-1-0,standard,which guidance covers separate the two antennas mf validation,r5-1-1,0,r0-1-1 r1-1-1 r2-1-1 r3-1-1 r4-1-1
+random_0,test,T-r5-1-1-1,standard,which guidance covers crosstalk across ports microwave qual,r5-1-1,1,r5-1-1 r5-0-1 r5-2-1 r5-1-0 r5-1-2
+random_0,test,T-r5-2-0-0,standard,which guidance covers separate the two antennas hf early,r5-2-0,0,r0-2-0 r1-2-0 r2-2-0 r3-2-0 r4-2-0
+random_0,test,T-r5-2-0-1,standard,which guidance covers crosstalk across ports mmwave proto,r5-2-0,1,r5-2-0 r5-0-0 r5-1-0 r5-2-1 r5-2-2
+random_0,test,T-r6-0-1-0,standard,which guidance covers estimate operating bandwidth lf validation,r6-0-1,1,r6-0-1 r6-1-1 r6-2-1 r6-0-0 r6-0-2
+random_0,test,T-r6-0-1-1,standard,which guidance covers capture the passband span subghz qual,r6-0-1,1,r6-0-1 r6-1-1 r6-2-1 r6-0-0 r6-0-2
+random_0,test,T-r6-1-0-0,standard,which guidance covers estimate operating bandwidth mf early,r6-1-0,1,r6-1-0 r6-0-0 r6-2-0 r6-1-1 r6-1-2
+random_0,test,T-r6-1-0-1,standard,which guidance covers capture the passband span microwave proto,r6-1-0,1,r6-1-0 r6-0-0 r6-2-0 r6-1-1 r6-1-2
+random_0,test,T-r6-2-2-0,standard,which guidance covers estimate operating bandwidth hf release,r6-2-2,1,r6-2-2 r6-0-2 r6-1-2 r6-2-0 r6-2-1
+random_0,test,T-r6-2-2-1,standard,which guidance covers capture the passband span mmwave prod,r6-2-2,1,r6-2-2 r6-0-2 r6-1-2 r6-2-0 r6-2-1
+random_0,test,T-r7-0-0-0,standard,which guidance covers mount inside the enclosure lf early,r7-0-0,1,r7-0-0 r7-1-0 r7-2-0 r7-0-1 r7-0-2
+random_0,test,T-r7-0-0-1,standard,which guidance covers retune after fitting case subghz proto,r7-0-0,0,r0-0-0 r1-0-0 r2-0-0 r3-0-0 r4-0-0
+random_0,test,T-r7-1-2-0,standard,which guidance covers mount inside the enclosure mf release,r7-1-2,1,r7-1-2 r7-0-2 r7-2-2 r7-1-0 r7-1-1
+random_0,test,T-r7-1-2-1,standard,which guidance covers retune after fitting case microwave prod,r7-1-2,0,r0-1-2 r1-1-2 r2-1-2 r3-1-2 r4-1-2
+random_0,test,T-r7-2-1-0,standard,which guidance covers mount inside the enclosure hf validation,r7-2-1,1,r7-2-1 r7-0-1 r7-1-1 r7-2-0 r7-2-2
+random_0,test,T-r7-2-1-1,standard,which guidance covers retune after fitting case mmwave qual,r7-2-1,0,r0-2-1 r1-2-1 r2-2-1 r3-2-1 r4-2-1
+random_0,stress,S-r0-0-2-known,distractor,return loss at input subghz release background connector,r0-0-2,1,r0-0-2 r3-0-2 r3-1-2 r3-2-2 r6-2-2
+random_0,stress,S-r0-0-2-blind,unknown_alias,bring the port to target impedance bandl phasec background connector,r0-0-2,1,r0-0-2 r0-1-1 r0-2-0 r0-0-0 r0-0-1
+random_0,stress,S-r0-1-1-known,distractor,return loss at input microwave validation background connector,r0-1-1,1,r0-1-1 r3-1-1 r1-0-1 r3-0-1 r3-2-1
+random_0,stress,S-r0-1-1-blind,unknown_alias,bring the port to target impedance bandm phaseb background connector,r0-1-1,2,r0-0-2 r0-1-1 r0-2-0 r0-0-0 r0-0-1
+random_0,stress,S-r0-2-0-known,distractor,return loss at input mmwave early background connector,r0-2-0,1,r0-2-0 r3-2-0 r2-0-0 r1-1-0 r3-0-0
+random_0,stress,S-r0-2-0-blind,unknown_alias,bring the port to target impedance bandh phasea background connector,r0-2-0,3,r0-0-2 r0-1-1 r0-2-0 r0-0-0 r0-0-1
+random_0,stress,S-r1-0-1-known,distractor,metal clearance next to radiator subghz validation background connector,r1-0-1,1,r1-0-1 r1-1-1 r1-2-1 r3-0-1 r1-1-0
+random_0,stress,S-r1-0-1-blind,unknown_alias,distance from board edge copper bandl phaseb background connector,r1-0-1,1,r1-0-1 r1-1-0 r1-0-0 r1-0-2 r1-1-1
+random_0,stress,S-r1-1-0-known,distractor,metal clearance next to radiator microwave early background connector,r1-1-0,1,r1-1-0 r1-0-0 r1-2-0 r3-1-0 r1-0-1
+random_0,stress,S-r1-1-0-blind,unknown_alias,distance from board edge copper bandm phasea background connector,r1-1-0,2,r1-0-1 r1-1-0 r1-0-0 r1-0-2 r1-1-1
+random_0,stress,S-r1-2-2-known,distractor,metal clearance next to radiator mmwave release background frequency,r1-2-2,1,r1-2-2 r1-0-2 r1-1-2 r6-2-2 r2-1-2
+random_0,stress,S-r1-2-2-blind,unknown_alias,distance from board edge copper bandh phasec background frequency,r1-2-2,1,r1-2-2 r1-0-0 r1-0-1 r1-0-2 r1-1-0
+random_0,stress,S-r2-0-0-known,distractor,material selection for insulating layer subghz early background connector,r2-0-0,1,r2-0-0 r2-1-0 r2-2-0 r3-0-0 r0-2-0
+random_0,stress,S-r2-0-0-blind,unknown_alias,substrate thickness selection bandl phasea background connector,r2-0-0,1,r2-0-0 r2-0-1 r2-0-2 r2-1-0 r2-1-1
+random_0,stress,S-r2-1-2-known,distractor,material selection for insulating layer microwave release background frequency,r2-1-2,1,r2-1-2 r2-0-2 r2-2-2 r6-1-2 r2-2-1
+random_0,stress,S-r2-1-2-blind,unknown_alias,substrate thickness selection bandm phasec background frequency,r2-1-2,1,r2-1-2 r2-2-1 r2-0-0 r2-0-1 r2-0-2
+random_0,stress,S-r2-2-1-known,distractor,material selection for insulating layer mmwave validation background frequency,r2-2-1,1,r2-2-1 r2-0-1 r2-1-1 r6-2-1 r2-1-2
+random_0,stress,S-r2-2-1-blind,unknown_alias,substrate thickness selection bandh phaseb background frequency,r2-2-1,2,r2-1-2 r2-2-1 r2-0-0 r2-0-1 r2-0-2
+random_0,stress,S-r3-0-2-known,distractor,subtract connector fixture subghz release background frequency,r3-0-2,1,r3-0-2 r3-1-2 r3-2-2 r6-2-2 r3-1-1
+random_0,stress,S-r3-0-2-blind,unknown_alias,calibrate port before testing bandl phasec background frequency,r3-0-2,0,r2-1-2 r2-2-1 r4-0-1 r4-1-0 r1-2-2
+random_0,stress,S-r3-1-1-known,distractor,subtract connector fixture microwave validation background frequency,r3-1-1,1,r3-1-1 r3-0-1 r3-2-1 r3-0-2 r3-2-0
+random_0,stress,S-r3-1-1-blind,unknown_alias,calibrate port before testing bandm phaseb background frequency,r3-1-1,0,r2-1-2 r2-2-1 r4-0-1 r4-1-0 r1-2-2
+random_0,stress,S-r3-2-0-known,distractor,subtract connector fixture mmwave early background frequency,r3-2-0,1,r3-2-0 r3-0-0 r3-1-0 r3-0-2 r3-1-1
+random_0,stress,S-r3-2-0-blind,unknown_alias,calibrate port before testing bandh phasea background frequency,r3-2-0,0,r2-1-2 r2-2-1 r4-0-1 r4-1-0 r1-2-2
+random_0,stress,S-r4-0-1-known,distractor,polarization pattern test subghz validation background frequency,r4-0-1,1,r4-0-1 r4-1-1 r4-2-1 r6-0-1 r4-1-0
+random_0,stress,S-r4-0-1-blind,unknown_alias,gain versus direction bandl phaseb background frequency,r4-0-1,1,r4-0-1 r4-1-0 r4-0-0 r4-0-2 r4-1-1
+random_0,stress,S-r4-1-0-known,distractor,polarization pattern test microwave early background frequency,r4-1-0,1,r4-1-0 r4-0-0 r4-2-0 r6-1-0 r4-0-1
+random_0,stress,S-r4-1-0-blind,unknown_alias,gain versus direction bandm phasea background frequency,r4-1-0,2,r4-0-1 r4-1-0 r4-0-0 r4-0-2 r4-1-1
+random_0,stress,S-r4-2-2-known,distractor,polarization pattern test mmwave release background edge,r4-2-2,1,r4-2-2 r4-0-2 r4-1-2 r1-2-2 r1-0-2
+random_0,stress,S-r4-2-2-blind,unknown_alias,gain versus direction bandh phasec background edge,r4-2-2,1,r4-2-2 r4-0-0 r4-0-1 r4-0-2 r4-1-0
+random_0,stress,S-r5-0-0-known,distractor,adjacent port interaction subghz early background frequency,r5-0-0,1,r5-0-0 r5-1-0 r5-2-0 r6-0-0 r4-1-0
+random_0,stress,S-r5-0-0-blind,unknown_alias,decouple antenna elements bandl phasea background frequency,r5-0-0,0,r1-2-2 r1-0-0 r1-0-1 r1-0-2 r1-1-0
+random_0,stress,S-r5-1-2-known,distractor,adjacent port interaction microwave release background edge,r5-1-2,1,r5-1-2 r5-0-2 r5-2-2 r1-1-2 r5-2-1
+random_0,stress,S-r5-1-2-blind,unknown_alias,decouple antenna elements bandm phasec background edge,r5-1-2,0,r1-0-0 r1-0-1 r1-0-2 r1-1-0 r1-1-1
+random_0,stress,S-r5-2-1-known,distractor,adjacent port interaction mmwave validation background edge,r5-2-1,1,r5-2-1 r5-0-1 r5-1-1 r1-2-1 r5-1-2
+random_0,stress,S-r5-2-1-blind,unknown_alias,decouple antenna elements bandh phaseb background edge,r5-2-1,0,r1-0-0 r1-0-1 r1-0-2 r1-1-0 r1-1-1
+random_0,stress,S-r6-0-2-known,distractor,find frequency endpoints subghz release background edge,r6-0-2,1,r6-0-2 r1-2-2 r1-0-2 r3-0-2 r2-1-2
+random_0,stress,S-r6-0-2-blind,unknown_alias,choose sweep interval bandl phasec background edge,r6-0-2,1,r6-0-2 r6-1-1 r6-2-0 r6-0-0 r6-0-1
+random_0,stress,S-r6-1-1-known,distractor,find frequency endpoints microwave validation background edge,r6-1-1,1,r6-1-1 r1-1-1 r3-1-1 r2-2-1 r4-0-1
+random_0,stress,S-r6-1-1-blind,unknown_alias,choose sweep interval bandm phaseb background edge,r6-1-1,2,r6-0-2 r6-1-1 r6-2-0 r6-0-0 r6-0-1
+random_0,stress,S-r6-2-0-known,distractor,find frequency endpoints mmwave early background edge,r6-2-0,1,r6-2-0 r1-2-0 r3-2-0 r1-2-2 r0-0-0
+random_0,stress,S-r6-2-0-blind,unknown_alias,choose sweep interval bandh phasea background edge,r6-2-0,3,r6-0-2 r6-1-1 r6-2-0 r6-0-0 r6-0-1
+random_0,stress,S-r7-0-1-known,distractor,assembled cover perturbation subghz validation background edge,r7-0-1,1,r7-0-1 r7-1-1 r7-2-1 r1-0-1 r7-1-0
+random_0,stress,S-r7-0-1-blind,unknown_alias,plastic shell shifts resonance bandl phaseb background edge,r7-0-1,4,r6-0-2 r6-1-1 r6-2-0 r7-0-1 r7-1-0
+random_0,stress,S-r7-1-0-known,distractor,assembled cover perturbation microwave early background edge,r7-1-0,1,r7-1-0 r7-0-0 r7-2-0 r1-1-0 r7-0-1
+random_0,stress,S-r7-1-0-blind,unknown_alias,plastic shell shifts resonance bandm phasea background edge,r7-1-0,5,r6-0-2 r6-1-1 r6-2-0 r7-0-1 r7-1-0
+random_0,stress,S-r7-2-2-known,distractor,assembled cover perturbation mmwave release background chamber,r7-2-2,1,r7-2-2 r7-0-2 r7-1-2 r4-2-2 r0-1-2
+random_0,stress,S-r7-2-2-blind,unknown_alias,plastic shell shifts resonance bandh phasec background chamber,r7-2-2,1,r7-2-2 r6-0-0 r6-0-1 r6-0-2 r6-1-0
+random_1,feedback,F-r0-0-0-0,standard,feed match adjustment low prototype rule,r0-0-0,1,r0-0-0 r0-0-1 r0-0-2 r2-0-0 r4-0-0
+random_1,feedback,F-r0-0-0-1,standard,reflection after feed trim lf proto rule,r0-0-0,1,r0-0-0 r0-0-1 r0-0-2 r0-1-0 r0-2-0
+random_1,feedback,F-r0-1-2-0,standard,feed match adjustment mid production rule,r0-1-2,1,r0-1-2 r0-1-0 r0-1-1 r2-1-2 r4-1-2
+random_1,feedback,F-r0-1-2-1,standard,reflection after feed trim mf prod rule,r0-1-2,1,r0-1-2 r0-1-0 r0-1-1 r0-0-2 r0-2-2
+random_1,feedback,F-r0-2-1-0,standard,feed match adjustment high qualification rule,r0-2-1,1,r0-2-1 r0-2-0 r0-2-2 r2-2-1 r4-2-1
+random_1,feedback,F-r0-2-1-1,standard,reflection after feed trim hf qual rule,r0-2-1,1,r0-2-1 r0-2-0 r0-2-2 r0-0-1 r0-1-1
+random_1,feedback,F-r1-0-2-0,standard,ground edge clearance low production rule,r1-0-2,1,r1-0-2 r1-0-0 r1-0-1 r6-0-2 r1-1-2
+random_1,feedback,F-r1-0-2-1,standard,copper keepout spacing lf prod rule,r1-0-2,1,r1-0-2 r1-0-0 r1-0-1 r1-1-2 r1-2-2
+random_1,feedback,F-r1-1-1-0,standard,ground edge clearance mid qualification rule,r1-1-1,1,r1-1-1 r1-1-0 r1-1-2 r6-1-1 r1-0-1
+random_1,feedback,F-r1-1-1-1,standard,copper keepout spacing mf qual rule,r1-1-1,1,r1-1-1 r1-1-0 r1-1-2 r1-0-1 r1-2-1
+random_1,feedback,F-r1-2-0-0,standard,ground edge clearance high prototype rule,r1-2-0,1,r1-2-0 r1-2-1 r1-2-2 r6-2-0 r1-0-0
+random_1,feedback,F-r1-2-0-1,standard,copper keepout spacing hf proto rule,r1-2-0,1,r1-2-0 r1-2-1 r1-2-2 r1-0-0 r1-1-0
+random_1,feedback,F-r2-0-1-0,standard,laminate thickness choice low qualification rule,r2-0-1,1,r2-0-1 r2-0-0 r2-0-2 r0-0-1 r4-0-1
+random_1,feedback,F-r2-0-1-1,standard,stackup material dielectric lf qual rule,r2-0-1,1,r2-0-1 r2-0-0 r2-0-2 r2-1-1 r2-2-1
+random_1,feedback,F-r2-1-0-0,standard,laminate thickness choice mid prototype rule,r2-1-0,1,r2-1-0 r2-1-1 r2-1-2 r0-1-0 r4-1-0
+random_1,feedback,F-r2-1-0-1,standard,stackup material dielectric mf proto rule,r2-1-0,1,r2-1-0 r2-1-1 r2-1-2 r2-0-0 r2-2-0
+random_1,feedback,F-r2-2-2-0,standard,laminate thickness choice high production rule,r2-2-2,1,r2-2-2 r2-2-0 r2-2-1 r5-2-2 r0-2-2
+random_1,feedback,F-r2-2-2-1,standard,stackup material dielectric hf prod rule,r2-2-2,1,r2-2-2 r2-2-0 r2-2-1 r2-0-2 r2-1-2
+random_1,feedback,F-r3-0-0-0,standard,deembed connector launch low prototype rule,r3-0-0,1,r3-0-0 r3-0-1 r3-0-2 r2-0-0 r3-1-0
+random_1,feedback,F-r3-0-0-1,standard,fixture calibration plane lf proto rule,r3-0-0,1,r3-0-0 r3-0-1 r3-0-2 r3-1-0 r3-2-0
+random_1,feedback,F-r3-1-2-0,standard,deembed connector launch mid production rule,r3-1-2,1,r3-1-2 r3-1-0 r3-1-1 r7-1-2 r3-0-2
+random_1,feedback,F-r3-1-2-1,standard,fixture calibration plane mf prod rule,r3-1-2,1,r3-1-2 r3-1-0 r3-1-1 r3-0-2 r3-2-2
+random_1,feedback,F-r3-2-1-0,standard,deembed connector launch high qualification rule,r3-2-1,1,r3-2-1 r3-2-0 r3-2-2 r7-2-1 r3-0-1
+random_1,feedback,F-r3-2-1-1,standard,fixture calibration plane hf qual rule,r3-2-1,1,r3-2-1 r3-2-0 r3-2-2 r3-0-1 r3-1-1
+random_1,feedback,F-r4-0-2-0,standard,measure chamber gain low production rule,r4-0-2,1,r4-0-2 r4-0-0 r4-0-1 r1-0-2 r0-0-2
+random_1,feedback,F-r4-0-2-1,standard,check radiation pattern lf prod rule,r4-0-2,1,r4-0-2 r4-0-0 r4-0-1 r4-1-2 r4-2-2
+random_1,feedback,F-r4-1-1-0,standard,measure chamber gain mid qualification rule,r4-1-1,1,r4-1-1 r4-1-0 r4-1-2 r1-1-1 r0-1-1
+random_1,feedback,F-r4-1-1-1,standard,check radiation pattern mf qual rule,r4-1-1,1,r4-1-1 r4-1-0 r4-1-2 r4-0-1 r4-2-1
+random_1,feedback,F-r4-2-0-0,standard,measure chamber gain high prototype rule,r4-2-0,1,r4-2-0 r4-2-1 r4-2-2 r1-2-0 r0-2-0
+random_1,feedback,F-r4-2-0-1,standard,check radiation pattern hf proto rule,r4-2-0,1,r4-2-0 r4-2-1 r4-2-2 r4-0-0 r4-1-0
+random_1,feedback,F-r5-0-1-0,standard,isolation between ports low qualification rule,r5-0-1,1,r5-0-1 r5-0-0 r5-0-2 r3-0-1 r0-0-1
+random_1,feedback,F-r5-0-1-1,standard,coupling adjacent pair lf qual rule,r5-0-1,1,r5-0-1 r5-0-0 r5-0-2 r5-1-1 r5-2-1
+random_1,feedback,F-r5-1-0-0,standard,isolation between ports mid prototype rule,r5-1-0,1,r5-1-0 r5-1-1 r5-1-2 r3-1-0 r0-1-0
+random_1,feedback,F-r5-1-0-1,standard,coupling adjacent pair mf proto rule,r5-1-0,1,r5-1-0 r5-1-1 r5-1-2 r5-0-0 r5-2-0
+random_1,feedback,F-r5-2-2-0,standard,isolation between ports high production rule,r5-2-2,1,r5-2-2 r0-2-2 r5-2-0 r5-2-1 r2-2-2
+random_1,feedback,F-r5-2-2-1,standard,coupling adjacent pair hf prod rule,r5-2-2,1,r5-2-2 r5-2-0 r5-2-1 r5-0-2 r5-1-2
+random_1,feedback,F-r6-0-0-0,standard,sweep frequency bandwidth low prototype rule,r6-0-0,1,r6-0-0 r6-0-1 r6-0-2 r5-0-0 r6-1-0
+random_1,feedback,F-r6-0-0-1,standard,resonance marker spacing lf proto rule,r6-0-0,1,r6-0-0 r6-0-1 r6-0-2 r1-0-0 r5-0-0
+random_1,feedback,F-r6-1-2-0,standard,sweep frequency bandwidth mid production rule,r6-1-2,1,r6-1-2 r6-1-0 r6-1-1 r2-1-2 r6-0-2
+random_1,feedback,F-r6-1-2-1,standard,resonance marker spacing mf prod rule,r6-1-2,1,r6-1-2 r6-1-0 r6-1-1 r1-1-2 r5-1-2
+random_1,feedback,F-r6-2-1-0,standard,sweep frequency bandwidth high qualification rule,r6-2-1,1,r6-2-1 r6-2-0 r6-2-2 r2-2-1 r6-0-1
+random_1,feedback,F-r6-2-1-1,standard,resonance marker spacing hf qual rule,r6-2-1,1,r6-2-1 r6-2-0 r6-2-2 r1-2-1 r5-2-1
+random_1,feedback,F-r7-0-2-0,standard,housing detune after assembly low production rule,r7-0-2,1,r7-0-2 r7-0-0 r7-0-1 r4-0-2 r7-1-2
+random_1,feedback,F-r7-0-2-1,standard,impact of plastic cover lf prod rule,r7-0-2,1,r7-0-2 r7-0-0 r7-0-1 r7-1-2 r7-2-2
+random_1,feedback,F-r7-1-1-0,standard,housing detune after assembly mid qualification rule,r7-1-1,1,r7-1-1 r7-1-0 r7-1-2 r4-1-1 r7-0-1
+random_1,feedback,F-r7-1-1-1,standard,impact of plastic cover mf qual rule,r7-1-1,1,r7-1-1 r7-1-0 r7-1-2 r7-0-1 r7-2-1
+random_1,feedback,F-r7-2-0-0,standard,housing detune after assembly high prototype rule,r7-2-0,1,r7-2-0 r7-2-1 r7-2-2 r4-2-0 r7-0-0
+random_1,feedback,F-r7-2-0-1,standard,impact of plastic cover hf proto rule,r7-2-0,1,r7-2-0 r7-2-1 r7-2-2 r7-0-0 r7-1-0
+random_1,test,T-r0-0-1-0,standard,which guidance covers adjust the impedance network lf validation,r0-0-1,1,r0-0-1 r0-0-0 r0-0-2 r0-1-1 r0-2-1
+random_1,test,T-r0-0-1-1,standard,which guidance covers tuning input match subghz qual,r0-0-1,1,r0-0-1 r0-0-0 r0-0-2 r0-1-1 r0-2-1
+random_1,test,T-r0-1-0-0,standard,which guidance covers adjust the impedance network mf early,r0-1-0,1,r0-1-0 r0-1-1 r0-1-2 r0-0-0 r0-2-0
+random_1,test,T-r0-1-0-1,standard,which guidance covers tuning input match microwave proto,r0-1-0,1,r0-1-0 r0-1-1 r0-1-2 r0-0-0 r0-2-0
+random_1,test,T-r0-2-2-0,standard,which guidance covers adjust the impedance network hf release,r0-2-2,1,r0-2-2 r0-2-0 r0-2-1 r0-0-2 r0-1-2
+random_1,test,T-r0-2-2-1,standard,which guidance covers tuning input match mmwave prod,r0-2-2,1,r0-2-2 r0-2-0 r0-2-1 r0-0-2 r0-1-2
+random_1,test,T-r1-0-0-0,standard,which guidance covers setback of conductive fill lf early,r1-0-0,2,r0-0-0 r1-0-0 r2-0-0 r3-0-0 r4-0-0
+random_1,test,T-r1-0-0-1,standard,which guidance covers reserve area around the radiator subghz proto,r1-0-0,2,r0-0-0 r1-0-0 r2-0-0 r3-0-0 r4-0-0
+random_1,test,T-r1-1-2-0,standard,which guidance covers setback of conductive fill mf release,r1-1-2,2,r0-1-2 r1-1-2 r2-1-2 r3-1-2 r4-1-2
+random_1,test,T-r1-1-2-1,standard,which guidance covers reserve area around the radiator microwave prod,r1-1-2,2,r0-1-2 r1-1-2 r2-1-2 r3-1-2 r4-1-2
+random_1,test,T-r1-2-1-0,standard,which guidance covers setback of conductive fill hf validation,r1-2-1,2,r0-2-1 r1-2-1 r2-2-1 r3-2-1 r4-2-1
+random_1,test,T-r1-2-1-1,standard,which guidance covers reserve area around the radiator mmwave qual,r1-2-1,2,r0-2-1 r1-2-1 r2-2-1 r3-2-1 r4-2-1
+random_1,test,T-r2-0-2-0,standard,which guidance covers select board substrate lf release,r2-0-2,1,r2-0-2 r2-0-0 r2-0-1 r2-1-2 r2-2-2
+random_1,test,T-r2-0-2-1,standard,which guidance covers board layer permittivity subghz prod,r2-0-2,3,r0-0-2 r1-0-2 r2-0-2 r3-0-2 r4-0-2
+random_1,test,T-r2-1-1-0,standard,which guidance covers select board substrate mf validation,r2-1-1,1,r2-1-1 r2-1-0 r2-1-2 r2-0-1 r2-2-1
+random_1,test,T-r2-1-1-1,standard,which guidance covers board layer permittivity microwave qual,r2-1-1,3,r0-1-1 r1-1-1 r2-1-1 r3-1-1 r4-1-1
+random_1,test,T-r2-2-0-0,standard,which guidance covers select board substrate hf early,r2-2-0,1,r2-2-0 r2-2-1 r2-2-2 r2-0-0 r2-1-0
+random_1,test,T-r2-2-0-1,standard,which guidance covers board layer permittivity mmwave proto,r2-2-0,3,r0-2-0 r1-2-0 r2-2-0 r3-2-0 r4-2-0
+random_1,test,T-r3-0-1-0,standard,which guidance covers remove the test adaptor response lf validation,r3-0-1,4,r0-0-1 r1-0-1 r2-0-1 r3-0-1 r4-0-1
+random_1,test,T-r3-0-1-1,standard,which guidance covers shift measurement reference subghz qual,r3-0-1,1,r3-0-1 r3-0-0 r3-0-2 r3-1-1 r3-2-1
+random_1,test,T-r3-1-0-0,standard,which guidance covers remove the test adaptor response mf early,r3-1-0,4,r0-1-0 r1-1-0 r2-1-0 r3-1-0 r4-1-0
+random_1,test,T-r3-1-0-1,standard,which guidance covers shift measurement reference microwave proto,r3-1-0,1,r3-1-0 r3-1-1 r3-1-2 r3-0-0 r3-2-0
+random_1,test,T-r3-2-2-0,standard,which guidance covers remove the test adaptor response hf release,r3-2-2,4,r0-2-2 r1-2-2 r2-2-2 r3-2-2 r4-2-2
+random_1,test,T-r3-2-2-1,standard,which guidance covers shift measurement reference mmwave prod,r3-2-2,1,r3-2-2 r3-2-0 r3-2-1 r3-0-2 r3-1-2
+random_1,test,T-r4-0-0-0,standard,which guidance covers measure azimuth direction lf early,r4-0-0,1,r4-0-0 r4-0-1 r4-0-2 r4-1-0 r4-2-0
+random_1,test,T-r4-0-0-1,standard,which guidance covers compare far field orientation subghz proto,r4-0-0,1,r4-0-0 r4-0-1 r4-0-2 r4-1-0 r4-2-0
+random_1,test,T-r4-1-2-0,standard,which guidance covers measure azimuth direction mf release,r4-1-2,1,r4-1-2 r4-1-0 r4-1-1 r4-0-2 r4-2-2
+random_1,test,T-r4-1-2-1,standard,which guidance covers compare far field orientation microwave prod,r4-1-2,1,r4-1-2 r4-1-0 r4-1-1 r4-0-2 r4-2-2
+random_1,test,T-r4-2-1-0,standard,which guidance covers measure azimuth direction hf validation,r4-2-1,1,r4-2-1 r4-2-0 r4-2-2 r4-0-1 r4-1-1
+random_1,test,T-r4-2-1-1,standard,which guidance covers compare far field orientation mmwave qual,r4-2-1,1,r4-2-1 r4-2-0 r4-2-2 r4-0-1 r4-1-1
+random_1,test,T-r5-0-2-0,standard,which guidance covers separate the two antennas lf release,r5-0-2,0,r0-0-2 r1-0-2 r2-0-2 r3-0-2 r4-0-2
+random_1,test,T-r5-0-2-1,standard,which guidance covers crosstalk across ports subghz prod,r5-0-2,1,r5-0-2 r5-0-0 r5-0-1 r5-1-2 r5-2-2
+random_1,test,T-r5-1-1-0,standard,which guidance covers separate the two antennas mf validation,r5-1-1,0,r0-1-1 r1-1-1 r2-1-1 r3-1-1 r4-1-1
+random_1,test,T-r5-1-1-1,standard,which guidance covers crosstalk across ports microwave qual,r5-1-1,1,r5-1-1 r5-1-0 r5-1-2 r5-0-1 r5-2-1
+random_1,test,T-r5-2-0-0,standard,which guidance covers separate the two antennas hf early,r5-2-0,0,r0-2-0 r1-2-0 r2-2-0 r3-2-0 r4-2-0
+random_1,test,T-r5-2-0-1,standard,which guidance covers crosstalk across ports mmwave proto,r5-2-0,1,r5-2-0 r5-2-1 r5-2-2 r5-0-0 r5-1-0
+random_1,test,T-r6-0-1-0,standard,which guidance covers estimate operating bandwidth lf validation,r6-0-1,1,r6-0-1 r6-0-0 r6-0-2 r6-1-1 r6-2-1
+random_1,test,T-r6-0-1-1,standard,which guidance covers capture the passband span subghz qual,r6-0-1,1,r6-0-1 r6-0-0 r6-0-2 r6-1-1 r6-2-1
+random_1,test,T-r6-1-0-0,standard,which guidance covers estimate operating bandwidth mf early,r6-1-0,1,r6-1-0 r6-1-1 r6-1-2 r6-0-0 r6-2-0
+random_1,test,T-r6-1-0-1,standard,which guidance covers capture the passband span microwave proto,r6-1-0,1,r6-1-0 r6-1-1 r6-1-2 r6-0-0 r6-2-0
+random_1,test,T-r6-2-2-0,standard,which guidance covers estimate operating bandwidth hf release,r6-2-2,1,r6-2-2 r6-2-0 r6-2-1 r6-0-2 r6-1-2
+random_1,test,T-r6-2-2-1,standard,which guidance covers capture the passband span mmwave prod,r6-2-2,1,r6-2-2 r6-2-0 r6-2-1 r6-0-2 r6-1-2
+random_1,test,T-r7-0-0-0,standard,which guidance covers mount inside the enclosure lf early,r7-0-0,1,r7-0-0 r7-0-1 r7-0-2 r7-1-0 r7-2-0
+random_1,test,T-r7-0-0-1,standard,which guidance covers retune after fitting case subghz proto,r7-0-0,0,r0-0-0 r1-0-0 r2-0-0 r3-0-0 r4-0-0
+random_1,test,T-r7-1-2-0,standard,which guidance covers mount inside the enclosure mf release,r7-1-2,1,r7-1-2 r7-1-0 r7-1-1 r7-0-2 r7-2-2
+random_1,test,T-r7-1-2-1,standard,which guidance covers retune after fitting case microwave prod,r7-1-2,0,r0-1-2 r1-1-2 r2-1-2 r3-1-2 r4-1-2
+random_1,test,T-r7-2-1-0,standard,which guidance covers mount inside the enclosure hf validation,r7-2-1,1,r7-2-1 r7-2-0 r7-2-2 r7-0-1 r7-1-1
+random_1,test,T-r7-2-1-1,standard,which guidance covers retune after fitting case mmwave qual,r7-2-1,0,r0-2-1 r1-2-1 r2-2-1 r3-2-1 r4-2-1
+random_1,stress,S-r0-0-2-known,distractor,return loss at input subghz release background connector,r0-0-2,1,r0-0-2 r3-0-2 r2-0-0 r1-0-1 r3-0-0
+random_1,stress,S-r0-0-2-blind,unknown_alias,bring the port to target impedance bandl phasec background connector,r0-0-2,1,r0-0-2 r0-1-1 r0-2-0 r0-0-0 r0-0-1
+random_1,stress,S-r0-1-1-known,distractor,return loss at input microwave validation background connector,r0-1-1,1,r0-1-1 r3-1-1 r1-1-0 r3-1-0 r3-1-2
+random_1,stress,S-r0-1-1-blind,unknown_alias,bring the port to target impedance bandm phaseb background connector,r0-1-1,2,r0-0-2 r0-1-1 r0-2-0 r0-0-0 r0-0-1
+random_1,stress,S-r0-2-0-known,distractor,return loss at input mmwave early background connector,r0-2-0,1,r0-2-0 r3-2-0 r3-2-1 r3-2-2 r6-2-2
+random_1,stress,S-r0-2-0-blind,unknown_alias,bring the port to target impedance bandh phasea background connector,r0-2-0,3,r0-0-2 r0-1-1 r0-2-0 r0-0-0 r0-0-1
+random_1,stress,S-r1-0-1-known,distractor,metal clearance next to radiator subghz validation background connector,r1-0-1,1,r1-0-1 r1-0-0 r1-0-2 r3-0-1 r1-1-0
+random_1,stress,S-r1-0-1-blind,unknown_alias,distance from board edge copper bandl phaseb background connector,r1-0-1,1,r1-0-1 r1-1-0 r1-0-0 r1-0-2 r1-1-1
+random_1,stress,S-r1-1-0-known,distractor,metal clearance next to radiator microwave early background connector,r1-1-0,1,r1-1-0 r1-1-1 r1-1-2 r3-1-0 r1-0-1
+random_1,stress,S-r1-1-0-blind,unknown_alias,distance from board edge copper bandm phasea background connector,r1-1-0,2,r1-0-1 r1-1-0 r1-0-0 r1-0-2 r1-1-1
+random_1,stress,S-r1-2-2-known,distractor,metal clearance next to radiator mmwave release background frequency,r1-2-2,1,r1-2-2 r1-2-0 r1-2-1 r6-2-2 r2-2-1
+random_1,stress,S-r1-2-2-blind,unknown_alias,distance from board edge copper bandh phasec background frequency,r1-2-2,1,r1-2-2 r1-0-0 r1-0-1 r1-0-2 r1-1-0
+random_1,stress,S-r2-0-0-known,distractor,material selection for insulating layer subghz early background connector,r2-0-0,1,r2-0-0 r2-0-1 r2-0-2 r3-0-0 r0-0-2
+random_1,stress,S-r2-0-0-blind,unknown_alias,substrate thickness selection bandl phasea background connector,r2-0-0,1,r2-0-0 r2-0-1 r2-0-2 r2-1-0 r2-1-1
+random_1,stress,S-r2-1-2-known,distractor,material selection for insulating layer microwave release background frequency,r2-1-2,1,r2-1-2 r2-1-0 r2-1-1 r6-1-2 r2-2-1
+random_1,stress,S-r2-1-2-blind,unknown_alias,substrate thickness selection bandm phasec background frequency,r2-1-2,1,r2-1-2 r2-2-1 r2-0-0 r2-0-1 r2-0-2
+random_1,stress,S-r2-2-1-known,distractor,material selection for insulating layer mmwave validation background frequency,r2-2-1,1,r2-2-1 r2-2-0 r2-2-2 r6-2-1 r2-1-2
+random_1,stress,S-r2-2-1-blind,unknown_alias,substrate thickness selection bandh phaseb background frequency,r2-2-1,2,r2-1-2 r2-2-1 r2-0-0 r2-0-1 r2-0-2
+random_1,stress,S-r3-0-2-known,distractor,subtract connector fixture subghz release background frequency,r3-0-2,1,r3-0-2 r3-0-0 r3-0-1 r3-1-1 r3-2-0
+random_1,stress,S-r3-0-2-blind,unknown_alias,calibrate port before testing bandl phasec background frequency,r3-0-2,0,r2-1-2 r2-2-1 r4-0-1 r4-1-0 r1-2-2
+random_1,stress,S-r3-1-1-known,distractor,subtract connector fixture microwave validation background frequency,r3-1-1,1,r3-1-1 r3-1-0 r3-1-2 r3-0-2 r3-2-0
+random_1,stress,S-r3-1-1-blind,unknown_alias,calibrate port before testing bandm phaseb background frequency,r3-1-1,0,r2-1-2 r2-2-1 r4-0-1 r4-1-0 r1-2-2
+random_1,stress,S-r3-2-0-known,distractor,subtract connector fixture mmwave early background frequency,r3-2-0,1,r3-2-0 r3-2-1 r3-2-2 r6-2-2 r3-0-2
+random_1,stress,S-r3-2-0-blind,unknown_alias,calibrate port before testing bandh phasea background frequency,r3-2-0,0,r2-1-2 r2-2-1 r4-0-1 r4-1-0 r1-2-2
+random_1,stress,S-r4-0-1-known,distractor,polarization pattern test subghz validation background frequency,r4-0-1,1,r4-0-1 r4-0-0 r4-0-2 r6-0-1 r4-1-0
+random_1,stress,S-r4-0-1-blind,unknown_alias,gain versus direction bandl phaseb background frequency,r4-0-1,1,r4-0-1 r4-1-0 r4-0-0 r4-0-2 r4-1-1
+random_1,stress,S-r4-1-0-known,distractor,polarization pattern test microwave early background frequency,r4-1-0,1,r4-1-0 r4-1-1 r4-1-2 r6-1-0 r4-0-1
+random_1,stress,S-r4-1-0-blind,unknown_alias,gain versus direction bandm phasea background frequency,r4-1-0,2,r4-0-1 r4-1-0 r4-0-0 r4-0-2 r4-1-1
+random_1,stress,S-r4-2-2-known,distractor,polarization pattern test mmwave release background edge,r4-2-2,1,r4-2-2 r4-2-0 r4-2-1 r1-2-2 r1-2-0
+random_1,stress,S-r4-2-2-blind,unknown_alias,gain versus direction bandh phasec background edge,r4-2-2,1,r4-2-2 r4-0-0 r4-0-1 r4-0-2 r4-1-0
+random_1,stress,S-r5-0-0-known,distractor,adjacent port interaction subghz early background frequency,r5-0-0,1,r5-0-0 r5-0-1 r5-0-2 r6-0-0 r4-0-1
+random_1,stress,S-r5-0-0-blind,unknown_alias,decouple antenna elements bandl phasea background frequency,r5-0-0,0,r1-2-2 r1-0-0 r1-0-1 r1-0-2 r1-1-0
+random_1,stress,S-r5-1-2-known,distractor,adjacent port interaction microwave release background edge,r5-1-2,1,r5-1-2 r5-1-0 r5-1-1 r1-1-2 r5-2-1
+random_1,stress,S-r5-1-2-blind,unknown_alias,decouple antenna elements bandm phasec background edge,r5-1-2,0,r1-0-0 r1-0-1 r1-0-2 r1-1-0 r1-1-1
+random_1,stress,S-r5-2-1-known,distractor,adjacent port interaction mmwave validation background edge,r5-2-1,1,r5-2-1 r5-2-0 r5-2-2 r1-2-1 r5-1-2
+random_1,stress,S-r5-2-1-blind,unknown_alias,decouple antenna elements bandh phaseb background edge,r5-2-1,0,r1-0-0 r1-0-1 r1-0-2 r1-1-0 r1-1-1
+random_1,stress,S-r6-0-2-known,distractor,find frequency endpoints subghz release background edge,r6-0-2,1,r6-0-2 r1-0-2 r3-0-2 r1-2-2 r0-0-0
+random_1,stress,S-r6-0-2-blind,unknown_alias,choose sweep interval bandl phasec background edge,r6-0-2,1,r6-0-2 r6-1-1 r6-2-0 r6-0-0 r6-0-1
+random_1,stress,S-r6-1-1-known,distractor,find frequency endpoints microwave validation background edge,r6-1-1,1,r6-1-1 r1-1-1 r3-1-1 r2-1-2 r4-1-0
+random_1,stress,S-r6-1-1-blind,unknown_alias,choose sweep interval bandm phaseb background edge,r6-1-1,2,r6-0-2 r6-1-1 r6-2-0 r6-0-0 r6-0-1
+random_1,stress,S-r6-2-0-known,distractor,find frequency endpoints mmwave early background edge,r6-2-0,1,r6-2-0 r1-2-2 r1-2-0 r3-2-0 r2-2-1
+random_1,stress,S-r6-2-0-blind,unknown_alias,choose sweep interval bandh phasea background edge,r6-2-0,3,r6-0-2 r6-1-1 r6-2-0 r6-0-0 r6-0-1
+random_1,stress,S-r7-0-1-known,distractor,assembled cover perturbation subghz validation background edge,r7-0-1,1,r7-0-1 r7-0-0 r7-0-2 r1-0-1 r7-1-0
+random_1,stress,S-r7-0-1-blind,unknown_alias,plastic shell shifts resonance bandl phaseb background edge,r7-0-1,4,r6-0-2 r6-1-1 r6-2-0 r7-0-1 r7-1-0
+random_1,stress,S-r7-1-0-known,distractor,assembled cover perturbation microwave early background edge,r7-1-0,1,r7-1-0 r7-1-1 r7-1-2 r1-1-0 r7-0-1
+random_1,stress,S-r7-1-0-blind,unknown_alias,plastic shell shifts resonance bandm phasea background edge,r7-1-0,5,r6-0-2 r6-1-1 r6-2-0 r7-0-1 r7-1-0
+random_1,stress,S-r7-2-2-known,distractor,assembled cover perturbation mmwave release background chamber,r7-2-2,1,r7-2-2 r7-2-0 r7-2-1 r4-2-2 r0-2-1
+random_1,stress,S-r7-2-2-blind,unknown_alias,plastic shell shifts resonance bandh phasec background chamber,r7-2-2,1,r7-2-2 r6-0-0 r6-0-1 r6-0-2 r6-1-0
+random_2,feedback,F-r0-0-0-0,standard,feed match adjustment low prototype rule,r0-0-0,1,r0-0-0 r2-0-0 r4-0-0 r1-0-0 r3-0-0
+random_2,feedback,F-r0-0-0-1,standard,reflection after feed trim lf proto rule,r0-0-0,1,r0-0-0 r0-1-0 r0-2-0 r7-0-0 r1-0-0
+random_2,feedback,F-r0-1-2-0,standard,feed match adjustment mid production rule,r0-1-2,1,r0-1-2 r2-1-2 r4-1-2 r1-1-2 r3-1-2
+random_2,feedback,F-r0-1-2-1,standard,reflection after feed trim mf prod rule,r0-1-2,1,r0-1-2 r0-0-2 r0-2-2 r4-1-2 r1-1-2
+random_2,feedback,F-r0-2-1-0,standard,feed match adjustment high qualification rule,r0-2-1,1,r0-2-1 r2-2-1 r4-2-1 r1-2-1 r3-2-1
+random_2,feedback,F-r0-2-1-1,standard,reflection after feed trim hf qual rule,r0-2-1,1,r0-2-1 r0-0-1 r0-1-1 r4-2-1 r1-2-1
+random_2,feedback,F-r1-0-2-0,standard,ground edge clearance low production rule,r1-0-2,1,r1-0-2 r6-0-2 r1-1-2 r1-2-2 r0-0-2
+random_2,feedback,F-r1-0-2-1,standard,copper keepout spacing lf prod rule,r1-0-2,1,r1-0-2 r1-1-2 r1-2-2 r5-0-2 r0-0-2
+random_2,feedback,F-r1-1-1-0,standard,ground edge clearance mid qualification rule,r1-1-1,1,r1-1-1 r6-1-1 r1-0-1 r1-2-1 r0-1-1
+random_2,feedback,F-r1-1-1-1,standard,copper keepout spacing mf qual rule,r1-1-1,1,r1-1-1 r1-0-1 r1-2-1 r5-1-1 r0-1-1
+random_2,feedback,F-r1-2-0-0,standard,ground edge clearance high prototype rule,r1-2-0,1,r1-2-0 r6-2-0 r1-0-0 r1-1-0 r0-2-0
+random_2,feedback,F-r1-2-0-1,standard,copper keepout spacing hf proto rule,r1-2-0,1,r1-2-0 r1-0-0 r1-1-0 r5-2-0 r0-2-0
+random_2,feedback,F-r2-0-1-0,standard,laminate thickness choice low qualification rule,r2-0-1,1,r2-0-1 r0-0-1 r4-0-1 r1-0-1 r3-0-1
+random_2,feedback,F-r2-0-1-1,standard,stackup material dielectric lf qual rule,r2-0-1,1,r2-0-1 r2-1-1 r2-2-1 r0-0-1 r1-0-1
+random_2,feedback,F-r2-1-0-0,standard,laminate thickness choice mid prototype rule,r2-1-0,1,r2-1-0 r0-1-0 r4-1-0 r1-1-0 r3-1-0
+random_2,feedback,F-r2-1-0-1,standard,stackup material dielectric mf proto rule,r2-1-0,1,r2-1-0 r2-0-0 r2-2-0 r0-1-0 r1-1-0
+random_2,feedback,F-r2-2-2-0,standard,laminate thickness choice high production rule,r2-2-2,1,r2-2-2 r5-2-2 r0-2-2 r4-2-2 r1-2-2
+random_2,feedback,F-r2-2-2-1,standard,stackup material dielectric hf prod rule,r2-2-2,1,r2-2-2 r2-0-2 r2-1-2 r0-2-2 r1-2-2
+random_2,feedback,F-r3-0-0-0,standard,deembed connector launch low prototype rule,r3-0-0,1,r3-0-0 r2-0-0 r3-1-0 r3-2-0 r0-0-0
+random_2,feedback,F-r3-0-0-1,standard,fixture calibration plane lf proto rule,r3-0-0,1,r3-0-0 r3-1-0 r3-2-0 r0-0-0 r1-0-0
+random_2,feedback,F-r3-1-2-0,standard,deembed connector launch mid production rule,r3-1-2,1,r3-1-2 r7-1-2 r3-0-2 r3-2-2 r0-1-2
+random_2,feedback,F-r3-1-2-1,standard,fixture calibration plane mf prod rule,r3-1-2,1,r3-1-2 r3-0-2 r3-2-2 r0-1-2 r1-1-2
+random_2,feedback,F-r3-2-1-0,standard,deembed connector launch high qualification rule,r3-2-1,1,r3-2-1 r7-2-1 r3-0-1 r3-1-1 r0-2-1
+random_2,feedback,F-r3-2-1-1,standard,fixture calibration plane hf qual rule,r3-2-1,1,r3-2-1 r3-0-1 r3-1-1 r0-2-1 r1-2-1
+random_2,feedback,F-r4-0-2-0,standard,measure chamber gain low production rule,r4-0-2,1,r4-0-2 r1-0-2 r0-0-2 r2-0-2 r3-0-2
+random_2,feedback,F-r4-0-2-1,standard,check radiation pattern lf prod rule,r4-0-2,1,r4-0-2 r4-1-2 r4-2-2 r0-0-2 r1-0-2
+random_2,feedback,F-r4-1-1-0,standard,measure chamber gain mid qualification rule,r4-1-1,1,r4-1-1 r1-1-1 r0-1-1 r2-1-1 r3-1-1
+random_2,feedback,F-r4-1-1-1,standard,check radiation pattern mf qual rule,r4-1-1,1,r4-1-1 r4-0-1 r4-2-1 r0-1-1 r1-1-1
+random_2,feedback,F-r4-2-0-0,standard,measure chamber gain high prototype rule,r4-2-0,1,r4-2-0 r1-2-0 r0-2-0 r2-2-0 r3-2-0
+random_2,feedback,F-r4-2-0-1,standard,check radiation pattern hf proto rule,r4-2-0,1,r4-2-0 r4-0-0 r4-1-0 r0-2-0 r1-2-0
+random_2,feedback,F-r5-0-1-0,standard,isolation between ports low qualification rule,r5-0-1,1,r5-0-1 r3-0-1 r0-0-1 r2-0-1 r4-0-1
+random_2,feedback,F-r5-0-1-1,standard,coupling adjacent pair lf qual rule,r5-0-1,1,r5-0-1 r5-1-1 r5-2-1 r0-0-1 r1-0-1
+random_2,feedback,F-r5-1-0-0,standard,isolation between ports mid prototype rule,r5-1-0,1,r5-1-0 r3-1-0 r0-1-0 r2-1-0 r4-1-0
+random_2,feedback,F-r5-1-0-1,standard,coupling adjacent pair mf proto rule,r5-1-0,1,r5-1-0 r5-0-0 r5-2-0 r0-1-0 r1-1-0
+random_2,feedback,F-r5-2-2-0,standard,isolation between ports high production rule,r5-2-2,1,r5-2-2 r0-2-2 r2-2-2 r4-2-2 r1-2-2
+random_2,feedback,F-r5-2-2-1,standard,coupling adjacent pair hf prod rule,r5-2-2,1,r5-2-2 r5-0-2 r5-1-2 r0-2-2 r1-2-2
+random_2,feedback,F-r6-0-0-0,standard,sweep frequency bandwidth low prototype rule,r6-0-0,1,r6-0-0 r5-0-0 r6-1-0 r6-2-0 r0-0-0
+random_2,feedback,F-r6-0-0-1,standard,resonance marker spacing lf proto rule,r6-0-0,1,r6-0-0 r1-0-0 r5-0-0 r6-1-0 r6-2-0
+random_2,feedback,F-r6-1-2-0,standard,sweep frequency bandwidth mid production rule,r6-1-2,1,r6-1-2 r2-1-2 r6-0-2 r6-2-2 r0-1-2
+random_2,feedback,F-r6-1-2-1,standard,resonance marker spacing mf prod rule,r6-1-2,1,r6-1-2 r1-1-2 r5-1-2 r6-0-2 r6-2-2
+random_2,feedback,F-r6-2-1-0,standard,sweep frequency bandwidth high qualification rule,r6-2-1,1,r6-2-1 r2-2-1 r6-0-1 r6-1-1 r0-2-1
+random_2,feedback,F-r6-2-1-1,standard,resonance marker spacing hf qual rule,r6-2-1,1,r6-2-1 r1-2-1 r5-2-1 r6-0-1 r6-1-1
+random_2,feedback,F-r7-0-2-0,standard,housing detune after assembly low production rule,r7-0-2,1,r7-0-2 r4-0-2 r7-1-2 r7-2-2 r0-0-2
+random_2,feedback,F-r7-0-2-1,standard,impact of plastic cover lf prod rule,r7-0-2,1,r7-0-2 r7-1-2 r7-2-2 r0-0-2 r1-0-2
+random_2,feedback,F-r7-1-1-0,standard,housing detune after assembly mid qualification rule,r7-1-1,1,r7-1-1 r4-1-1 r7-0-1 r7-2-1 r0-1-1
+random_2,feedback,F-r7-1-1-1,standard,impact of plastic cover mf qual rule,r7-1-1,1,r7-1-1 r7-0-1 r7-2-1 r0-1-1 r1-1-1
+random_2,feedback,F-r7-2-0-0,standard,housing detune after assembly high prototype rule,r7-2-0,1,r7-2-0 r4-2-0 r7-0-0 r7-1-0 r0-2-0
+random_2,feedback,F-r7-2-0-1,standard,impact of plastic cover hf proto rule,r7-2-0,1,r7-2-0 r7-0-0 r7-1-0 r0-2-0 r1-2-0
+random_2,test,T-r0-0-1-0,standard,which guidance covers adjust the impedance network lf validation,r0-0-1,1,r0-0-1 r0-1-1 r0-2-1 r1-0-1 r2-0-1
+random_2,test,T-r0-0-1-1,standard,which guidance covers tuning input match subghz qual,r0-0-1,1,r0-0-1 r0-1-1 r0-2-1 r1-0-1 r2-0-1
+random_2,test,T-r0-1-0-0,standard,which guidance covers adjust the impedance network mf early,r0-1-0,1,r0-1-0 r0-0-0 r0-2-0 r1-1-0 r2-1-0
+random_2,test,T-r0-1-0-1,standard,which guidance covers tuning input match microwave proto,r0-1-0,1,r0-1-0 r0-0-0 r0-2-0 r1-1-0 r2-1-0
+random_2,test,T-r0-2-2-0,standard,which guidance covers adjust the impedance network hf release,r0-2-2,1,r0-2-2 r0-0-2 r0-1-2 r1-2-2 r2-2-2
+random_2,test,T-r0-2-2-1,standard,which guidance covers tuning input match mmwave prod,r0-2-2,1,r0-2-2 r0-0-2 r0-1-2 r1-2-2 r2-2-2
+random_2,test,T-r1-0-0-0,standard,which guidance covers setback of conductive fill lf early,r1-0-0,2,r0-0-0 r1-0-0 r2-0-0 r3-0-0 r4-0-0
+random_2,test,T-r1-0-0-1,standard,which guidance covers reserve area around the radiator subghz proto,r1-0-0,2,r0-0-0 r1-0-0 r2-0-0 r3-0-0 r4-0-0
+random_2,test,T-r1-1-2-0,standard,which guidance covers setback of conductive fill mf release,r1-1-2,2,r0-1-2 r1-1-2 r2-1-2 r3-1-2 r4-1-2
+random_2,test,T-r1-1-2-1,standard,which guidance covers reserve area around the radiator microwave prod,r1-1-2,2,r0-1-2 r1-1-2 r2-1-2 r3-1-2 r4-1-2
+random_2,test,T-r1-2-1-0,standard,which guidance covers setback of conductive fill hf validation,r1-2-1,2,r0-2-1 r1-2-1 r2-2-1 r3-2-1 r4-2-1
+random_2,test,T-r1-2-1-1,standard,which guidance covers reserve area around the radiator mmwave qual,r1-2-1,2,r0-2-1 r1-2-1 r2-2-1 r3-2-1 r4-2-1
+random_2,test,T-r2-0-2-0,standard,which guidance covers select board substrate lf release,r2-0-2,1,r2-0-2 r2-1-2 r2-2-2 r0-0-2 r1-0-2
+random_2,test,T-r2-0-2-1,standard,which guidance covers board layer permittivity subghz prod,r2-0-2,3,r0-0-2 r1-0-2 r2-0-2 r3-0-2 r4-0-2
+random_2,test,T-r2-1-1-0,standard,which guidance covers select board substrate mf validation,r2-1-1,1,r2-1-1 r2-0-1 r2-2-1 r0-1-1 r1-1-1
+random_2,test,T-r2-1-1-1,standard,which guidance covers board layer permittivity microwave qual,r2-1-1,3,r0-1-1 r1-1-1 r2-1-1 r3-1-1 r4-1-1
+random_2,test,T-r2-2-0-0,standard,which guidance covers select board substrate hf early,r2-2-0,1,r2-2-0 r2-0-0 r2-1-0 r0-2-0 r1-2-0
+random_2,test,T-r2-2-0-1,standard,which guidance covers board layer permittivity mmwave proto,r2-2-0,3,r0-2-0 r1-2-0 r2-2-0 r3-2-0 r4-2-0
+random_2,test,T-r3-0-1-0,standard,which guidance covers remove the test adaptor response lf validation,r3-0-1,4,r0-0-1 r1-0-1 r2-0-1 r3-0-1 r4-0-1
+random_2,test,T-r3-0-1-1,standard,which guidance covers shift measurement reference subghz qual,r3-0-1,1,r3-0-1 r3-1-1 r3-2-1 r0-0-1 r1-0-1
+random_2,test,T-r3-1-0-0,standard,which guidance covers remove the test adaptor response mf early,r3-1-0,4,r0-1-0 r1-1-0 r2-1-0 r3-1-0 r4-1-0
+random_2,test,T-r3-1-0-1,standard,which guidance covers shift measurement reference microwave proto,r3-1-0,1,r3-1-0 r3-0-0 r3-2-0 r0-1-0 r1-1-0
+random_2,test,T-r3-2-2-0,standard,which guidance covers remove the test adaptor response hf release,r3-2-2,4,r0-2-2 r1-2-2 r2-2-2 r3-2-2 r4-2-2
+random_2,test,T-r3-2-2-1,standard,which guidance covers shift measurement reference mmwave prod,r3-2-2,1,r3-2-2 r3-0-2 r3-1-2 r0-2-2 r1-2-2
+random_2,test,T-r4-0-0-0,standard,which guidance covers measure azimuth direction lf early,r4-0-0,1,r4-0-0 r4-1-0 r4-2-0 r0-0-0 r1-0-0
+random_2,test,T-r4-0-0-1,standard,which guidance covers compare far field orientation subghz proto,r4-0-0,1,r4-0-0 r4-1-0 r4-2-0 r0-0-0 r1-0-0
+random_2,test,T-r4-1-2-0,standard,which guidance covers measure azimuth direction mf release,r4-1-2,1,r4-1-2 r4-0-2 r4-2-2 r0-1-2 r1-1-2
+random_2,test,T-r4-1-2-1,standard,which guidance covers compare far field orientation microwave prod,r4-1-2,1,r4-1-2 r4-0-2 r4-2-2 r0-1-2 r1-1-2
+random_2,test,T-r4-2-1-0,standard,which guidance covers measure azimuth direction hf validation,r4-2-1,1,r4-2-1 r4-0-1 r4-1-1 r0-2-1 r1-2-1
+random_2,test,T-r4-2-1-1,standard,which guidance covers compare far field orientation mmwave qual,r4-2-1,1,r4-2-1 r4-0-1 r4-1-1 r0-2-1 r1-2-1
+random_2,test,T-r5-0-2-0,standard,which guidance covers separate the two antennas lf release,r5-0-2,0,r0-0-2 r1-0-2 r2-0-2 r3-0-2 r4-0-2
+random_2,test,T-r5-0-2-1,standard,which guidance covers crosstalk across ports subghz prod,r5-0-2,1,r5-0-2 r5-1-2 r5-2-2 r2-0-2 r0-0-2
+random_2,test,T-r5-1-1-0,standard,which guidance covers separate the two antennas mf validation,r5-1-1,0,r0-1-1 r1-1-1 r2-1-1 r3-1-1 r4-1-1
+random_2,test,T-r5-1-1-1,standard,which guidance covers crosstalk across ports microwave qual,r5-1-1,1,r5-1-1 r5-0-1 r5-2-1 r2-1-1 r0-1-1
+random_2,test,T-r5-2-0-0,standard,which guidance covers separate the two antennas hf early,r5-2-0,0,r0-2-0 r1-2-0 r2-2-0 r3-2-0 r4-2-0
+random_2,test,T-r5-2-0-1,standard,which guidance covers crosstalk across ports mmwave proto,r5-2-0,1,r5-2-0 r5-0-0 r5-1-0 r2-2-0 r0-2-0
+random_2,test,T-r6-0-1-0,standard,which guidance covers estimate operating bandwidth lf validation,r6-0-1,1,r6-0-1 r6-1-1 r6-2-1 r0-0-1 r1-0-1
+random_2,test,T-r6-0-1-1,standard,which guidance covers capture the passband span subghz qual,r6-0-1,1,r6-0-1 r6-1-1 r6-2-1 r0-0-1 r1-0-1
+random_2,test,T-r6-1-0-0,standard,which guidance covers estimate operating bandwidth mf early,r6-1-0,1,r6-1-0 r6-0-0 r6-2-0 r0-1-0 r1-1-0
+random_2,test,T-r6-1-0-1,standard,which guidance covers capture the passband span microwave proto,r6-1-0,1,r6-1-0 r6-0-0 r6-2-0 r0-1-0 r1-1-0
+random_2,test,T-r6-2-2-0,standard,which guidance covers estimate operating bandwidth hf release,r6-2-2,1,r6-2-2 r6-0-2 r6-1-2 r0-2-2 r1-2-2
+random_2,test,T-r6-2-2-1,standard,which guidance covers capture the passband span mmwave prod,r6-2-2,1,r6-2-2 r6-0-2 r6-1-2 r0-2-2 r1-2-2
+random_2,test,T-r7-0-0-0,standard,which guidance covers mount inside the enclosure lf early,r7-0-0,1,r7-0-0 r7-1-0 r7-2-0 r0-0-0 r1-0-0
+random_2,test,T-r7-0-0-1,standard,which guidance covers retune after fitting case subghz proto,r7-0-0,0,r0-0-0 r1-0-0 r2-0-0 r3-0-0 r4-0-0
+random_2,test,T-r7-1-2-0,standard,which guidance covers mount inside the enclosure mf release,r7-1-2,1,r7-1-2 r7-0-2 r7-2-2 r0-1-2 r1-1-2
+random_2,test,T-r7-1-2-1,standard,which guidance covers retune after fitting case microwave prod,r7-1-2,0,r0-1-2 r1-1-2 r2-1-2 r3-1-2 r4-1-2
+random_2,test,T-r7-2-1-0,standard,which guidance covers mount inside the enclosure hf validation,r7-2-1,1,r7-2-1 r7-0-1 r7-1-1 r0-2-1 r1-2-1
+random_2,test,T-r7-2-1-1,standard,which guidance covers retune after fitting case mmwave qual,r7-2-1,0,r0-2-1 r1-2-1 r2-2-1 r3-2-1 r4-2-1
+random_2,stress,S-r0-0-2-known,distractor,return loss at input subghz release background connector,r0-0-2,1,r0-0-2 r3-0-2 r3-1-2 r3-2-2 r6-2-2
+random_2,stress,S-r0-0-2-blind,unknown_alias,bring the port to target impedance bandl phasec background connector,r0-0-2,1,r0-0-2 r0-1-1 r0-2-0 r0-0-0 r0-0-1
+random_2,stress,S-r0-1-1-known,distractor,return loss at input microwave validation background connector,r0-1-1,1,r0-1-1 r3-1-1 r1-0-1 r3-0-1 r3-2-1
+random_2,stress,S-r0-1-1-blind,unknown_alias,bring the port to target impedance bandm phaseb background connector,r0-1-1,2,r0-0-2 r0-1-1 r0-2-0 r0-0-0 r0-0-1
+random_2,stress,S-r0-2-0-known,distractor,return loss at input mmwave early background connector,r0-2-0,1,r0-2-0 r3-2-0 r2-0-0 r1-1-0 r3-0-0
+random_2,stress,S-r0-2-0-blind,unknown_alias,bring the port to target impedance bandh phasea background connector,r0-2-0,3,r0-0-2 r0-1-1 r0-2-0 r0-0-0 r0-0-1
+random_2,stress,S-r1-0-1-known,distractor,metal clearance next to radiator subghz validation background connector,r1-0-1,1,r1-0-1 r3-0-1 r1-1-1 r1-2-1 r0-0-1
+random_2,stress,S-r1-0-1-blind,unknown_alias,distance from board edge copper bandl phaseb background connector,r1-0-1,1,r1-0-1 r1-1-0 r1-0-0 r1-0-2 r1-1-1
+random_2,stress,S-r1-1-0-known,distractor,metal clearance next to radiator microwave early background connector,r1-1-0,1,r1-1-0 r3-1-0 r1-0-0 r1-2-0 r0-1-0
+random_2,stress,S-r1-1-0-blind,unknown_alias,distance from board edge copper bandm phasea background connector,r1-1-0,2,r1-0-1 r1-1-0 r1-0-0 r1-0-2 r1-1-1
+random_2,stress,S-r1-2-2-known,distractor,metal clearance next to radiator mmwave release background frequency,r1-2-2,1,r1-2-2 r6-2-2 r1-0-2 r1-1-2 r0-2-2
+random_2,stress,S-r1-2-2-blind,unknown_alias,distance from board edge copper bandh phasec background frequency,r1-2-2,1,r1-2-2 r1-0-0 r1-0-1 r1-0-2 r1-1-0
+random_2,stress,S-r2-0-0-known,distractor,material selection for insulating layer subghz early background connector,r2-0-0,1,r2-0-0 r3-0-0 r2-1-0 r2-2-0 r0-0-0
+random_2,stress,S-r2-0-0-blind,unknown_alias,substrate thickness selection bandl phasea background connector,r2-0-0,1,r2-0-0 r2-0-1 r2-0-2 r2-1-0 r2-1-1
+random_2,stress,S-r2-1-2-known,distractor,material selection for insulating layer microwave release background frequency,r2-1-2,1,r2-1-2 r6-1-2 r2-0-2 r2-2-2 r0-1-2
+random_2,stress,S-r2-1-2-blind,unknown_alias,substrate thickness selection bandm phasec background frequency,r2-1-2,1,r2-1-2 r2-2-1 r2-0-0 r2-0-1 r2-0-2
+random_2,stress,S-r2-2-1-known,distractor,material selection for insulating layer mmwave validation background frequency,r2-2-1,1,r2-2-1 r6-2-1 r2-0-1 r2-1-1 r0-2-1
+random_2,stress,S-r2-2-1-blind,unknown_alias,substrate thickness selection bandh phaseb background frequency,r2-2-1,2,r2-1-2 r2-2-1 r2-0-0 r2-0-1 r2-0-2
+random_2,stress,S-r3-0-2-known,distractor,subtract connector fixture subghz release background frequency,r3-0-2,1,r3-0-2 r0-0-2 r6-0-2 r3-1-2 r3-2-2
+random_2,stress,S-r3-0-2-blind,unknown_alias,calibrate port before testing bandl phasec background frequency,r3-0-2,0,r2-1-2 r2-2-1 r4-0-1 r4-1-0 r1-2-2
+random_2,stress,S-r3-1-1-known,distractor,subtract connector fixture microwave validation background frequency,r3-1-1,1,r3-1-1 r0-1-1 r6-1-1 r3-0-1 r3-2-1
+random_2,stress,S-r3-1-1-blind,unknown_alias,calibrate port before testing bandm phaseb background frequency,r3-1-1,0,r2-1-2 r2-2-1 r4-0-1 r4-1-0 r1-2-2
+random_2,stress,S-r3-2-0-known,distractor,subtract connector fixture mmwave early background frequency,r3-2-0,1,r3-2-0 r0-2-0 r6-2-0 r3-0-0 r3-1-0
+random_2,stress,S-r3-2-0-blind,unknown_alias,calibrate port before testing bandh phasea background frequency,r3-2-0,0,r2-1-2 r2-2-1 r4-0-1 r4-1-0 r1-2-2
+random_2,stress,S-r4-0-1-known,distractor,polarization pattern test subghz validation background frequency,r4-0-1,1,r4-0-1 r6-0-1 r4-1-1 r4-2-1 r0-0-1
+random_2,stress,S-r4-0-1-blind,unknown_alias,gain versus direction bandl phaseb background frequency,r4-0-1,1,r4-0-1 r4-1-0 r4-0-0 r4-0-2 r4-1-1
+random_2,stress,S-r4-1-0-known,distractor,polarization pattern test microwave early background frequency,r4-1-0,1,r4-1-0 r6-1-0 r4-0-0 r4-2-0 r0-1-0
+random_2,stress,S-r4-1-0-blind,unknown_alias,gain versus direction bandm phasea background frequency,r4-1-0,2,r4-0-1 r4-1-0 r4-0-0 r4-0-2 r4-1-1
+random_2,stress,S-r4-2-2-known,distractor,polarization pattern test mmwave release background edge,r4-2-2,1,r4-2-2 r1-2-2 r4-0-2 r4-1-2 r0-2-2
+random_2,stress,S-r4-2-2-blind,unknown_alias,gain versus direction bandh phasec background edge,r4-2-2,1,r4-2-2 r4-0-0 r4-0-1 r4-0-2 r4-1-0
+random_2,stress,S-r5-0-0-known,distractor,adjacent port interaction subghz early background frequency,r5-0-0,1,r5-0-0 r6-0-0 r5-1-0 r5-2-0 r0-0-0
+random_2,stress,S-r5-0-0-blind,unknown_alias,decouple antenna elements bandl phasea background frequency,r5-0-0,0,r1-2-2 r1-0-0 r1-0-1 r1-0-2 r1-1-0
+random_2,stress,S-r5-1-2-known,distractor,adjacent port interaction microwave release background edge,r5-1-2,1,r5-1-2 r1-1-2 r5-0-2 r5-2-2 r0-1-2
+random_2,stress,S-r5-1-2-blind,unknown_alias,decouple antenna elements bandm phasec background edge,r5-1-2,0,r1-0-0 r1-0-1 r1-0-2 r1-1-0 r1-1-1
+random_2,stress,S-r5-2-1-known,distractor,adjacent port interaction mmwave validation background edge,r5-2-1,1,r5-2-1 r1-2-1 r5-0-1 r5-1-1 r0-2-1
+random_2,stress,S-r5-2-1-blind,unknown_alias,decouple antenna elements bandh phaseb background edge,r5-2-1,0,r1-0-0 r1-0-1 r1-0-2 r1-1-0 r1-1-1
+random_2,stress,S-r6-0-2-known,distractor,find frequency endpoints subghz release background edge,r6-0-2,1,r6-0-2 r1-0-2 r3-0-2 r1-2-2 r0-0-2
+random_2,stress,S-r6-0-2-blind,unknown_alias,choose sweep interval bandl phasec background edge,r6-0-2,1,r6-0-2 r6-1-1 r6-2-0 r6-0-0 r6-0-1
+random_2,stress,S-r6-1-1-known,distractor,find frequency endpoints microwave validation background edge,r6-1-1,1,r6-1-1 r1-1-1 r3-1-1 r0-1-1 r2-1-1
+random_2,stress,S-r6-1-1-blind,unknown_alias,choose sweep interval bandm phaseb background edge,r6-1-1,2,r6-0-2 r6-1-1 r6-2-0 r6-0-0 r6-0-1
+random_2,stress,S-r6-2-0-known,distractor,find frequency endpoints mmwave early background edge,r6-2-0,1,r6-2-0 r1-2-0 r3-2-0 r0-2-0 r2-2-0
+random_2,stress,S-r6-2-0-blind,unknown_alias,choose sweep interval bandh phasea background edge,r6-2-0,3,r6-0-2 r6-1-1 r6-2-0 r6-0-0 r6-0-1
+random_2,stress,S-r7-0-1-known,distractor,assembled cover perturbation subghz validation background edge,r7-0-1,1,r7-0-1 r1-0-1 r7-1-1 r7-2-1 r0-0-1
+random_2,stress,S-r7-0-1-blind,unknown_alias,plastic shell shifts resonance bandl phaseb background edge,r7-0-1,4,r6-0-2 r6-1-1 r6-2-0 r7-0-1 r7-1-0
+random_2,stress,S-r7-1-0-known,distractor,assembled cover perturbation microwave early background edge,r7-1-0,1,r7-1-0 r1-1-0 r7-0-0 r7-2-0 r0-1-0
+random_2,stress,S-r7-1-0-blind,unknown_alias,plastic shell shifts resonance bandm phasea background edge,r7-1-0,5,r6-0-2 r6-1-1 r6-2-0 r7-0-1 r7-1-0
+random_2,stress,S-r7-2-2-known,distractor,assembled cover perturbation mmwave release background chamber,r7-2-2,1,r7-2-2 r4-2-2 r7-0-2 r7-1-2 r0-2-2
+random_2,stress,S-r7-2-2-blind,unknown_alias,plastic shell shifts resonance bandh phasec background chamber,r7-2-2,1,r7-2-2 r6-0-0 r6-0-1 r6-0-2 r6-1-0
+random_3,feedback,F-r0-0-0-0,standard,feed match adjustment low prototype rule,r0-0-0,1,r0-0-0 r2-0-0 r4-0-0 r5-0-0 r3-0-0
+random_3,feedback,F-r0-0-0-1,standard,reflection after feed trim lf proto rule,r0-0-0,1,r0-0-0 r7-0-0 r2-0-0 r5-0-0 r3-0-0
+random_3,feedback,F-r0-1-2-0,standard,feed match adjustment mid production rule,r0-1-2,1,r0-1-2 r2-1-2 r4-1-2 r5-1-2 r3-1-2
+random_3,feedback,F-r0-1-2-1,standard,reflection after feed trim mf prod rule,r0-1-2,1,r0-1-2 r4-1-2 r2-1-2 r5-1-2 r3-1-2
+random_3,feedback,F-r0-2-1-0,standard,feed match adjustment high qualification rule,r0-2-1,1,r0-2-1 r2-2-1 r4-2-1 r5-2-1 r3-2-1
+random_3,feedback,F-r0-2-1-1,standard,reflection after feed trim hf qual rule,r0-2-1,1,r0-2-1 r4-2-1 r2-2-1 r5-2-1 r3-2-1
+random_3,feedback,F-r1-0-2-0,standard,ground edge clearance low production rule,r1-0-2,1,r1-0-2 r6-0-2 r2-0-2 r4-0-2 r0-0-2
+random_3,feedback,F-r1-0-2-1,standard,copper keepout spacing lf prod rule,r1-0-2,1,r1-0-2 r5-0-2 r7-0-2 r3-0-2 r4-0-2
+random_3,feedback,F-r1-1-1-0,standard,ground edge clearance mid qualification rule,r1-1-1,1,r1-1-1 r6-1-1 r2-1-1 r4-1-1 r0-1-1
+random_3,feedback,F-r1-1-1-1,standard,copper keepout spacing mf qual rule,r1-1-1,1,r1-1-1 r5-1-1 r7-1-1 r3-1-1 r4-1-1
+random_3,feedback,F-r1-2-0-0,standard,ground edge clearance high prototype rule,r1-2-0,1,r1-2-0 r6-2-0 r2-2-0 r4-2-0 r0-2-0
+random_3,feedback,F-r1-2-0-1,standard,copper keepout spacing hf proto rule,r1-2-0,1,r1-2-0 r5-2-0 r7-2-0 r3-2-0 r4-2-0
+random_3,feedback,F-r2-0-1-0,standard,laminate thickness choice low qualification rule,r2-0-1,1,r2-0-1 r0-0-1 r4-0-1 r1-0-1 r5-0-1
+random_3,feedback,F-r2-0-1-1,standard,stackup material dielectric lf qual rule,r2-0-1,1,r2-0-1 r0-0-1 r6-0-1 r5-0-1 r1-0-1
+random_3,feedback,F-r2-1-0-0,standard,laminate thickness choice mid prototype rule,r2-1-0,1,r2-1-0 r0-1-0 r4-1-0 r1-1-0 r5-1-0
+random_3,feedback,F-r2-1-0-1,standard,stackup material dielectric mf proto rule,r2-1-0,1,r2-1-0 r0-1-0 r6-1-0 r5-1-0 r1-1-0
+random_3,feedback,F-r2-2-2-0,standard,laminate thickness choice high production rule,r2-2-2,1,r2-2-2 r5-2-2 r4-2-2 r0-2-2 r1-2-2
+random_3,feedback,F-r2-2-2-1,standard,stackup material dielectric hf prod rule,r2-2-2,1,r2-2-2 r0-2-2 r6-2-2 r5-2-2 r1-2-2
+random_3,feedback,F-r3-0-0-0,standard,deembed connector launch low prototype rule,r3-0-0,1,r3-0-0 r2-0-0 r4-0-0 r0-0-0 r5-0-0
+random_3,feedback,F-r3-0-0-1,standard,fixture calibration plane lf proto rule,r3-0-0,1,r3-0-0 r4-0-0 r0-0-0 r6-0-0 r7-0-0
+random_3,feedback,F-r3-1-2-0,standard,deembed connector launch mid production rule,r3-1-2,1,r3-1-2 r7-1-2 r4-1-2 r0-1-2 r2-1-2
+random_3,feedback,F-r3-1-2-1,standard,fixture calibration plane mf prod rule,r3-1-2,1,r3-1-2 r4-1-2 r0-1-2 r6-1-2 r7-1-2
+random_3,feedback,F-r3-2-1-0,standard,deembed connector launch high qualification rule,r3-2-1,1,r3-2-1 r7-2-1 r4-2-1 r0-2-1 r2-2-1
+random_3,feedback,F-r3-2-1-1,standard,fixture calibration plane hf qual rule,r3-2-1,1,r3-2-1 r4-2-1 r0-2-1 r6-2-1 r7-2-1
+random_3,feedback,F-r4-0-2-0,standard,measure chamber gain low production rule,r4-0-2,1,r4-0-2 r1-0-2 r2-0-2 r0-0-2 r6-0-2
+random_3,feedback,F-r4-0-2-1,standard,check radiation pattern lf prod rule,r4-0-2,1,r4-0-2 r1-0-2 r5-0-2 r3-0-2 r7-0-2
+random_3,feedback,F-r4-1-1-0,standard,measure chamber gain mid qualification rule,r4-1-1,1,r4-1-1 r1-1-1 r2-1-1 r0-1-1 r6-1-1
+random_3,feedback,F-r4-1-1-1,standard,check radiation pattern mf qual rule,r4-1-1,1,r4-1-1 r1-1-1 r5-1-1 r3-1-1 r7-1-1
+random_3,feedback,F-r4-2-0-0,standard,measure chamber gain high prototype rule,r4-2-0,1,r4-2-0 r1-2-0 r2-2-0 r0-2-0 r6-2-0
+random_3,feedback,F-r4-2-0-1,standard,check radiation pattern hf proto rule,r4-2-0,1,r4-2-0 r1-2-0 r5-2-0 r3-2-0 r7-2-0
+random_3,feedback,F-r5-0-1-0,standard,isolation between ports low qualification rule,r5-0-1,1,r5-0-1 r3-0-1 r2-0-1 r4-0-1 r0-0-1
+random_3,feedback,F-r5-0-1-1,standard,coupling adjacent pair lf qual rule,r5-0-1,1,r5-0-1 r2-0-1 r6-0-1 r1-0-1 r0-0-1
+random_3,feedback,F-r5-1-0-0,standard,isolation between ports mid prototype rule,r5-1-0,1,r5-1-0 r3-1-0 r2-1-0 r4-1-0 r0-1-0
+random_3,feedback,F-r5-1-0-1,standard,coupling adjacent pair mf proto rule,r5-1-0,1,r5-1-0 r2-1-0 r6-1-0 r1-1-0 r0-1-0
+random_3,feedback,F-r5-2-2-0,standard,isolation between ports high production rule,r5-2-2,1,r5-2-2 r0-2-2 r2-2-2 r4-2-2 r1-2-2
+random_3,feedback,F-r5-2-2-1,standard,coupling adjacent pair hf prod rule,r5-2-2,1,r5-2-2 r2-2-2 r6-2-2 r1-2-2 r0-2-2
+random_3,feedback,F-r6-0-0-0,standard,sweep frequency bandwidth low prototype rule,r6-0-0,1,r6-0-0 r5-0-0 r0-0-0 r2-0-0 r4-0-0
+random_3,feedback,F-r6-0-0-1,standard,resonance marker spacing lf proto rule,r6-0-0,1,r6-0-0 r1-0-0 r5-0-0 r4-0-0 r7-0-0
+random_3,feedback,F-r6-1-2-0,standard,sweep frequency bandwidth mid production rule,r6-1-2,1,r6-1-2 r2-1-2 r0-1-2 r4-1-2 r7-1-2
+random_3,feedback,F-r6-1-2-1,standard,resonance marker spacing mf prod rule,r6-1-2,1,r6-1-2 r1-1-2 r5-1-2 r4-1-2 r7-1-2
+random_3,feedback,F-r6-2-1-0,standard,sweep frequency bandwidth high qualification rule,r6-2-1,1,r6-2-1 r2-2-1 r0-2-1 r4-2-1 r7-2-1
+random_3,feedback,F-r6-2-1-1,standard,resonance marker spacing hf qual rule,r6-2-1,1,r6-2-1 r1-2-1 r5-2-1 r4-2-1 r7-2-1
+random_3,feedback,F-r7-0-2-0,standard,housing detune after assembly low production rule,r7-0-2,1,r7-0-2 r4-0-2 r0-0-2 r2-0-2 r1-0-2
+random_3,feedback,F-r7-0-2-1,standard,impact of plastic cover lf prod rule,r7-0-2,1,r7-0-2 r6-0-2 r1-0-2 r3-0-2 r4-0-2
+random_3,feedback,F-r7-1-1-0,standard,housing detune after assembly mid qualification rule,r7-1-1,1,r7-1-1 r4-1-1 r0-1-1 r2-1-1 r1-1-1
+random_3,feedback,F-r7-1-1-1,standard,impact of plastic cover mf qual rule,r7-1-1,1,r7-1-1 r6-1-1 r1-1-1 r3-1-1 r4-1-1
+random_3,feedback,F-r7-2-0-0,standard,housing detune after assembly high prototype rule,r7-2-0,1,r7-2-0 r4-2-0 r0-2-0 r2-2-0 r1-2-0
+random_3,feedback,F-r7-2-0-1,standard,impact of plastic cover hf proto rule,r7-2-0,1,r7-2-0 r6-2-0 r1-2-0 r3-2-0 r4-2-0
+random_3,test,T-r0-0-1-0,standard,which guidance covers adjust the impedance network lf validation,r0-0-1,1,r0-0-1 r6-0-1 r2-0-1 r3-0-1 r7-0-1
+random_3,test,T-r0-0-1-1,standard,which guidance covers tuning input match subghz qual,r0-0-1,1,r0-0-1 r5-0-1 r3-0-1 r2-0-1 r7-0-1
+random_3,test,T-r0-1-0-0,standard,which guidance covers adjust the impedance network mf early,r0-1-0,1,r0-1-0 r6-1-0 r2-1-0 r3-1-0 r7-1-0
+random_3,test,T-r0-1-0-1,standard,which guidance covers tuning input match microwave proto,r0-1-0,1,r0-1-0 r5-1-0 r3-1-0 r2-1-0 r7-1-0
+random_3,test,T-r0-2-2-0,standard,which guidance covers adjust the impedance network hf release,r0-2-2,1,r0-2-2 r6-2-2 r2-2-2 r3-2-2 r7-2-2
+random_3,test,T-r0-2-2-1,standard,which guidance covers tuning input match mmwave prod,r0-2-2,1,r0-2-2 r5-2-2 r3-2-2 r2-2-2 r7-2-2
+random_3,test,T-r1-0-0-0,standard,which guidance covers setback of conductive fill lf early,r1-0-0,1,r1-0-0 r2-0-0 r7-0-0 r3-0-0 r5-0-0
+random_3,test,T-r1-0-0-1,standard,which guidance covers reserve area around the radiator subghz proto,r1-0-0,1,r1-0-0 r4-0-0 r7-0-0 r2-0-0 r6-0-0
+random_3,test,T-r1-1-2-0,standard,which guidance covers setback of conductive fill mf release,r1-1-2,1,r1-1-2 r2-1-2 r7-1-2 r3-1-2 r5-1-2
+random_3,test,T-r1-1-2-1,standard,which guidance covers reserve area around the radiator microwave prod,r1-1-2,1,r1-1-2 r4-1-2 r7-1-2 r2-1-2 r6-1-2
+random_3,test,T-r1-2-1-0,standard,which guidance covers setback of conductive fill hf validation,r1-2-1,1,r1-2-1 r2-2-1 r7-2-1 r3-2-1 r5-2-1
+random_3,test,T-r1-2-1-1,standard,which guidance covers reserve area around the radiator mmwave qual,r1-2-1,1,r1-2-1 r4-2-1 r7-2-1 r2-2-1 r6-2-1
+random_3,test,T-r2-0-2-0,standard,which guidance covers select board substrate lf release,r2-0-2,1,r2-0-2 r0-0-2 r1-0-2 r5-0-2 r6-0-2
+random_3,test,T-r2-0-2-1,standard,which guidance covers board layer permittivity subghz prod,r2-0-2,1,r2-0-2 r5-0-2 r0-0-2 r1-0-2 r6-0-2
+random_3,test,T-r2-1-1-0,standard,which guidance covers select board substrate mf validation,r2-1-1,1,r2-1-1 r0-1-1 r1-1-1 r5-1-1 r6-1-1
+random_3,test,T-r2-1-1-1,standard,which guidance covers board layer permittivity microwave qual,r2-1-1,1,r2-1-1 r5-1-1 r0-1-1 r1-1-1 r6-1-1
+random_3,test,T-r2-2-0-0,standard,which guidance covers select board substrate hf early,r2-2-0,1,r2-2-0 r0-2-0 r1-2-0 r5-2-0 r6-2-0
+random_3,test,T-r2-2-0-1,standard,which guidance covers board layer permittivity mmwave proto,r2-2-0,1,r2-2-0 r5-2-0 r0-2-0 r1-2-0 r6-2-0
+random_3,test,T-r3-0-1-0,standard,which guidance covers remove the test adaptor response lf validation,r3-0-1,1,r3-0-1 r7-0-1 r1-0-1 r4-0-1 r5-0-1
+random_3,test,T-r3-0-1-1,standard,which guidance covers shift measurement reference subghz qual,r3-0-1,1,r3-0-1 r7-0-1 r5-0-1 r6-0-1 r0-0-1
+random_3,test,T-r3-1-0-0,standard,which guidance covers remove the test adaptor response mf early,r3-1-0,1,r3-1-0 r7-1-0 r1-1-0 r4-1-0 r5-1-0
+random_3,test,T-r3-1-0-1,standard,which guidance covers shift measurement reference microwave proto,r3-1-0,1,r3-1-0 r7-1-0 r5-1-0 r6-1-0 r0-1-0
+random_3,test,T-r3-2-2-0,standard,which guidance covers remove the test adaptor response hf release,r3-2-2,1,r3-2-2 r7-2-2 r1-2-2 r4-2-2 r5-2-2
+random_3,test,T-r3-2-2-1,standard,which guidance covers shift measurement reference mmwave prod,r3-2-2,1,r3-2-2 r7-2-2 r5-2-2 r6-2-2 r0-2-2
+random_3,test,T-r4-0-0-0,standard,which guidance covers measure azimuth direction lf early,r4-0-0,1,r4-0-0 r6-0-0 r3-0-0 r7-0-0 r5-0-0
+random_3,test,T-r4-0-0-1,standard,which guidance covers compare far field orientation subghz proto,r4-0-0,1,r4-0-0 r1-0-0 r6-0-0 r2-0-0 r7-0-0
+random_3,test,T-r4-1-2-0,standard,which guidance covers measure azimuth direction mf release,r4-1-2,1,r4-1-2 r6-1-2 r3-1-2 r7-1-2 r5-1-2
+random_3,test,T-r4-1-2-1,standard,which guidance covers compare far field orientation microwave prod,r4-1-2,1,r4-1-2 r1-1-2 r6-1-2 r2-1-2 r7-1-2
+random_3,test,T-r4-2-1-0,standard,which guidance covers measure azimuth direction hf validation,r4-2-1,1,r4-2-1 r6-2-1 r3-2-1 r7-2-1 r5-2-1
+random_3,test,T-r4-2-1-1,standard,which guidance covers compare far field orientation mmwave qual,r4-2-1,1,r4-2-1 r1-2-1 r6-2-1 r2-2-1 r7-2-1
+random_3,test,T-r5-0-2-0,standard,which guidance covers separate the two antennas lf release,r5-0-2,2,r3-0-2 r5-0-2 r7-0-2 r2-0-2 r6-0-2
+random_3,test,T-r5-0-2-1,standard,which guidance covers crosstalk across ports subghz prod,r5-0-2,1,r5-0-2 r2-0-2 r0-0-2 r1-0-2 r4-0-2
+random_3,test,T-r5-1-1-0,standard,which guidance covers separate the two antennas mf validation,r5-1-1,2,r3-1-1 r5-1-1 r7-1-1 r2-1-1 r6-1-1
+random_3,test,T-r5-1-1-1,standard,which guidance covers crosstalk across ports microwave qual,r5-1-1,1,r5-1-1 r2-1-1 r0-1-1 r1-1-1 r4-1-1
+random_3,test,T-r5-2-0-0,standard,which guidance covers separate the two antennas hf early,r5-2-0,2,r3-2-0 r5-2-0 r7-2-0 r2-2-0 r6-2-0
+random_3,test,T-r5-2-0-1,standard,which guidance covers crosstalk across ports mmwave proto,r5-2-0,1,r5-2-0 r2-2-0 r0-2-0 r1-2-0 r4-2-0
+random_3,test,T-r6-0-1-0,standard,which guidance covers estimate operating bandwidth lf validation,r6-0-1,1,r6-0-1 r0-0-1 r4-0-1 r2-0-1 r5-0-1
+random_3,test,T-r6-0-1-1,standard,which guidance covers capture the passband span subghz qual,r6-0-1,1,r6-0-1 r2-0-1 r7-0-1 r5-0-1 r0-0-1
+random_3,test,T-r6-1-0-0,standard,which guidance covers estimate operating bandwidth mf early,r6-1-0,1,r6-1-0 r0-1-0 r4-1-0 r2-1-0 r5-1-0
+random_3,test,T-r6-1-0-1,standard,which guidance covers capture the passband span microwave proto,r6-1-0,1,r6-1-0 r2-1-0 r7-1-0 r5-1-0 r0-1-0
+random_3,test,T-r6-2-2-0,standard,which guidance covers estimate operating bandwidth hf release,r6-2-2,1,r6-2-2 r0-2-2 r4-2-2 r2-2-2 r5-2-2
+random_3,test,T-r6-2-2-1,standard,which guidance covers capture the passband span mmwave prod,r6-2-2,1,r6-2-2 r2-2-2 r7-2-2 r5-2-2 r0-2-2
+random_3,test,T-r7-0-0-0,standard,which guidance covers mount inside the enclosure lf early,r7-0-0,1,r7-0-0 r1-0-0 r3-0-0 r0-0-0 r6-0-0
+random_3,test,T-r7-0-0-1,standard,which guidance covers retune after fitting case subghz proto,r7-0-0,1,r7-0-0 r6-0-0 r5-0-0 r0-0-0 r2-0-0
+random_3,test,T-r7-1-2-0,standard,which guidance covers mount inside the enclosure mf release,r7-1-2,1,r7-1-2 r1-1-2 r3-1-2 r0-1-2 r6-1-2
+random_3,test,T-r7-1-2-1,standard,which guidance covers retune after fitting case microwave prod,r7-1-2,1,r7-1-2 r6-1-2 r5-1-2 r0-1-2 r2-1-2
+random_3,test,T-r7-2-1-0,standard,which guidance covers mount inside the enclosure hf validation,r7-2-1,1,r7-2-1 r1-2-1 r3-2-1 r0-2-1 r6-2-1
+random_3,test,T-r7-2-1-1,standard,which guidance covers retune after fitting case mmwave qual,r7-2-1,1,r7-2-1 r6-2-1 r5-2-1 r0-2-1 r2-2-1
+random_3,stress,S-r0-0-2-known,distractor,return loss at input subghz release background connector,r0-0-2,1,r0-0-2 r3-0-2 r6-0-2 r5-0-2 r4-0-2
+random_3,stress,S-r0-0-2-blind,unknown_alias,bring the port to target impedance bandl phasec background connector,r0-0-2,1,r0-0-2 r0-1-1 r0-2-0 r0-0-0 r0-0-1
+random_3,stress,S-r0-1-1-known,distractor,return loss at input microwave validation background connector,r0-1-1,1,r0-1-1 r3-1-1 r6-1-1 r5-1-1 r4-1-1
+random_3,stress,S-r0-1-1-blind,unknown_alias,bring the port to target impedance bandm phaseb background connector,r0-1-1,2,r0-0-2 r0-1-1 r0-2-0 r0-0-0 r0-0-1
+random_3,stress,S-r0-2-0-known,distractor,return loss at input mmwave early background connector,r0-2-0,1,r0-2-0 r3-2-0 r6-2-0 r5-2-0 r4-2-0
+random_3,stress,S-r0-2-0-blind,unknown_alias,bring the port to target impedance bandh phasea background connector,r0-2-0,3,r0-0-2 r0-1-1 r0-2-0 r0-0-0 r0-0-1
+random_3,stress,S-r1-0-1-known,distractor,metal clearance next to radiator subghz validation background connector,r1-0-1,1,r1-0-1 r3-0-1 r4-0-1 r5-0-1 r7-0-1
+random_3,stress,S-r1-0-1-blind,unknown_alias,distance from board edge copper bandl phaseb background connector,r1-0-1,1,r1-0-1 r1-1-0 r1-0-0 r1-0-2 r1-1-1
+random_3,stress,S-r1-1-0-known,distractor,metal clearance next to radiator microwave early background connector,r1-1-0,1,r1-1-0 r3-1-0 r4-1-0 r5-1-0 r7-1-0
+random_3,stress,S-r1-1-0-blind,unknown_alias,distance from board edge copper bandm phasea background connector,r1-1-0,2,r1-0-1 r1-1-0 r1-0-0 r1-0-2 r1-1-1
+random_3,stress,S-r1-2-2-known,distractor,metal clearance next to radiator mmwave release background frequency,r1-2-2,1,r1-2-2 r6-2-2 r3-2-2 r5-2-2 r7-2-2
+random_3,stress,S-r1-2-2-blind,unknown_alias,distance from board edge copper bandh phasec background frequency,r1-2-2,1,r1-2-2 r1-0-0 r1-0-1 r1-0-2 r1-1-0
+random_3,stress,S-r2-0-0-known,distractor,material selection for insulating layer subghz early background connector,r2-0-0,1,r2-0-0 r3-0-0 r6-0-0 r1-0-0 r4-0-0
+random_3,stress,S-r2-0-0-blind,unknown_alias,substrate thickness selection bandl phasea background connector,r2-0-0,1,r2-0-0 r2-0-1 r2-0-2 r2-1-0 r2-1-1
+random_3,stress,S-r2-1-2-known,distractor,material selection for insulating layer microwave release background frequency,r2-1-2,1,r2-1-2 r6-1-2 r5-1-2 r0-1-2 r1-1-2
+random_3,stress,S-r2-1-2-blind,unknown_alias,substrate thickness selection bandm phasec background frequency,r2-1-2,1,r2-1-2 r2-2-1 r2-0-0 r2-0-1 r2-0-2
+random_3,stress,S-r2-2-1-known,distractor,material selection for insulating layer mmwave validation background frequency,r2-2-1,1,r2-2-1 r6-2-1 r5-2-1 r0-2-1 r1-2-1
+random_3,stress,S-r2-2-1-blind,unknown_alias,substrate thickness selection bandh phaseb background frequency,r2-2-1,2,r2-1-2 r2-2-1 r2-0-0 r2-0-1 r2-0-2
+random_3,stress,S-r3-0-2-known,distractor,subtract connector fixture subghz release background frequency,r3-0-2,1,r3-0-2 r0-0-2 r6-0-2 r5-0-2 r1-0-2
+random_3,stress,S-r3-0-2-blind,unknown_alias,calibrate port before testing bandl phasec background frequency,r3-0-2,0,r6-0-0 r6-0-1 r6-0-2 r6-1-0 r6-1-1
+random_3,stress,S-r3-1-1-known,distractor,subtract connector fixture microwave validation background frequency,r3-1-1,1,r3-1-1 r0-1-1 r6-1-1 r5-1-1 r1-1-1
+random_3,stress,S-r3-1-1-blind,unknown_alias,calibrate port before testing bandm phaseb background frequency,r3-1-1,0,r6-0-0 r6-0-1 r6-0-2 r6-1-0 r6-1-1
+random_3,stress,S-r3-2-0-known,distractor,subtract connector fixture mmwave early background frequency,r3-2-0,1,r3-2-0 r0-2-0 r6-2-0 r5-2-0 r1-2-0
+random_3,stress,S-r3-2-0-blind,unknown_alias,calibrate port before testing bandh phasea background frequency,r3-2-0,0,r6-0-0 r6-0-1 r6-0-2 r6-1-0 r6-1-1
+random_3,stress,S-r4-0-1-known,distractor,polarization pattern test subghz validation background frequency,r4-0-1,1,r4-0-1 r6-0-1 r1-0-1 r3-0-1 r5-0-1
+random_3,stress,S-r4-0-1-blind,unknown_alias,gain versus direction bandl phaseb background frequency,r4-0-1,1,r4-0-1 r4-1-0 r4-0-0 r4-0-2 r4-1-1
+random_3,stress,S-r4-1-0-known,distractor,polarization pattern test microwave early background frequency,r4-1-0,1,r4-1-0 r6-1-0 r1-1-0 r3-1-0 r5-1-0
+random_3,stress,S-r4-1-0-blind,unknown_alias,gain versus direction bandm phasea background frequency,r4-1-0,2,r4-0-1 r4-1-0 r4-0-0 r4-0-2 r4-1-1
+random_3,stress,S-r4-2-2-known,distractor,polarization pattern test mmwave release background edge,r4-2-2,1,r4-2-2 r1-2-2 r7-2-2 r6-2-2 r2-2-2
+random_3,stress,S-r4-2-2-blind,unknown_alias,gain versus direction bandh phasec background edge,r4-2-2,1,r4-2-2 r4-0-0 r4-0-1 r4-0-2 r4-1-0
+random_3,stress,S-r5-0-0-known,distractor,adjacent port interaction subghz early background frequency,r5-0-0,1,r5-0-0 r6-0-0 r0-0-0 r7-0-0 r2-0-0
+random_3,stress,S-r5-0-0-blind,unknown_alias,decouple antenna elements bandl phasea background frequency,r5-0-0,0,r1-2-2 r1-0-0 r1-0-1 r1-0-2 r1-1-0
+random_3,stress,S-r5-1-2-known,distractor,adjacent port interaction microwave release background edge,r5-1-2,1,r5-1-2 r1-1-2 r6-1-2 r7-1-2 r2-1-2
+random_3,stress,S-r5-1-2-blind,unknown_alias,decouple antenna elements bandm phasec background edge,r5-1-2,0,r1-0-0 r1-0-1 r1-0-2 r1-1-0 r1-1-1
+random_3,stress,S-r5-2-1-known,distractor,adjacent port interaction mmwave validation background edge,r5-2-1,1,r5-2-1 r1-2-1 r6-2-1 r7-2-1 r2-2-1
+random_3,stress,S-r5-2-1-blind,unknown_alias,decouple antenna elements bandh phaseb background edge,r5-2-1,0,r1-0-0 r1-0-1 r1-0-2 r1-1-0 r1-1-1
+random_3,stress,S-r6-0-2-known,distractor,find frequency endpoints subghz release background edge,r6-0-2,1,r6-0-2 r1-0-2 r3-0-2 r7-0-2 r2-0-2
+random_3,stress,S-r6-0-2-blind,unknown_alias,choose sweep interval bandl phasec background edge,r6-0-2,1,r6-0-2 r6-1-1 r6-2-0 r6-0-0 r6-0-1
+random_3,stress,S-r6-1-1-known,distractor,find frequency endpoints microwave validation background edge,r6-1-1,1,r6-1-1 r1-1-1 r3-1-1 r7-1-1 r2-1-1
+random_3,stress,S-r6-1-1-blind,unknown_alias,choose sweep interval bandm phaseb background edge,r6-1-1,2,r6-0-2 r6-1-1 r6-2-0 r6-0-0 r6-0-1
+random_3,stress,S-r6-2-0-known,distractor,find frequency endpoints mmwave early background edge,r6-2-0,1,r6-2-0 r1-2-0 r3-2-0 r7-2-0 r2-2-0
+random_3,stress,S-r6-2-0-blind,unknown_alias,choose sweep interval bandh phasea background edge,r6-2-0,3,r6-0-2 r6-1-1 r6-2-0 r6-0-0 r6-0-1
+random_3,stress,S-r7-0-1-known,distractor,assembled cover perturbation subghz validation background edge,r7-0-1,1,r7-0-1 r1-0-1 r2-0-1 r6-0-1 r4-0-1
+random_3,stress,S-r7-0-1-blind,unknown_alias,plastic shell shifts resonance bandl phaseb background edge,r7-0-1,1,r7-0-1 r7-1-0 r6-0-2 r6-1-1 r6-2-0
+random_3,stress,S-r7-1-0-known,distractor,assembled cover perturbation microwave early background edge,r7-1-0,1,r7-1-0 r1-1-0 r2-1-0 r6-1-0 r4-1-0
+random_3,stress,S-r7-1-0-blind,unknown_alias,plastic shell shifts resonance bandm phasea background edge,r7-1-0,2,r7-0-1 r7-1-0 r6-0-2 r6-1-1 r6-2-0
+random_3,stress,S-r7-2-2-known,distractor,assembled cover perturbation mmwave release background chamber,r7-2-2,1,r7-2-2 r4-2-2 r6-2-2 r5-2-2 r3-2-2
+random_3,stress,S-r7-2-2-blind,unknown_alias,plastic shell shifts resonance bandh phasec background chamber,r7-2-2,1,r7-2-2 r7-0-0 r7-0-1 r7-0-2 r7-1-0
+random_4,feedback,F-r0-0-0-0,standard,feed match adjustment low prototype rule,r0-0-0,1,r0-0-0 r2-0-0 r4-0-0 r5-0-0 r3-0-0
+random_4,feedback,F-r0-0-0-1,standard,reflection after feed trim lf proto rule,r0-0-0,1,r0-0-0 r7-0-0 r2-0-0 r5-0-0 r3-0-0
+random_4,feedback,F-r0-1-2-0,standard,feed match adjustment mid production rule,r0-1-2,1,r0-1-2 r2-1-2 r4-1-2 r5-1-2 r3-1-2
+random_4,feedback,F-r0-1-2-1,standard,reflection after feed trim mf prod rule,r0-1-2,1,r0-1-2 r4-1-2 r2-1-2 r5-1-2 r3-1-2
+random_4,feedback,F-r0-2-1-0,standard,feed match adjustment high qualification rule,r0-2-1,1,r0-2-1 r2-2-1 r4-2-1 r5-2-1 r3-2-1
+random_4,feedback,F-r0-2-1-1,standard,reflection after feed trim hf qual rule,r0-2-1,1,r0-2-1 r4-2-1 r2-2-1 r5-2-1 r3-2-1
+random_4,feedback,F-r1-0-2-0,standard,ground edge clearance low production rule,r1-0-2,1,r1-0-2 r6-0-2 r2-0-2 r4-0-2 r0-0-2
+random_4,feedback,F-r1-0-2-1,standard,copper keepout spacing lf prod rule,r1-0-2,1,r1-0-2 r5-0-2 r7-0-2 r3-0-2 r4-0-2
+random_4,feedback,F-r1-1-1-0,standard,ground edge clearance mid qualification rule,r1-1-1,1,r1-1-1 r6-1-1 r2-1-1 r4-1-1 r0-1-1
+random_4,feedback,F-r1-1-1-1,standard,copper keepout spacing mf qual rule,r1-1-1,1,r1-1-1 r5-1-1 r7-1-1 r3-1-1 r4-1-1
+random_4,feedback,F-r1-2-0-0,standard,ground edge clearance high prototype rule,r1-2-0,1,r1-2-0 r6-2-0 r2-2-0 r4-2-0 r0-2-0
+random_4,feedback,F-r1-2-0-1,standard,copper keepout spacing hf proto rule,r1-2-0,1,r1-2-0 r5-2-0 r7-2-0 r3-2-0 r4-2-0
+random_4,feedback,F-r2-0-1-0,standard,laminate thickness choice low qualification rule,r2-0-1,1,r2-0-1 r0-0-1 r4-0-1 r1-0-1 r5-0-1
+random_4,feedback,F-r2-0-1-1,standard,stackup material dielectric lf qual rule,r2-0-1,1,r2-0-1 r0-0-1 r6-0-1 r5-0-1 r1-0-1
+random_4,feedback,F-r2-1-0-0,standard,laminate thickness choice mid prototype rule,r2-1-0,1,r2-1-0 r0-1-0 r4-1-0 r1-1-0 r5-1-0
+random_4,feedback,F-r2-1-0-1,standard,stackup material dielectric mf proto rule,r2-1-0,1,r2-1-0 r0-1-0 r6-1-0 r5-1-0 r1-1-0
+random_4,feedback,F-r2-2-2-0,standard,laminate thickness choice high production rule,r2-2-2,1,r2-2-2 r5-2-2 r4-2-2 r0-2-2 r1-2-2
+random_4,feedback,F-r2-2-2-1,standard,stackup material dielectric hf prod rule,r2-2-2,1,r2-2-2 r0-2-2 r6-2-2 r5-2-2 r1-2-2
+random_4,feedback,F-r3-0-0-0,standard,deembed connector launch low prototype rule,r3-0-0,1,r3-0-0 r2-0-0 r4-0-0 r0-0-0 r5-0-0
+random_4,feedback,F-r3-0-0-1,standard,fixture calibration plane lf proto rule,r3-0-0,1,r3-0-0 r4-0-0 r0-0-0 r6-0-0 r7-0-0
+random_4,feedback,F-r3-1-2-0,standard,deembed connector launch mid production rule,r3-1-2,1,r3-1-2 r7-1-2 r4-1-2 r0-1-2 r2-1-2
+random_4,feedback,F-r3-1-2-1,standard,fixture calibration plane mf prod rule,r3-1-2,1,r3-1-2 r4-1-2 r0-1-2 r6-1-2 r7-1-2
+random_4,feedback,F-r3-2-1-0,standard,deembed connector launch high qualification rule,r3-2-1,1,r3-2-1 r7-2-1 r4-2-1 r0-2-1 r2-2-1
+random_4,feedback,F-r3-2-1-1,standard,fixture calibration plane hf qual rule,r3-2-1,1,r3-2-1 r4-2-1 r0-2-1 r6-2-1 r7-2-1
+random_4,feedback,F-r4-0-2-0,standard,measure chamber gain low production rule,r4-0-2,1,r4-0-2 r1-0-2 r2-0-2 r0-0-2 r6-0-2
+random_4,feedback,F-r4-0-2-1,standard,check radiation pattern lf prod rule,r4-0-2,1,r4-0-2 r1-0-2 r5-0-2 r3-0-2 r7-0-2
+random_4,feedback,F-r4-1-1-0,standard,measure chamber gain mid qualification rule,r4-1-1,1,r4-1-1 r1-1-1 r2-1-1 r0-1-1 r6-1-1
+random_4,feedback,F-r4-1-1-1,standard,check radiation pattern mf qual rule,r4-1-1,1,r4-1-1 r1-1-1 r5-1-1 r3-1-1 r7-1-1
+random_4,feedback,F-r4-2-0-0,standard,measure chamber gain high prototype rule,r4-2-0,1,r4-2-0 r1-2-0 r2-2-0 r0-2-0 r6-2-0
+random_4,feedback,F-r4-2-0-1,standard,check radiation pattern hf proto rule,r4-2-0,1,r4-2-0 r1-2-0 r5-2-0 r3-2-0 r7-2-0
+random_4,feedback,F-r5-0-1-0,standard,isolation between ports low qualification rule,r5-0-1,1,r5-0-1 r3-0-1 r2-0-1 r4-0-1 r0-0-1
+random_4,feedback,F-r5-0-1-1,standard,coupling adjacent pair lf qual rule,r5-0-1,1,r5-0-1 r2-0-1 r6-0-1 r1-0-1 r0-0-1
+random_4,feedback,F-r5-1-0-0,standard,isolation between ports mid prototype rule,r5-1-0,1,r5-1-0 r3-1-0 r2-1-0 r4-1-0 r0-1-0
+random_4,feedback,F-r5-1-0-1,standard,coupling adjacent pair mf proto rule,r5-1-0,1,r5-1-0 r2-1-0 r6-1-0 r1-1-0 r0-1-0
+random_4,feedback,F-r5-2-2-0,standard,isolation between ports high production rule,r5-2-2,1,r5-2-2 r0-2-2 r2-2-2 r4-2-2 r1-2-2
+random_4,feedback,F-r5-2-2-1,standard,coupling adjacent pair hf prod rule,r5-2-2,1,r5-2-2 r2-2-2 r6-2-2 r1-2-2 r0-2-2
+random_4,feedback,F-r6-0-0-0,standard,sweep frequency bandwidth low prototype rule,r6-0-0,1,r6-0-0 r5-0-0 r0-0-0 r2-0-0 r4-0-0
+random_4,feedback,F-r6-0-0-1,standard,resonance marker spacing lf proto rule,r6-0-0,1,r6-0-0 r1-0-0 r5-0-0 r4-0-0 r7-0-0
+random_4,feedback,F-r6-1-2-0,standard,sweep frequency bandwidth mid production rule,r6-1-2,1,r6-1-2 r2-1-2 r0-1-2 r4-1-2 r7-1-2
+random_4,feedback,F-r6-1-2-1,standard,resonance marker spacing mf prod rule,r6-1-2,1,r6-1-2 r1-1-2 r5-1-2 r4-1-2 r7-1-2
+random_4,feedback,F-r6-2-1-0,standard,sweep frequency bandwidth high qualification rule,r6-2-1,1,r6-2-1 r2-2-1 r0-2-1 r4-2-1 r7-2-1
+random_4,feedback,F-r6-2-1-1,standard,resonance marker spacing hf qual rule,r6-2-1,1,r6-2-1 r1-2-1 r5-2-1 r4-2-1 r7-2-1
+random_4,feedback,F-r7-0-2-0,standard,housing detune after assembly low production rule,r7-0-2,1,r7-0-2 r4-0-2 r0-0-2 r2-0-2 r1-0-2
+random_4,feedback,F-r7-0-2-1,standard,impact of plastic cover lf prod rule,r7-0-2,1,r7-0-2 r6-0-2 r1-0-2 r3-0-2 r4-0-2
+random_4,feedback,F-r7-1-1-0,standard,housing detune after assembly mid qualification rule,r7-1-1,1,r7-1-1 r4-1-1 r0-1-1 r2-1-1 r1-1-1
+random_4,feedback,F-r7-1-1-1,standard,impact of plastic cover mf qual rule,r7-1-1,1,r7-1-1 r6-1-1 r1-1-1 r3-1-1 r4-1-1
+random_4,feedback,F-r7-2-0-0,standard,housing detune after assembly high prototype rule,r7-2-0,1,r7-2-0 r4-2-0 r0-2-0 r2-2-0 r1-2-0
+random_4,feedback,F-r7-2-0-1,standard,impact of plastic cover hf proto rule,r7-2-0,1,r7-2-0 r6-2-0 r1-2-0 r3-2-0 r4-2-0
+random_4,test,T-r0-0-1-0,standard,which guidance covers adjust the impedance network lf validation,r0-0-1,1,r0-0-1 r6-0-1 r2-0-1 r3-0-1 r7-0-1
+random_4,test,T-r0-0-1-1,standard,which guidance covers tuning input match subghz qual,r0-0-1,1,r0-0-1 r5-0-1 r3-0-1 r2-0-1 r7-0-1
+random_4,test,T-r0-1-0-0,standard,which guidance covers adjust the impedance network mf early,r0-1-0,1,r0-1-0 r6-1-0 r2-1-0 r3-1-0 r7-1-0
+random_4,test,T-r0-1-0-1,standard,which guidance covers tuning input match microwave proto,r0-1-0,1,r0-1-0 r5-1-0 r3-1-0 r2-1-0 r7-1-0
+random_4,test,T-r0-2-2-0,standard,which guidance covers adjust the impedance network hf release,r0-2-2,1,r0-2-2 r6-2-2 r2-2-2 r3-2-2 r7-2-2
+random_4,test,T-r0-2-2-1,standard,which guidance covers tuning input match mmwave prod,r0-2-2,1,r0-2-2 r5-2-2 r3-2-2 r2-2-2 r7-2-2
+random_4,test,T-r1-0-0-0,standard,which guidance covers setback of conductive fill lf early,r1-0-0,1,r1-0-0 r2-0-0 r7-0-0 r3-0-0 r5-0-0
+random_4,test,T-r1-0-0-1,standard,which guidance covers reserve area around the radiator subghz proto,r1-0-0,1,r1-0-0 r4-0-0 r7-0-0 r2-0-0 r6-0-0
+random_4,test,T-r1-1-2-0,standard,which guidance covers setback of conductive fill mf release,r1-1-2,1,r1-1-2 r2-1-2 r7-1-2 r3-1-2 r5-1-2
+random_4,test,T-r1-1-2-1,standard,which guidance covers reserve area around the radiator microwave prod,r1-1-2,1,r1-1-2 r4-1-2 r7-1-2 r2-1-2 r6-1-2
+random_4,test,T-r1-2-1-0,standard,which guidance covers setback of conductive fill hf validation,r1-2-1,1,r1-2-1 r2-2-1 r7-2-1 r3-2-1 r5-2-1
+random_4,test,T-r1-2-1-1,standard,which guidance covers reserve area around the radiator mmwave qual,r1-2-1,1,r1-2-1 r4-2-1 r7-2-1 r2-2-1 r6-2-1
+random_4,test,T-r2-0-2-0,standard,which guidance covers select board substrate lf release,r2-0-2,1,r2-0-2 r0-0-2 r1-0-2 r5-0-2 r6-0-2
+random_4,test,T-r2-0-2-1,standard,which guidance covers board layer permittivity subghz prod,r2-0-2,1,r2-0-2 r5-0-2 r0-0-2 r1-0-2 r6-0-2
+random_4,test,T-r2-1-1-0,standard,which guidance covers select board substrate mf validation,r2-1-1,1,r2-1-1 r0-1-1 r1-1-1 r5-1-1 r6-1-1
+random_4,test,T-r2-1-1-1,standard,which guidance covers board layer permittivity microwave qual,r2-1-1,1,r2-1-1 r5-1-1 r0-1-1 r1-1-1 r6-1-1
+random_4,test,T-r2-2-0-0,standard,which guidance covers select board substrate hf early,r2-2-0,1,r2-2-0 r0-2-0 r1-2-0 r5-2-0 r6-2-0
+random_4,test,T-r2-2-0-1,standard,which guidance covers board layer permittivity mmwave proto,r2-2-0,1,r2-2-0 r5-2-0 r0-2-0 r1-2-0 r6-2-0
+random_4,test,T-r3-0-1-0,standard,which guidance covers remove the test adaptor response lf validation,r3-0-1,1,r3-0-1 r7-0-1 r1-0-1 r4-0-1 r5-0-1
+random_4,test,T-r3-0-1-1,standard,which guidance covers shift measurement reference subghz qual,r3-0-1,1,r3-0-1 r7-0-1 r5-0-1 r6-0-1 r0-0-1
+random_4,test,T-r3-1-0-0,standard,which guidance covers remove the test adaptor response mf early,r3-1-0,1,r3-1-0 r7-1-0 r1-1-0 r4-1-0 r5-1-0
+random_4,test,T-r3-1-0-1,standard,which guidance covers shift measurement reference microwave proto,r3-1-0,1,r3-1-0 r7-1-0 r5-1-0 r6-1-0 r0-1-0
+random_4,test,T-r3-2-2-0,standard,which guidance covers remove the test adaptor response hf release,r3-2-2,1,r3-2-2 r7-2-2 r1-2-2 r4-2-2 r5-2-2
+random_4,test,T-r3-2-2-1,standard,which guidance covers shift measurement reference mmwave prod,r3-2-2,1,r3-2-2 r7-2-2 r5-2-2 r6-2-2 r0-2-2
+random_4,test,T-r4-0-0-0,standard,which guidance covers measure azimuth direction lf early,r4-0-0,1,r4-0-0 r6-0-0 r3-0-0 r7-0-0 r5-0-0
+random_4,test,T-r4-0-0-1,standard,which guidance covers compare far field orientation subghz proto,r4-0-0,1,r4-0-0 r1-0-0 r6-0-0 r2-0-0 r7-0-0
+random_4,test,T-r4-1-2-0,standard,which guidance covers measure azimuth direction mf release,r4-1-2,1,r4-1-2 r6-1-2 r3-1-2 r7-1-2 r5-1-2
+random_4,test,T-r4-1-2-1,standard,which guidance covers compare far field orientation microwave prod,r4-1-2,1,r4-1-2 r1-1-2 r6-1-2 r2-1-2 r7-1-2
+random_4,test,T-r4-2-1-0,standard,which guidance covers measure azimuth direction hf validation,r4-2-1,1,r4-2-1 r6-2-1 r3-2-1 r7-2-1 r5-2-1
+random_4,test,T-r4-2-1-1,standard,which guidance covers compare far field orientation mmwave qual,r4-2-1,1,r4-2-1 r1-2-1 r6-2-1 r2-2-1 r7-2-1
+random_4,test,T-r5-0-2-0,standard,which guidance covers separate the two antennas lf release,r5-0-2,2,r3-0-2 r5-0-2 r7-0-2 r2-0-2 r6-0-2
+random_4,test,T-r5-0-2-1,standard,which guidance covers crosstalk across ports subghz prod,r5-0-2,1,r5-0-2 r2-0-2 r0-0-2 r1-0-2 r4-0-2
+random_4,test,T-r5-1-1-0,standard,which guidance covers separate the two antennas mf validation,r5-1-1,2,r3-1-1 r5-1-1 r7-1-1 r2-1-1 r6-1-1
+random_4,test,T-r5-1-1-1,standard,which guidance covers crosstalk across ports microwave qual,r5-1-1,1,r5-1-1 r2-1-1 r0-1-1 r1-1-1 r4-1-1
+random_4,test,T-r5-2-0-0,standard,which guidance covers separate the two antennas hf early,r5-2-0,2,r3-2-0 r5-2-0 r7-2-0 r2-2-0 r6-2-0
+random_4,test,T-r5-2-0-1,standard,which guidance covers crosstalk across ports mmwave proto,r5-2-0,1,r5-2-0 r2-2-0 r0-2-0 r1-2-0 r4-2-0
+random_4,test,T-r6-0-1-0,standard,which guidance covers estimate operating bandwidth lf validation,r6-0-1,1,r6-0-1 r0-0-1 r4-0-1 r2-0-1 r5-0-1
+random_4,test,T-r6-0-1-1,standard,which guidance covers capture the passband span subghz qual,r6-0-1,1,r6-0-1 r2-0-1 r7-0-1 r5-0-1 r0-0-1
+random_4,test,T-r6-1-0-0,standard,which guidance covers estimate operating bandwidth mf early,r6-1-0,1,r6-1-0 r0-1-0 r4-1-0 r2-1-0 r5-1-0
+random_4,test,T-r6-1-0-1,standard,which guidance covers capture the passband span microwave proto,r6-1-0,1,r6-1-0 r2-1-0 r7-1-0 r5-1-0 r0-1-0
+random_4,test,T-r6-2-2-0,standard,which guidance covers estimate operating bandwidth hf release,r6-2-2,1,r6-2-2 r0-2-2 r4-2-2 r2-2-2 r5-2-2
+random_4,test,T-r6-2-2-1,standard,which guidance covers capture the passband span mmwave prod,r6-2-2,1,r6-2-2 r2-2-2 r7-2-2 r5-2-2 r0-2-2
+random_4,test,T-r7-0-0-0,standard,which guidance covers mount inside the enclosure lf early,r7-0-0,1,r7-0-0 r1-0-0 r3-0-0 r0-0-0 r6-0-0
+random_4,test,T-r7-0-0-1,standard,which guidance covers retune after fitting case subghz proto,r7-0-0,1,r7-0-0 r6-0-0 r5-0-0 r0-0-0 r2-0-0
+random_4,test,T-r7-1-2-0,standard,which guidance covers mount inside the enclosure mf release,r7-1-2,1,r7-1-2 r1-1-2 r3-1-2 r0-1-2 r6-1-2
+random_4,test,T-r7-1-2-1,standard,which guidance covers retune after fitting case microwave prod,r7-1-2,1,r7-1-2 r6-1-2 r5-1-2 r0-1-2 r2-1-2
+random_4,test,T-r7-2-1-0,standard,which guidance covers mount inside the enclosure hf validation,r7-2-1,1,r7-2-1 r1-2-1 r3-2-1 r0-2-1 r6-2-1
+random_4,test,T-r7-2-1-1,standard,which guidance covers retune after fitting case mmwave qual,r7-2-1,1,r7-2-1 r6-2-1 r5-2-1 r0-2-1 r2-2-1
+random_4,stress,S-r0-0-2-known,distractor,return loss at input subghz release background connector,r0-0-2,1,r0-0-2 r3-0-2 r6-0-2 r5-0-2 r4-0-2
+random_4,stress,S-r0-0-2-blind,unknown_alias,bring the port to target impedance bandl phasec background connector,r0-0-2,1,r0-0-2 r0-1-1 r0-2-0 r0-0-0 r0-0-1
+random_4,stress,S-r0-1-1-known,distractor,return loss at input microwave validation background connector,r0-1-1,1,r0-1-1 r3-1-1 r6-1-1 r5-1-1 r4-1-1
+random_4,stress,S-r0-1-1-blind,unknown_alias,bring the port to target impedance bandm phaseb background connector,r0-1-1,2,r0-0-2 r0-1-1 r0-2-0 r0-0-0 r0-0-1
+random_4,stress,S-r0-2-0-known,distractor,return loss at input mmwave early background connector,r0-2-0,1,r0-2-0 r3-2-0 r6-2-0 r5-2-0 r4-2-0
+random_4,stress,S-r0-2-0-blind,unknown_alias,bring the port to target impedance bandh phasea background connector,r0-2-0,3,r0-0-2 r0-1-1 r0-2-0 r0-0-0 r0-0-1
+random_4,stress,S-r1-0-1-known,distractor,metal clearance next to radiator subghz validation background connector,r1-0-1,1,r1-0-1 r3-0-1 r4-0-1 r5-0-1 r7-0-1
+random_4,stress,S-r1-0-1-blind,unknown_alias,distance from board edge copper bandl phaseb background connector,r1-0-1,1,r1-0-1 r1-1-0 r1-0-0 r1-0-2 r1-1-1
+random_4,stress,S-r1-1-0-known,distractor,metal clearance next to radiator microwave early background connector,r1-1-0,1,r1-1-0 r3-1-0 r4-1-0 r5-1-0 r7-1-0
+random_4,stress,S-r1-1-0-blind,unknown_alias,distance from board edge copper bandm phasea background connector,r1-1-0,2,r1-0-1 r1-1-0 r1-0-0 r1-0-2 r1-1-1
+random_4,stress,S-r1-2-2-known,distractor,metal clearance next to radiator mmwave release background frequency,r1-2-2,1,r1-2-2 r6-2-2 r3-2-2 r5-2-2 r7-2-2
+random_4,stress,S-r1-2-2-blind,unknown_alias,distance from board edge copper bandh phasec background frequency,r1-2-2,1,r1-2-2 r1-0-0 r1-0-1 r1-0-2 r1-1-0
+random_4,stress,S-r2-0-0-known,distractor,material selection for insulating layer subghz early background connector,r2-0-0,1,r2-0-0 r3-0-0 r6-0-0 r1-0-0 r4-0-0
+random_4,stress,S-r2-0-0-blind,unknown_alias,substrate thickness selection bandl phasea background connector,r2-0-0,1,r2-0-0 r2-0-1 r2-0-2 r2-1-0 r2-1-1
+random_4,stress,S-r2-1-2-known,distractor,material selection for insulating layer microwave release background frequency,r2-1-2,1,r2-1-2 r6-1-2 r5-1-2 r0-1-2 r1-1-2
+random_4,stress,S-r2-1-2-blind,unknown_alias,substrate thickness selection bandm phasec background frequency,r2-1-2,1,r2-1-2 r2-2-1 r2-0-0 r2-0-1 r2-0-2
+random_4,stress,S-r2-2-1-known,distractor,material selection for insulating layer mmwave validation background frequency,r2-2-1,1,r2-2-1 r6-2-1 r5-2-1 r0-2-1 r1-2-1
+random_4,stress,S-r2-2-1-blind,unknown_alias,substrate thickness selection bandh phaseb background frequency,r2-2-1,2,r2-1-2 r2-2-1 r2-0-0 r2-0-1 r2-0-2
+random_4,stress,S-r3-0-2-known,distractor,subtract connector fixture subghz release background frequency,r3-0-2,1,r3-0-2 r0-0-2 r6-0-2 r5-0-2 r1-0-2
+random_4,stress,S-r3-0-2-blind,unknown_alias,calibrate port before testing bandl phasec background frequency,r3-0-2,0,r6-0-0 r6-0-1 r6-0-2 r6-1-0 r6-1-1
+random_4,stress,S-r3-1-1-known,distractor,subtract connector fixture microwave validation background frequency,r3-1-1,1,r3-1-1 r0-1-1 r6-1-1 r5-1-1 r1-1-1
+random_4,stress,S-r3-1-1-blind,unknown_alias,calibrate port before testing bandm phaseb background frequency,r3-1-1,0,r6-0-0 r6-0-1 r6-0-2 r6-1-0 r6-1-1
+random_4,stress,S-r3-2-0-known,distractor,subtract connector fixture mmwave early background frequency,r3-2-0,1,r3-2-0 r0-2-0 r6-2-0 r5-2-0 r1-2-0
+random_4,stress,S-r3-2-0-blind,unknown_alias,calibrate port before testing bandh phasea background frequency,r3-2-0,0,r6-0-0 r6-0-1 r6-0-2 r6-1-0 r6-1-1
+random_4,stress,S-r4-0-1-known,distractor,polarization pattern test subghz validation background frequency,r4-0-1,1,r4-0-1 r6-0-1 r1-0-1 r3-0-1 r5-0-1
+random_4,stress,S-r4-0-1-blind,unknown_alias,gain versus direction bandl phaseb background frequency,r4-0-1,1,r4-0-1 r4-1-0 r4-0-0 r4-0-2 r4-1-1
+random_4,stress,S-r4-1-0-known,distractor,polarization pattern test microwave early background frequency,r4-1-0,1,r4-1-0 r6-1-0 r1-1-0 r3-1-0 r5-1-0
+random_4,stress,S-r4-1-0-blind,unknown_alias,gain versus direction bandm phasea background frequency,r4-1-0,2,r4-0-1 r4-1-0 r4-0-0 r4-0-2 r4-1-1
+random_4,stress,S-r4-2-2-known,distractor,polarization pattern test mmwave release background edge,r4-2-2,1,r4-2-2 r1-2-2 r7-2-2 r6-2-2 r2-2-2
+random_4,stress,S-r4-2-2-blind,unknown_alias,gain versus direction bandh phasec background edge,r4-2-2,1,r4-2-2 r4-0-0 r4-0-1 r4-0-2 r4-1-0
+random_4,stress,S-r5-0-0-known,distractor,adjacent port interaction subghz early background frequency,r5-0-0,1,r5-0-0 r6-0-0 r0-0-0 r7-0-0 r2-0-0
+random_4,stress,S-r5-0-0-blind,unknown_alias,decouple antenna elements bandl phasea background frequency,r5-0-0,0,r1-2-2 r1-0-0 r1-0-1 r1-0-2 r1-1-0
+random_4,stress,S-r5-1-2-known,distractor,adjacent port interaction microwave release background edge,r5-1-2,1,r5-1-2 r1-1-2 r6-1-2 r7-1-2 r2-1-2
+random_4,stress,S-r5-1-2-blind,unknown_alias,decouple antenna elements bandm phasec background edge,r5-1-2,0,r1-0-0 r1-0-1 r1-0-2 r1-1-0 r1-1-1
+random_4,stress,S-r5-2-1-known,distractor,adjacent port interaction mmwave validation background edge,r5-2-1,1,r5-2-1 r1-2-1 r6-2-1 r7-2-1 r2-2-1
+random_4,stress,S-r5-2-1-blind,unknown_alias,decouple antenna elements bandh phaseb background edge,r5-2-1,0,r1-0-0 r1-0-1 r1-0-2 r1-1-0 r1-1-1
+random_4,stress,S-r6-0-2-known,distractor,find frequency endpoints subghz release background edge,r6-0-2,1,r6-0-2 r1-0-2 r3-0-2 r7-0-2 r2-0-2
+random_4,stress,S-r6-0-2-blind,unknown_alias,choose sweep interval bandl phasec background edge,r6-0-2,1,r6-0-2 r6-1-1 r6-2-0 r6-0-0 r6-0-1
+random_4,stress,S-r6-1-1-known,distractor,find frequency endpoints microwave validation background edge,r6-1-1,1,r6-1-1 r1-1-1 r3-1-1 r7-1-1 r2-1-1
+random_4,stress,S-r6-1-1-blind,unknown_alias,choose sweep interval bandm phaseb background edge,r6-1-1,2,r6-0-2 r6-1-1 r6-2-0 r6-0-0 r6-0-1
+random_4,stress,S-r6-2-0-known,distractor,find frequency endpoints mmwave early background edge,r6-2-0,1,r6-2-0 r1-2-0 r3-2-0 r7-2-0 r2-2-0
+random_4,stress,S-r6-2-0-blind,unknown_alias,choose sweep interval bandh phasea background edge,r6-2-0,3,r6-0-2 r6-1-1 r6-2-0 r6-0-0 r6-0-1
+random_4,stress,S-r7-0-1-known,distractor,assembled cover perturbation subghz validation background edge,r7-0-1,1,r7-0-1 r1-0-1 r2-0-1 r6-0-1 r4-0-1
+random_4,stress,S-r7-0-1-blind,unknown_alias,plastic shell shifts resonance bandl phaseb background edge,r7-0-1,1,r7-0-1 r7-1-0 r6-0-2 r6-1-1 r6-2-0
+random_4,stress,S-r7-1-0-known,distractor,assembled cover perturbation microwave early background edge,r7-1-0,1,r7-1-0 r1-1-0 r2-1-0 r6-1-0 r4-1-0
+random_4,stress,S-r7-1-0-blind,unknown_alias,plastic shell shifts resonance bandm phasea background edge,r7-1-0,2,r7-0-1 r7-1-0 r6-0-2 r6-1-1 r6-2-0
+random_4,stress,S-r7-2-2-known,distractor,assembled cover perturbation mmwave release background chamber,r7-2-2,1,r7-2-2 r4-2-2 r6-2-2 r5-2-2 r3-2-2
+random_4,stress,S-r7-2-2-blind,unknown_alias,plastic shell shifts resonance bandh phasec background chamber,r7-2-2,1,r7-2-2 r7-0-0 r7-0-1 r7-0-2 r7-1-0
